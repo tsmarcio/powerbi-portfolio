@@ -28,7 +28,7 @@
 | `MtsCupomWeb` | Público | Sistema original de nota/cupom em ASP.NET Core + SQLite | `~/workspace/mtscupomweb/MtsCupomWeb/` |
 | `axur_desafio_scraping` | Público | Python, visão computacional e APIs de IA | — |
 | `CadastroClientesmts` | Público | ASP.NET MVC, CRUD de clientes | — |
-| `project-manager-desafio-tecnico` | Público | Sistema de gerenciamento de projetos (JavaScript) | — |
+| `gerenciador-de-projetos-desafio-tecnico` | Público | Gerenciador de Projetos — desafio técnico concluído: login, CRUD por usuário e CEP/ViaCEP (JavaScript/Node.js/PostgreSQL) | https://tsmarcio.github.io/gerenciador-de-projetos-desafio-tecnico/?demo=1 |
 | `marcio-teles-readme` | Público | Portfólio pessoal anterior (substituído pelo novo) | — |
 | `Jvelha01`, `openapi` | Públicos | Projetos de estudo e especificação | — |
 
