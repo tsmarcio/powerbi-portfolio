@@ -95,6 +95,17 @@ Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analyti
 
 ---
 
+## 📥 Documentação de desenvolvimento (download)
+
+Documentação profissional completa de tudo que construí — site e loja MTS, painel de gestão, APPJUS, cupons, conteúdo, portfólio e como a IA foi usada em cada implementação:
+
+- 📘 [**Documentação de Desenvolvimento (PDF, 18 páginas)**](documentacao/Documentacao-de-Desenvolvimento-Marcio-Teles.pdf)
+- 📄 [Resumo Executivo (PDF, 3 páginas)](documentacao/Resumo-Executivo-Marcio-Teles.pdf)
+- 🗂️ [Inventário de Documentos e Materiais (PDF, 6 páginas)](documentacao/Inventario-de-Documentos-e-Materiais.pdf)
+- ✏️ Versões editáveis em Markdown na pasta [`documentacao/`](documentacao/)
+
+---
+
 ## Vamos conversar?
 
 Se a sua operação tem dado espalhado, relatório manual ou sistema crítico sem indicador confiável, eu posso ajudar — como analista sênior, consultor ou parceiro de entrega.
