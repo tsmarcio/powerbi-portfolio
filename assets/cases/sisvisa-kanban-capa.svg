@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="IVISA SISVISA 3.5 Kanban e correção de bugs">
+  <rect width="1200" height="420" fill="#0b2a4a"/>
+  <rect x="0" y="360" width="1200" height="60" fill="#f5c518"/>
+  <text x="64" y="110" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#f5c518">IVISA-RIO · VIGILÂNCIA SANITÁRIA</text>
+  <text x="64" y="185" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#ffffff">SISVISA 3.5 — Kanban</text>
+  <text x="64" y="255" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#ffffff">e correção de bugs</text>
+  <text x="64" y="318" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#d7e6f5">Sustentação · SQL Server · análise de incidentes · homologação</text>
+  <text x="64" y="400" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#0b2a4a">Vitrine anonimizada — sem dados de requerentes ou processos</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold">
+    <rect x="860" y="70" width="120" height="150" rx="14" fill="#ffffff" opacity="0.14"/>
+    <rect x="995" y="70" width="120" height="190" rx="14" fill="#ffffff" opacity="0.22"/>
+    <rect x="860" y="240" width="120" height="90" rx="14" fill="#f5c518" opacity="0.9"/>
+    <text x="878" y="105" fill="#ffffff">Backlog</text>
+    <text x="1012" y="105" fill="#ffffff">Homolog.</text>
+    <text x="880" y="292" fill="#0b2a4a">Concluído</text>
+  </g>
+</svg>

@@ -187,7 +187,7 @@ article[id^="projeto-"]{scroll-margin-top:96px}.cases-grid{display:grid;grid-tem
     <p class="sub">Cada case com nome profissional, onde foi feito, para que serve, o que eu fiz e a prova visual. Nos BI do IVISA, os gráficos abaixo são recriações fiéis dos indicadores agregados: as telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa.</p>
     <nav class="project-menu" aria-label="Escolha o projeto">
       <strong>👉 Escolha o projeto:</strong>
-      <a href="#projeto-mts">MTSINFORJ - Site, Loja e Painel</a><a href="#projeto-bi-executivo">IVISA - BI Executivo</a><a href="#projeto-bi-tickets">IVISA - BI Ticket(SLA) ATI/DEV</a><a href="#projeto-bi-rastreio">IVISA - BI Rastreio de Multas</a><a href="#projeto-bi-siscursos">IVISA - BI SisCursos (Capacitações)</a><a href="#projeto-civitas">PREFEITURA RJ - Projeto CIVITAS</a><a href="#projeto-smartluz">SMARTLUZ - Site Institucional</a><a href="#projeto-ecommerce-ti">E-COMMERCE DE TI - Loja Virtual</a><a href="#projeto-appjus">MTSINFORJ - Sistema APPJUS</a><a href="#projeto-clientes-mts">MÁRCIO TELES - Projetos Realizados</a><a href="#projeto-vivo">VIVORIO - Sistemas COLIBRI e OMIE</a>
+      <a href="#projeto-mts">MTSINFORJ - Site, Loja e Painel</a><a href="#projeto-bi-executivo">IVISA - BI Executivo</a><a href="#projeto-bi-tickets">IVISA - BI Ticket(SLA) ATI/DEV</a><a href="#projeto-bi-rastreio">IVISA - BI Rastreio de Multas</a><a href="#projeto-bi-siscursos">IVISA - BI SisCursos (Capacitações)</a><a href="#projeto-sisvisa-kanban">IVISA - SISVISA 3.5 Kanban e Correção de Bugs</a><a href="#projeto-civitas">PREFEITURA RJ - Projeto CIVITAS</a><a href="#projeto-smartluz">SMARTLUZ - Site Institucional</a><a href="#projeto-ecommerce-ti">E-COMMERCE DE TI - Loja Virtual</a><a href="#projeto-appjus">MTSINFORJ - Sistema APPJUS</a><a href="#projeto-clientes-mts">MÁRCIO TELES - Projetos Realizados</a><a href="#projeto-vivo">VIVORIO - Sistemas COLIBRI e OMIE</a>
     </nav>
 
 
@@ -315,6 +315,29 @@ article[id^="projeto-"]{scroll-margin-top:96px}.cases-grid{display:grid;grid-tem
       <p><strong>Bagagem:</strong> modelagem de dados para BI, definição e validação de KPIs, medidas DAX respondendo a filtros de período/tipo/modalidade/público/coordenação, validação cruzada de totais (presentes + ausentes = inscritos; tipos somam capacitações) e tradução de operação de capacitação em decisão de oferta.</p>
       <p class="result">De vaga ofertada a certificado emitido em uma tela: a gestão passa a decidir a próxima oferta enxergando ociosidade, ausência e certificação — não no achismo.</p>
       <div class="links"><a href="https://github.com/tsmarcio/ivisa-bi-siscursos-capacitacoes" target="_blank" rel="noopener">Vitrine completa no GitHub →</a></div>
+</div>
+    </article>
+
+    <article class="card case" id="projeto-sisvisa-kanban">
+      <span class="kicker">IVISA-Rio · SISVISA 3.5 · Kanban · Correção de bugs</span>
+      <h3>SISVISA 3.5 — Kanban de Manutenção e Correção de Bugs</h3>
+      <img class="case-img" src="assets/cases/sisvisa-kanban-capa.svg" alt="Capa azul e amarela da vitrine SISVISA 3.5 — Kanban e correção de bugs, sustentação, SQL Server, análise de incidentes e homologação, sem dados de requerentes ou processos" loading="lazy">
+      <p><strong>Para que serve:</strong> manter o sistema de licenciamento sanitário do Rio funcionando em produção: relatos do suporte viram card no Kanban de manutenção, são diagnosticados no banco antes de qualquer correção e só chegam à produção depois de validados em homologação — sem travar quem precisa da licença.</p>
+        <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="documentacao/cases/18-SISVISA-3-5-KANBAN-CORRECAO-DE-BUGS.md" target="_blank" rel="noopener">📄 Documentação do case →</a><a class="doc-link" href="https://github.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs" target="_blank" rel="noopener">💻 Ver no GitHub →</a>
+        <div class="more-content">
+      <p><strong>A demanda:</strong> requerentes e fiscais travados no licenciamento — erro ao outorgar inscrição, licença paga e não liberada, sem opção de novo requerimento, erro 500 ao imprimir ou validar licença, cancelamento bloqueado e divergências de cadastro. Cada relato podia ser caso isolado ou sintoma de erro em lote; só a investigação separava uma coisa da outra.</p>
+      <p><strong>O que eu fiz:</strong> sustentei o SISVISA 3.5 na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025) no quadro de manutenção <strong>Backlog → Desenvolvimento → Homologação → Fase de Teste → Revisão de código → Concluído</strong>, com raia própria para abertura e acompanhamento de chamados IPLAN. Triava o relato do suporte, diagnosticava em <strong>SQL Server</strong> antes de corrigir (status, vigência, histórico, apropriação do pagamento, duplicidades e vínculos), criava scripts validados em desenvolvimento e agendados em produção e apoiava as integrações <strong>SICOP, DARM, DIEF, SINAE e Carioca Digital</strong>.</p>
+      <div class="kpis">
+        <div class="kpi"><b>1.856</b><span>inscrições no erro de indeferimento SICOP localizado por query</span></div>
+        <div class="kpi"><b>111</b><span>inscrições com apropriação afetada pelo fim de semana de carnaval</span></div>
+        <div class="kpi"><b>54</b><span>boletos pagos e apropriados sem a baixa correspondente</span></div>
+        <div class="kpi"><b>mar–jun</b><span>REPA Automático em homologação, sem ir à produção antes da hora</span></div>
+      </div>
+      <p><strong>Categorias de bugs que eu tratava:</strong> outorga de inscrição; pagamento DARM/SICOP e indeferimento; sem opção de novo requerimento por rascunho "lixo"; erro 500, impressão e validação de licença; cancelamento bloqueado; complexidade, risco e motor de cálculo; licenças manuais e duplicidade; produto e documentos; CEP, endereço e vínculo; REPA; relatórios e KPI para a gestão.</p>
+      <p><strong>Ferramentas:</strong> SQL Server · Trello/Kanban · chamados IPLAN · homologação · análise de logs e de banco · planilhas de conferência. <strong>Linguagens:</strong> SQL (T-SQL) · Markdown.</p>
+      <p><strong>Bagagem:</strong> sustentação N2/N3 de sistema regulado em produção, causa raiz com evidência no banco, correção em lote com script validado, regra de negócio sanitária (outorga, renovação, vigência, complexidade/risco, REPA), integração com sistemas externos e comunicação clara com suporte, gestão e IPLAN.</p>
+      <p class="result">Do relato do suporte à produção validada: cada card com diagnóstico, correção segura e retorno — e nenhum dado de requerente exposto nesta vitrine.</p>
+      <div class="links"><a href="https://github.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs" target="_blank" rel="noopener">Vitrine completa no GitHub →</a></div>
 </div>
     </article>
 

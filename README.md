@@ -59,7 +59,7 @@ Infraestrutura completa, do equipamento ao monitoramento: **montagem** sob medid
 
 > Começa pela **MTS INFO**, meu projeto independente desde 2009. Nos BI do IVISA, os prints são tratados, com dados sigilosos ocultos, a partir dos indicadores dos indicadores agregados reais: as telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa. Gráficos completos: https://tsmarcio.github.io/powerbi-portfolio/#cases
 
-**👉 Escolha o projeto (link individual de cada um):** [MTS INFO](https://tsmarcio.github.io/powerbi-portfolio/#projeto-mts) · [BI Executivo IVISA](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-executivo) · [BI Tickets ATI DEV](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-tickets) · [BI Rastreio de Multas](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-rastreio) · [BI SisCursos (Capacitações)](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-siscursos) · [CIVITAS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-civitas) · [SmartLuz](https://tsmarcio.github.io/powerbi-portfolio/#projeto-smartluz) · [E-commerce de TI](https://tsmarcio.github.io/powerbi-portfolio/#projeto-ecommerce-ti) · [APPJUS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-appjus)
+**👉 Escolha o projeto (link individual de cada um):** [MTS INFO](https://tsmarcio.github.io/powerbi-portfolio/#projeto-mts) · [BI Executivo IVISA](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-executivo) · [BI Tickets ATI DEV](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-tickets) · [BI Rastreio de Multas](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-rastreio) · [BI SisCursos (Capacitações)](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-siscursos) · [SISVISA 3.5 — Kanban e Correção de Bugs](https://tsmarcio.github.io/powerbi-portfolio/#projeto-sisvisa-kanban) · [CIVITAS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-civitas) · [SmartLuz](https://tsmarcio.github.io/powerbi-portfolio/#projeto-smartluz) · [E-commerce de TI](https://tsmarcio.github.io/powerbi-portfolio/#projeto-ecommerce-ti) · [APPJUS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-appjus)
 
 ### 1. MTS INFO — MTS Informática e Consultoria, operação completa de TI desde 2009
 ![Visual MTS INFO](assets/cases/print-mts-sem-valores.png)
@@ -83,21 +83,26 @@ Projeto independente atendendo **milhares de clientes pelo Rio de Janeiro e pelo
 **Para que serve:** visão gerencial das capacitações ofertadas pelo IVISA-Rio (cursos, eventos, palestras e oficinas do SisCursos) em uma tela: ações, turmas, inscritos, participantes, certificados, vagas ociosas, ausência e aprovação, com filtros de período, tipo, modalidade, público e coordenação responsável. **Fiz esse BI e a análise de dados** durante minha atuação na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025); a tela mostra o recorte de 09/01/2023 a 30/11/2023, somente agregados. **Bagagem:** modelagem de dados, definição/validação de KPIs, medidas DAX, validação cruzada de totais e leitura gerencial do funil vaga → inscrição → presença → aprovação → certificado. **Prova:** 135 capacitações, 342 turmas/atividades, 24.508 inscritos, 15.658 participantes, 13.561 certificados; 26,54% de vagas ociosas, 36,11% de ausência e 94,36% de aprovação de quem participa.
 ➡️ [Vitrine completa no GitHub](https://github.com/tsmarcio/ivisa-bi-siscursos-capacitacoes) · [Documentação do case](documentacao/cases/17-BI-SISCursos-CAPACITACOES-IVISA.md)
 
-### 6. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana (Prefeitura do Rio)
+### 6. SISVISA 3.5 — Kanban de Manutenção e Correção de Bugs (IVISA-Rio)
+![Capa da vitrine SISVISA 3.5 — Kanban e correção de bugs](assets/cases/sisvisa-kanban-capa.svg)
+**Para que serve:** manter o sistema de licenciamento sanitário do Rio funcionando em produção. Relatos do suporte viram card no Kanban de manutenção (Backlog → Desenvolvimento → Homologação → Fase de Teste → Revisão de código → Concluído, mais chamados IPLAN), são diagnosticados em SQL Server antes de qualquer correção e só chegam à produção depois de validados em homologação. **O que eu fiz:** sustentei o SISVISA 3.5 na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025) — triagem, diagnóstico no banco, scripts validados em desenvolvimento e agendados em produção, integrações SICOP/DARM/DIEF/SINAE/Carioca Digital. **Categorias de bugs:** outorga, pagamento/indeferimento, sem opção de novo requerimento, erro 500, cancelamento bloqueado, complexidade/risco, licenças manuais, REPA, relatórios/KPI. **Bagagem:** sustentação N2/N3 de sistema regulado, causa raiz com evidência, correção em lote e comunicação com suporte, gestão e IPLAN. **Prova (agregados do quadro):** erro de indeferimento SICOP localizado por query para 1.856 inscrições e encaminhado em 30/05/2024; 111 inscrições com apropriação afetada pelo fim de semana de carnaval; 54 boletos pagos/apropriados sem baixa; REPA Automático em homologação mar–jun. **Ferramentas:** SQL Server · Trello/Kanban · IPLAN · homologação. **Linguagens:** SQL (T-SQL) · Markdown.
+➡️ [Vitrine completa no GitHub](https://github.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs) · [Documentação do case](documentacao/cases/18-SISVISA-3-5-KANBAN-CORRECAO-DE-BUGS.md)
+
+### 7. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana (Prefeitura do Rio)
 ![Visual CIVITAS](assets/cases/civitas-planejamento.jpg)
 Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (manipulação, implementação e configuração), storage, rede, monitoramento Zabbix/Grafana, KPIs em Power BI, planejamento no Miro e dimensionamento DC3/VMS (materiais internos, acesso restrito). **Resultado:** ~95% de redução na indisponibilidade operacional reportada.
 ➡️ [Case CIVITAS completo](projetos/civitas-operacao-urbana.md) · [Case SISVISA/IVISA completo](projetos/sisvisa-vigilancia-sanitaria.md)
 
-### 7. SmartLuz — evolução do site institucional e governança digital
+### 8. SmartLuz — evolução do site institucional e governança digital
 ![Rio iluminado — SmartLuz](assets/cases/smartluz-rio-1.jpg)
 Estruturação da aba Institucional (segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, ética e conduta, penalidades, padrões comportamentais, missão/visão/valores) e sequência de fotos do Rio iluminado na tela inicial. **Bagagem:** arquitetura de informação e governança digital corporativa.
 
-### 8. E-commerce de TI — auxílio e confecção de loja virtual de informática
+### 9. E-commerce de TI — auxílio e confecção de loja virtual de informática
 ![Print tratado E-commerce de TI](assets/cases/print-ecommerce-ti-real.jpg)
 Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): catálogo por categoria, filtros por marca, promoções e páginas de produto. **Bagagem:** jornada de compra completa de PC sob medida.
 ➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
 
-### 9. APPJUS — produto digital vendido online
+### 10. APPJUS — produto digital vendido online
 ![Visual APPJUS](assets/cases/print-appjus-quadrado.png)
 Caixa, empréstimos e CRM para pessoa física, pagamento e liberação automática, segurança auditada, painel administrativo, manual e treinamento. **Bagagem:** produto inteiro, da regra financeira à venda e divulgação.
 ➡️ [Conhecer o APPJUS](https://mtsappjus.mtsappjus.workers.dev)
@@ -182,6 +187,7 @@ Cada sistema tem seu documento completo, que se sustenta sozinho:
 - 09. [BI de Tickets ATI DEV IVISA (PDF)](documentacao/cases/09-BI-Tickets-ATI-DEV-IVISA.pdf)
 - 10. [BI Rastreio de Multas e AR (PDF)](documentacao/cases/10-BI-Rastreio-Multas-AR-IVISA.pdf)
 - 17. [BI SisCursos — Capacitações IVISA (documentação do case)](documentacao/cases/17-BI-SISCursos-CAPACITACOES-IVISA.md)
+- 18. [SISVISA 3.5 — Kanban e Correção de Bugs IVISA (documentação do case)](documentacao/cases/18-SISVISA-3-5-KANBAN-CORRECAO-DE-BUGS.md)
 - 11. [CIVITAS — SENTRY, DC3/VMS e Miro (PDF)](documentacao/cases/11-CIVITAS-SENTRY-DC3-VMS-Miro.pdf)
 - 12. [SmartLuz — Site Institucional (PDF)](documentacao/cases/12-SmartLuz-Site-Institucional.pdf)
 
