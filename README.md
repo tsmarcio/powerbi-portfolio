@@ -43,39 +43,59 @@ Infraestrutura completa, do equipamento ao monitoramento: **montagem** sob medid
 
 ## Cases, gráficos e entregas
 
-> Nos BI do IVISA, os números abaixo são os indicadores agregados reais dos painéis. As telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa. A página do portfólio traz os gráficos recriados: https://tsmarcio.github.io/powerbi-portfolio/#cases
+> Começa pela **MTS INFO**, meu projeto independente desde 2009. Nos BI do IVISA, os visuais são recriações fiéis dos indicadores agregados reais: as telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa. Gráficos completos: https://tsmarcio.github.io/powerbi-portfolio/#cases
 
-### 1. BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência (IVISA-Rio)
-**Para que serve:** visão gerencial do licenciamento sanitário do Rio — licenciados, multados, não renovados, divergências SINAE × SISVISA e arrecadação. **Prova:** 100.498 licenciados em 2024 (eram 2.891 em 2016), 32.539 multados em 2023 sem licença em 2024, 393.889 IMs ativas sem licença em 2024 e R$ 61,3 milhões de arrecadação LSF em 2024. Minha atuação: SISVISA em C#/.NET, SQL Server, regras e dados por trás dos indicadores.
-
-### 2. BI de Gestão de Tickets e Requerimentos — ATI DEV IVISA
-**Para que serve:** acompanhar casos da equipe de tecnologia do IVISA por tipo e status. **Trabalhei diretamente nos bugs e na criação deste BI.** **Prova:** 146 tickets, 98,9% resolvidos; autodeclaração 93 (63,7%), outorga 32 (21,9%); resolvidos 133, em análise 6.
-
-### 3. BI de Rastreio Postal de Multas e Autos de Infração — AR Digital (IVISA-Rio)
-**Para que serve:** consultar envio/entrega postal das notificações de multas/autos, status dos Correios, vencimento e receita, com busca por auto, inscrição, documento, ano e destinatário.
-
-### 4. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana (Prefeitura do Rio)
-Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (manipulação, implementação e configuração), storage, KPIs em Power BI e acompanhamento organizacional/planejamento no Miro (material interno, acesso restrito). **Resultado:** ~95% de redução na indisponibilidade operacional reportada.
-
-➡️ [Case CIVITAS completo](projetos/civitas-operacao-urbana.md) · [Case SISVISA/IVISA completo](projetos/sisvisa-vigilancia-sanitaria.md)
-
-### 5. MTS Informática e Consultoria — projeto independente desde 2009
-Atende **milhares de clientes pelo Rio de Janeiro e pelo Brasil**: serviços de TI, site e loja próprios, painel de gestão, cupons/orçamentos, 48 clientes de expressão exibidos, 25 depoimentos e o produto APPJUS.
-
+### 1. MTS INFO — MTS Informática e Consultoria, operação completa de TI desde 2009
+![Visual MTS INFO](assets/cases/mts-operacao.png)
+Projeto independente atendendo **milhares de clientes pelo Rio de Janeiro e pelo Brasil**. Bagagem completa: montagem e manutenção sob medida, escalabilidade de infraestrutura, supervisão e atendimento N1/N2/N3 presencial, a domicílio e remoto, redes cabeadas/Wi-Fi, CFTV, automação, controle de acesso, recuperação de dados, servidores Windows, Active Directory/DNS/DHCP, virtualização, storage, backup, segurança, suporte 24h agendado, site e loja próprios, painel de gestão, cupons/orçamentos, conteúdo digital e o produto APPJUS. **Prova:** 48 clientes de expressão, 25 depoimentos LinkedIn/Google, venda online para todo o Brasil.
 ➡️ [Acessar o site da MTS](https://www.mtsinforj.com.br/) · [Case MTS](projetos/mts-sistemas-e-infraestrutura.md)
 
+### 2. BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência (IVISA-Rio)
+![Visual BI Executivo IVISA](assets/cases/bi-executivo.png)
+**Para que serve:** visão gerencial do licenciamento sanitário do Rio — licenciados, multados, não renovados, divergências SINAE × SISVISA e arrecadação, em 4 páginas de análise para a presidência. **Bagagem:** cruzamento de bases, séries históricas, fiscalização orientada por dados e regra sanitária complexa traduzida em decisão. **Prova:** 100.498 licenciados em 2024 (2.891 em 2016), 37.788 multados em 2023, 393.889 IMs ativas sem licença em 2024, R$ 61,3 mi de arrecadação LSF em 2024. Atuação no SISVISA em C#/.NET e SQL Server.
+
+### 3. BI de Gestão de Tickets e Requerimentos — ATI DEV IVISA
+![Visual BI Tickets ATI DEV](assets/cases/bi-tickets.png)
+**Para que serve:** acompanhar os casos da equipe de tecnologia do IVISA por tipo e status, mostrando onde a fila trava. **Trabalhei diretamente nos bugs e na criação deste BI.** **Bagagem:** causa raiz, correção em produção e fila de incidentes virando indicador de priorização. **Prova:** 146 tickets, 98,9% resolvidos; autodeclaração 93, outorga 32.
+
+### 4. BI de Rastreio Postal de Multas e Autos de Infração — AR Digital (IVISA-Rio)
+![Visual BI Rastreio de Multas](assets/cases/bi-rastreio.png)
+**Para que serve:** consultar envio e entrega postal das notificações de multas/autos, status dos Correios, vencimento e receita, com busca por auto, inscrição, documento, ano e destinatário. **Bagagem:** rastreabilidade ponta a ponta e suporte à cobrança/fiscalização com dado confiável linha a linha.
+
+### 5. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana (Prefeitura do Rio)
+![Visual CIVITAS](assets/cases/civitas-operacao.png)
+Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (manipulação, implementação e configuração), storage, rede, monitoramento Zabbix/Grafana, KPIs em Power BI, planejamento no Miro e dimensionamento DC3/VMS (materiais internos, acesso restrito). **Resultado:** ~95% de redução na indisponibilidade operacional reportada.
+➡️ [Case CIVITAS completo](projetos/civitas-operacao-urbana.md) · [Case SISVISA/IVISA completo](projetos/sisvisa-vigilancia-sanitaria.md)
+
 ### 6. SmartLuz — evolução do site institucional e governança digital
-Estruturação da aba Institucional (segurança da informação, política de TI, ética e conduta, missão/visão/valores) e sequência de fotos do Rio iluminado na tela inicial.
+![Rio iluminado — SmartLuz](assets/cases/smartluz-rio-1.jpg)
+Estruturação da aba Institucional (segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, ética e conduta, penalidades, padrões comportamentais, missão/visão/valores) e sequência de fotos do Rio iluminado na tela inicial. **Bagagem:** arquitetura de informação e governança digital corporativa.
 
 ### 7. BB Info RJ — auxílio e confecção de e-commerce de informática
-Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce), catálogo por categoria e filtros por marca.
-
+![Visual BB Info RJ](assets/cases/bbinfo-ecommerce.png)
+Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): catálogo por categoria, filtros por marca, promoções e páginas de produto. **Bagagem:** jornada de compra completa de PC sob medida.
 ➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
 
 ### 8. APPJUS — produto digital vendido online
-Caixa, empréstimos e CRM para pessoa física, R$ 99 vitalício, pagamento e liberação automática.
-
+![Visual APPJUS](assets/cases/appjus-produto.png)
+Caixa, empréstimos e CRM para pessoa física, R$ 99 vitalício, pagamento e liberação automática, segurança auditada, painel administrativo, manual e treinamento. **Bagagem:** produto inteiro, da regra financeira à venda e divulgação.
 ➡️ [Conhecer o APPJUS](https://mtsappjus.mtsappjus.workers.dev)
+
+---
+
+## Trajetória
+
+### 1. MTS INFO — MTS Informática e Consultoria · Fundador e consultor (jun/2009 – atual)
+Projeto independente, milhares de clientes no Rio e no Brasil: infraestrutura completa, montagem, manutenção, escalabilidade, supervisão, atendimento N1/N2/N3, redes, CFTV, servidores, segurança, sistemas, sites, e-commerce e produto digital próprio.
+
+### 2. ENPRODES — Analista de Sistemas Sênior · CIVITAS / Prefeitura do Rio (set/2025 – fev/2026)
+Ponto focal em 4+ sistemas críticos de operação urbana, SENTRY, HxGN dC3/VMS, storage, Zabbix/Grafana, Power BI/KPIs e Miro, com ~95% de redução de indisponibilidade reportada.
+
+### 3. Rio Saúde / IVISA-Rio — Analista de Sistemas · SISVISA (jul/2023 – fev/2025)
+Full stack C#/.NET, APIs REST, SQL Server, backlog, incidentes e os BI Executivo, Tickets ATI DEV e Rastreio de Multas/AR da Vigilância Sanitária.
+
+### 4. Vivo Rio — Analista de TI / Suporte a Sistemas (jan/2023 – nov/2023)
+Suporte N2/N3, hardware/software/redes e apoio ao sistema COLIBRI (Python) e seus indicadores.
 
 ---
 

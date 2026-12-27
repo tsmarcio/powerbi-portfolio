@@ -103,7 +103,8 @@ footer a{color:#fff}
 .flow div{flex:1;min-width:130px;background:#e9f1f8;border:1px solid #c9dcee;border-radius:12px;padding:12px;font-size:.9rem}
 .flow b{display:block;color:var(--navy)}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
-.gallery img{width:100%;height:190px;object-fit:cover;border-radius:12px;display:block}
+.case-img{width:100%;height:auto;border-radius:14px;margin:14px 0;border:1px solid #2b3a52}
+    .gallery img{width:100%;height:190px;object-fit:cover;border-radius:12px;display:block}
 .note{font-size:.9rem;color:var(--muted)}
 .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .links a{font-weight:800;text-decoration:none;background:#e9f1f8;border-radius:999px;padding:7px 13px}
@@ -157,17 +158,17 @@ footer a{color:#fff}
     <div class="grid">
       <article class="card">
         <h3>📊 Dashboards Power BI que viram rotina de gestão</h3>
-        <p>Indicadores executivos e operacionais com DAX, Power Query e modelagem de dados — focados na pergunta que a gestão precisa responder, não em enfeite.</p>
+        <p>Indicadores executivos e operacionais com DAX, Power Query e modelagem de dados: KPIs, séries históricas, cruzamento de bases, divergências, alertas e leitura em segundos — focados na pergunta que a gestão precisa responder, não em enfeite. Do painel da presidência ao BI operacional de tickets e rastreio.</p>
         <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">KPIs</span>
       </article>
       <article class="card">
         <h3>🗄️ Dados organizados antes do gráfico</h3>
-        <p>Consultas, ETL, saneamento, modelagem relacional e integração de fontes para o indicador nascer confiável e continuar batendo com a realidade.</p>
+        <p>Consultas, ETL, saneamento, modelagem relacional, integração de fontes, qualidade e governança de dados para o indicador nascer confiável e continuar batendo com a realidade — inclusive quando as bases discordam entre si.</p>
         <span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">ETL</span>
       </article>
       <article class="card">
         <h3>🧩 Sistemas e integração</h3>
-        <p>Quem constrói o dashboard entende também o sistema que gera o dado: desenvolvimento, APIs e evolução de aplicações corporativas.</p>
+        <p>Quem constrói o dashboard entende também o sistema que gera o dado: desenvolvimento full stack, APIs REST, correção de bugs em produção, backlog, requisitos com o negócio e evolução de aplicações corporativas e produtos digitais vendidos online.</p>
         <span class="tag">C#</span><span class="tag">.NET 6/7</span><span class="tag">ASP.NET Core</span><span class="tag">APIs REST</span><span class="tag">Python</span>
       </article>
       <article class="card">
@@ -183,9 +184,20 @@ footer a{color:#fff}
     <h2>Cases, gráficos e entregas</h2>
     <p class="sub">Cada case com nome profissional, onde foi feito, para que serve, o que eu fiz e a prova visual. Nos BI do IVISA, os gráficos abaixo são recriações fiéis dos indicadores agregados: as telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa.</p>
 
+      <article class="card case case-wide">
+        <span class="kicker">Projeto independente · Desde 2009 · Rio e Brasil</span>
+        <h3>MTS INFO — MTS Informática e Consultoria, operação completa de TI desde 2009</h3>
+        <img class="case-img" src="assets/cases/mts-operacao.png" alt="Visual da operação MTS INFO" loading="lazy">
+        <p>Projeto independente que atende <strong>milhares de clientes pelo Rio de Janeiro e pelo Brasil</strong>, além de clientes de expressão e consultoria sob consulta para todo o país. Site e loja próprios, painel de gestão, cupons/orçamentos, conteúdo e o produto APPJUS.</p>
+        <p>Bagagem completa: <strong>montagem</strong> de computadores e servidores sob medida, <strong>manutenção</strong> preventiva/corretiva, <strong>escalabilidade</strong> de infraestrutura, <strong>supervisão</strong> e <strong>atendimento N1, N2 e N3</strong> presencial, a domicílio e remoto com agendamento, retirada de equipamentos com equipe própria, redes cabeadas e Wi-Fi, CFTV e automação, controle de acesso, recuperação de dados com equipamentos próprios, servidores Windows, Active Directory/DNS/DHCP, virtualização, storage, backup, segurança da informação, suporte 24 horas agendado, sites, lojas virtuais, sistemas sob medida, painéis de gestão, cupons/orçamentos, conteúdo digital e produtos próprios como o APPJUS. Atendimento em todo o Rio e Grande Rio e, sob consulta, em todo o Brasil.</p>
+        <p class="result">48 clientes de expressão exibidos, 25 depoimentos LinkedIn/Google e venda online com pagamento e frete para todo o Brasil.</p>
+        <div class="links"><a href="https://www.mtsinforj.com.br/" target="_blank" rel="noopener">Acessar o site da MTS →</a><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/mts-sistemas-e-infraestrutura.md">Case MTS →</a></div>
+      </article>
+
     <article class="card case case-wide">
       <span class="kicker">IVISA-Rio · Rio Saúde · Vigilância Sanitária · Power BI</span>
       <h3>BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência</h3>
+      <img class="case-img" src="assets/cases/bi-executivo.png" alt="Visual do case BI Executivo de Licenciamento" loading="lazy">
       <p><strong>Para que serve:</strong> dar à gestão a visão do licenciamento sanitário do Rio: quem se licenciou, quem foi multado, quem não renovou, divergências entre as bases SINAE e SISVISA e quanto a arrecadação evoluiu. É o painel de decisão da presidência, com 4 páginas de análise.</p>
       <p><strong>O que eu fiz:</strong> atuação no SISVISA em C#/.NET e SQL Server, análise das regras e dos dados que alimentam os indicadores, correções e evolução do sistema por trás do BI.</p>
       <div class="kpis">
@@ -204,6 +216,7 @@ footer a{color:#fff}
         <div class="hbar"><span>Multados 2020</span><div class="track"><div class="fill" style="width:73%"></div></div><b>27.611</b></div>
         <div class="hbar"><span>Multados 2023</span><div class="track"><div class="fill" style="width:100%"></div></div><b>37.788</b></div>
       </div>
+      <p><strong>Bagagem:</strong> modelagem e leitura de indicadores executivos, cruzamento de bases (SINAE × SISVISA), análise de divergências, séries históricas, arrecadação, fiscalização orientada por dados e tradução de regra sanitária complexa em visual de decisão para a presidência.</p>
       <p class="result">De 2.891 licenciados em 2016 para 100.498 em 2024: o BI mostra a escala da regularização sanitária e onde a fiscalização precisa agir.</p>
       <div class="links"><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/sisvisa-vigilancia-sanitaria.md">Case SISVISA completo →</a></div>
     </article>
@@ -211,6 +224,7 @@ footer a{color:#fff}
     <article class="card case case-wide">
       <span class="kicker">IVISA-Rio · ATI/DEV · Power BI · Correção de bugs</span>
       <h3>BI de Gestão de Tickets e Requerimentos — ATI DEV IVISA</h3>
+      <img class="case-img" src="assets/cases/bi-tickets.png" alt="Visual do case BI de Gestão de Tickets" loading="lazy">
       <p><strong>Para que serve:</strong> acompanhar os casos atendidos pela equipe de tecnologia do IVISA — divergências de complexidade/risco, cadastro, CEP e fluxo de licenciamento — mostrando volume por tipo de requerimento, status de resolução e onde a fila trava.</p>
       <p><strong>O que eu fiz:</strong> trabalhei diretamente nos <strong>bugs</strong> e na <strong>criação deste BI</strong>, transformando a fila de incidentes em indicador para priorizar correções.</p>
       <div class="kpis">
@@ -225,6 +239,7 @@ footer a{color:#fff}
         <div class="hbar"><span>Início de fabricação</span><div class="track"><div class="fill" style="width:9%"></div></div><b>8</b></div>
         <div class="hbar"><span>Demais tipos</span><div class="track"><div class="fill" style="width:14%"></div></div><b>13</b></div>
       </div>
+<p><strong>Bagagem:</strong> diagnóstico de causa raiz, correção de bugs em produção, fila de incidentes virando indicador, priorização por tipo/status, filtros por mês/ano/status e leitura operacional para a equipe ATI/DEV decidir onde atacar primeiro.</p>
       <div class="chart"><h4>Quantidade por status</h4>
         <div class="hbar"><span>Resolvido</span><div class="track"><div class="fill y" style="width:100%"></div></div><b>133</b></div>
         <div class="hbar"><span>Resolvido/observação</span><div class="track"><div class="fill" style="width:6%"></div></div><b>7</b></div>
@@ -235,6 +250,7 @@ footer a{color:#fff}
     <article class="card case case-wide">
       <span class="kicker">IVISA-Rio · Power BI · Operação e cobrança</span>
       <h3>BI de Rastreio Postal de Multas e Autos de Infração — AR Digital</h3>
+      <img class="case-img" src="assets/cases/bi-rastreio.png" alt="Visual do case BI de Rastreio Postal" loading="lazy">
       <p><strong>Para que serve:</strong> consultar o envio e a entrega postal das notificações de multas/autos, acompanhando status de entrega, vencimento e valor da receita de cada registro, com busca por número do auto, inscrição, documento, ano e destinatário.</p>
       <p><strong>O que eu fiz:</strong> atuação no ecossistema SISVISA/IVISA que gera e sustenta esses dados, com análise de regra, correções e suporte à operação.</p>
       <div class="flow">
@@ -243,12 +259,14 @@ footer a{color:#fff}
         <div><b>3 · Status Correios</b>Entregue, ausente, mudou-se, desconhecido</div>
         <div><b>4 · Gestão</b>Vencimento e receita acompanhados no BI</div>
       </div>
+      <p><strong>Bagagem:</strong> rastreabilidade postal ponta a ponta, status de entrega dos Correios, controle de vencimento e receita, busca operacional rápida e suporte à cobrança/fiscalização com dado confiável linha a linha.</p>
       <p class="note">Este BI é uma tela operacional de consulta linha a linha, sem gráficos agregados na abertura — por isso a prova visual aqui é o fluxo, e não print da tabela de destinatários.</p>
     </article>
 
     <article class="card case case-wide">
       <span class="kicker">Prefeitura do Rio · CIVITAS · Operação urbana crítica</span>
       <h3>CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana</h3>
+      <img class="case-img" src="assets/cases/civitas-operacao.png" alt="Visual do case CIVITAS — Sustentação" loading="lazy">
       <p><strong>Onde:</strong> ENPRODES / CIVITAS, Prefeitura do Rio. Ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento em 4+ sistemas críticos.</p>
       <div class="flow">
         <div><b>SENTRY</b>Manipulação, implementação e configuração</div>
@@ -258,23 +276,17 @@ footer a{color:#fff}
         <div><b>Miro</b>Acompanhamento organizacional e planejamento</div>
       </div>
       <p>Quadros de acompanhamento organizacional e planejamento no Miro e planilhas de dimensionamento do DC3/VMS são materiais internos de trabalho, com acesso restrito — apresento a organização e os resultados em conversa, sem expor a operação da cidade.</p>
+      <p><strong>Bagagem:</strong> ponto focal entre cliente, fornecedores, suporte e desenvolvimento; sustentação N2/N3, monitoramento Zabbix/Grafana, storage e retenção de vídeo, rede, indicadores de disponibilidade, planejamento no Miro, dimensionamento DC3/VMS e gestão de incidentes em operação que não pode parar.</p>
       <p class="result">~95% de redução no tempo de indisponibilidade operacional reportado no projeto.</p>
       <div class="links"><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/civitas-operacao-urbana.md">Case CIVITAS completo →</a><a href="https://portal.octavesecurity.com/apps/hxgn-dc3-video-calculator/" target="_blank" rel="noopener">Calculadora HxGN dC3 →</a></div>
     </article>
 
     <div class="grid">
       <article class="card case">
-        <span class="kicker">Projeto independente · Desde 2009 · Rio e Brasil</span>
-        <h3>MTS Informática e Consultoria — operação completa de TI</h3>
-        <p>Projeto independente que atende <strong>milhares de clientes pelo Rio de Janeiro e pelo Brasil</strong>, além de clientes de expressão e consultoria sob consulta para todo o país. Site e loja próprios, painel de gestão, cupons/orçamentos, conteúdo e o produto APPJUS.</p>
-        <p>Serviços: manutenção e montagem sob medida, redes e Wi-Fi, CFTV, automação e controle de acesso, recuperação de dados, servidores/virtualização, segurança/backup, sites e sistemas.</p>
-        <p class="result">48 clientes de expressão exibidos, 25 depoimentos LinkedIn/Google e venda online com pagamento e frete para todo o Brasil.</p>
-        <div class="links"><a href="https://www.mtsinforj.com.br/" target="_blank" rel="noopener">Acessar o site da MTS →</a><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/mts-sistemas-e-infraestrutura.md">Case MTS →</a></div>
-      </article>
-      <article class="card case">
         <span class="kicker">SmartLuz · Site institucional · Governança digital</span>
         <h3>SmartLuz — evolução do site institucional</h3>
         <p>Apoio à estruturação do site: nova aba <strong>Institucional</strong> com segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, código de ética e conduta, penalidades, padrões comportamentais e missão, visão e valores — com sequência de fotos do Rio iluminado na tela inicial.</p>
+        <p><strong>Bagagem:</strong> arquitetura de informação, governança digital, políticas institucionais, experiência do visitante, identidade visual com fotos do Rio iluminado e organização de conteúdo corporativo sensível em navegação clara.</p>
         <div class="gallery">
           <img src="assets/cases/smartluz-rio-1.jpg" alt="Rio de Janeiro iluminado à noite, vista aérea de avenida" loading="lazy">
           <img src="assets/cases/smartluz-rio-2.jpg" alt="Orla de Copacabana iluminada à noite, vista aérea" loading="lazy">
@@ -284,13 +296,17 @@ footer a{color:#fff}
       <article class="card case">
         <span class="kicker">BB Info RJ · E-commerce · WordPress/WooCommerce</span>
         <h3>BB Info RJ — auxílio e confecção de e-commerce de informática</h3>
+      <img class="case-img" src="assets/cases/bbinfo-ecommerce.png" alt="Visual do case BB Info RJ — auxílio" loading="lazy">
         <p>Loja de PCs gamer e home office sob medida no Centro do Rio, com catálogo por categoria, filtros por marca, promoções e páginas de produto. Auxílio e confecção do site/loja virtual.</p>
+        <p><strong>Bagagem:</strong> estrutura de catálogo, categorias, filtros por marca, páginas de produto, promoções, jornada de compra de PC sob medida e base WordPress/WooCommerce pronta para vender.</p>
         <div class="links"><a href="https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/" target="_blank" rel="noopener">Ver a loja — PC Gamer Padrão →</a></div>
       </article>
       <article class="card case">
         <span class="kicker">Produto digital · Vendido online</span>
         <h3>APPJUS — caixa, empréstimos e CRM para pessoa física</h3>
+      <img class="case-img" src="assets/cases/appjus-produto.png" alt="Visual do case APPJUS — caixa" loading="lazy">
         <p>Sistema vendido por R$ 99 vitalício, com pagamento online, liberação automática, segurança reforçada, manual e divulgação própria. Construído e evoluído com apoio de IA, com regra de cálculo e segurança sob meu controle.</p>
+        <p><strong>Bagagem:</strong> regra financeira completa (juros, atraso, pausa, relatórios), CRM de clientes, pagamento e liberação automática, segurança auditada, painel administrativo, manual, treinamento e divulgação — produto inteiro, do código à venda.</p>
         <div class="links"><a href="https://mtsappjus.mtsappjus.workers.dev" target="_blank" rel="noopener">Conhecer o APPJUS →</a></div>
       </article>
     </div>
@@ -319,31 +335,31 @@ footer a{color:#fff}
 
   <section id="trajetoria">
     <h2>Trajetória</h2>
-    <p class="sub">Do suporte N2/N3 à análise sênior de sistemas críticos — sempre entre o negócio e a tecnologia.</p>
+    <p class="sub">Começa pela MTS INFO, meu projeto independente desde 2009, e passa por operação urbana crítica, vigilância sanitária e telecom — sempre entre o negócio e a tecnologia, com bagagem de infraestrutura, sistemas, dados e atendimento.</p>
     <div class="timeline">
+      <article class="job">
+        <h3>MTS INFO — MTS Informática e Consultoria · Fundador e consultor</h3>
+        <span class="when">jun/2009 – atual · Rio de Janeiro e Brasil</span>
+        <p>Projeto independente atendendo <strong>milhares de clientes pelo Rio de Janeiro e pelo Brasil</strong>. Consultoria completa de TI para pessoas, PMEs e clientes corporativos: montagem e manutenção sob medida, escalabilidade de infraestrutura, supervisão e atendimento N1/N2/N3 presencial, a domicílio e remoto, redes cabeadas/Wi-Fi, CFTV, automação e controle de acesso, recuperação de dados, servidores Windows, Active Directory/DNS/DHCP, virtualização, storage, backup e segurança. Também sistemas, sites, lojas virtuais, painéis de gestão, cupons/orçamentos, conteúdo digital e o produto APPJUS vendido online. 48 clientes de expressão, 25 depoimentos no LinkedIn/Google e suporte 24 horas agendado.</p>
+        <div class="links"><a href="https://www.mtsinforj.com.br/" target="_blank" rel="noopener">Acessar o site da MTS →</a></div>
+      </article>
       <article class="job">
         <h3>ENPRODES — Analista de Sistemas Sênior · CIVITAS / Prefeitura do Rio</h3>
         <span class="when">set/2025 – fev/2026</span>
-        <p>Ponto focal técnico em 4+ sistemas de operação urbana, sustentação, integrações e indicadores Power BI.</p>
+        <p>Ponto focal técnico em 4+ sistemas críticos de operação urbana: SENTRY e HxGN dC3/VMS (manipulação, implementação e configuração), storage, rede, monitoramento Zabbix/Grafana, indicadores Power BI/KPIs, acompanhamento organizacional no Miro e dimensionamento DC3/VMS. Interface entre cliente, fornecedores, suporte e desenvolvimento, com melhorias associadas a ~95% de redução no tempo de indisponibilidade operacional reportado.</p>
       </article>
       <article class="job">
         <h3>Rio Saúde / IVISA-Rio — Analista de Sistemas · SISVISA</h3>
         <span class="when">jul/2023 – fev/2025</span>
-        <p>Desenvolvimento full stack C#/.NET, SQL Server, backlog, incidentes e dashboards de Vigilância Sanitária.</p>
+        <p>Desenvolvimento full stack em C#, ASP.NET Core/.NET 6/7, APIs REST e SQL Server no sistema de Vigilância Sanitária: requisitos com o negócio, backlog, incidentes, correções em produção e dashboards Power BI por região. Atuação direta nos BI Executivo (licenciamento/multas/arrecadação), de Tickets ATI DEV (bugs e criação) e de Rastreio de Multas/AR.</p>
       </article>
       <article class="job">
         <h3>Vivo Rio — Analista de TI / Suporte a Sistemas</h3>
         <span class="when">jan/2023 – nov/2023</span>
-        <p>Suporte N2/N3, diagnóstico de hardware, software e redes, apoio ao sistema COLIBRI (Python) e seus indicadores.</p>
-      </article>
-      <article class="job">
-        <h3>MTS Informática e Consultoria — Autônomo</h3>
-        <span class="when">jun/2009 – atual</span>
-        <p>Consultoria completa para PMEs e clientes corporativos: infraestrutura, sistemas, sites e e-commerce.</p>
+        <p>Suporte N2/N3 em ambiente corporativo de telecom: diagnóstico de hardware, software e redes, atendimento a usuários e áreas internas, apoio ao sistema COLIBRI em Python e aos seus indicadores, com foco em resolver na causa e não só no sintoma.</p>
       </article>
     </div>
   </section>
-
   <section>
     <h2>Como eu trabalho</h2>
     <p class="sub">Método simples e direto, para o indicador nascer certo e continuar útil.</p>
