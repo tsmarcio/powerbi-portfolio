@@ -103,7 +103,7 @@ Suporte N2/N3, hardware/software/redes e apoio ao sistema COLIBRI (Python) e seu
 
 ## 🤖 IA — estudos e implementações
 
-Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analytics preditivo, Data Warehouse/Data Lake, Governança de Dados), especialização em Ciência de Dados e Big Data (FAAL), **inscrição realizada** na pós em **IA Aplicada a Dados Corporativos do IFRJ** (inscrito, ainda não cursando) e implementações reais: visão computacional com APIs de IA em Python, o produto digital **APPJUS** e a operação digital automatizada da **MTS**.
+Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analytics preditivo, Data Warehouse/Data Lake, Governança de Dados), especialização em Ciência de Dados e Big Data (FAAL), **Pós-graduação em IA Aplicada a Dados Corporativos — IFRJ** e implementações reais: visão computacional com APIs de IA em Python, o produto digital **APPJUS** e a operação digital automatizada da **MTS**.
 
 ➡️ [Estudos, cases e implementações com IA](projetos/ia-estudos-e-implementacao.md)
 
@@ -129,7 +129,7 @@ Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analyti
 ## Formação e certificações
 
 - Estudos de pós-graduação em **Ciência de Dados e Analytics** — PUC-Rio (disciplinas aprovadas em Machine Learning, Analytics preditivo, Data Warehouse/Data Lake e Governança de Dados)
-- Inscrição realizada na pós-graduação em **Inteligência Artificial Aplicada a Dados Corporativos** — Instituto Federal (IFRJ), processo 33/2026 (inscrito, ainda não cursando)
+- **Pós-graduação em IA Aplicada a Dados Corporativos — IFRJ**
 - Especialização em **Ciência de Dados e Big Data** — FAAL
 - Tecnólogo em **Análise e Desenvolvimento de Sistemas** — Estácio/UNESA
 - **HxGN dC3 Video System Administrator** · **Scrum Master Professional Certificate** (CertiProf) · Gestão de Projetos / fundamentos PMP (VEDUCA/USP) · AWS Planning a Generative AI Project
