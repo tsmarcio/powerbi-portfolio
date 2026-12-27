@@ -103,7 +103,8 @@ footer a{color:#fff}
 .flow div{flex:1;min-width:130px;background:#e9f1f8;border:1px solid #c9dcee;border-radius:12px;padding:12px;font-size:.9rem}
 .flow b{display:block;color:var(--navy)}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
-.case-img{width:100%;height:auto;border-radius:14px;margin:14px 0;border:1px solid #2b3a52}
+.project-menu{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 26px}.project-menu a{background:#f5c542;color:#111;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:999px}.project-menu a:hover{filter:brightness(1.08)}
+    .case-img{width:100%;height:auto;border-radius:14px;margin:14px 0;border:1px solid #2b3a52}
     .gallery img{width:100%;height:190px;object-fit:cover;border-radius:12px;display:block}
 .note{font-size:.9rem;color:var(--muted)}
 .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
@@ -183,8 +184,13 @@ footer a{color:#fff}
   <section id="cases">
     <h2>Cases, gráficos e entregas</h2>
     <p class="sub">Cada case com nome profissional, onde foi feito, para que serve, o que eu fiz e a prova visual. Nos BI do IVISA, os gráficos abaixo são recriações fiéis dos indicadores agregados: as telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa.</p>
+    <nav class="project-menu" aria-label="Escolha o projeto">
+      <strong>👉 Escolha o projeto:</strong>
+      <a href="#projeto-mts">MTS INFO</a><a href="#projeto-bi-executivo">BI Executivo IVISA</a><a href="#projeto-bi-tickets">BI Tickets ATI DEV</a><a href="#projeto-bi-rastreio">BI Rastreio de Multas</a><a href="#projeto-civitas">CIVITAS</a><a href="#projeto-smartluz">SmartLuz</a><a href="#projeto-ecommerce-ti">E-commerce de TI</a><a href="#projeto-appjus">APPJUS</a>
+    </nav>
 
-      <article class="card case case-wide">
+
+      <article class="card case case-wide" id="projeto-mts">
         <span class="kicker">Projeto independente · Desde 2009 · Rio e Brasil</span>
         <h3>MTS INFO — MTS Informática e Consultoria, operação completa de TI desde 2009</h3>
         <img class="case-img" src="assets/cases/print-mts.png" alt="Print tratado, dados sigilosos ocultos — da operação MTS INFO" loading="lazy">
@@ -194,7 +200,7 @@ footer a{color:#fff}
         <div class="links"><a href="https://www.mtsinforj.com.br/" target="_blank" rel="noopener">Acessar o site da MTS →</a><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/mts-sistemas-e-infraestrutura.md">Case MTS →</a></div>
       </article>
 
-    <article class="card case case-wide">
+    <article class="card case case-wide" id="projeto-bi-executivo">
       <span class="kicker">IVISA-Rio · Rio Saúde · Vigilância Sanitária · Power BI</span>
       <h3>BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência</h3>
       <img class="case-img" src="assets/cases/print-bi-executivo.png" alt="Print tratado, dados sigilosos ocultos — do case BI Executivo de Licenciamento" loading="lazy">
@@ -221,7 +227,7 @@ footer a{color:#fff}
       <div class="links"><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/sisvisa-vigilancia-sanitaria.md">Case SISVISA completo →</a></div>
     </article>
 
-    <article class="card case case-wide">
+    <article class="card case case-wide" id="projeto-bi-tickets">
       <span class="kicker">IVISA-Rio · ATI/DEV · Power BI · Correção de bugs</span>
       <h3>BI de Gestão de Tickets e Requerimentos — ATI DEV IVISA</h3>
       <img class="case-img" src="assets/cases/print-bi-tickets.png" alt="Print tratado, dados sigilosos ocultos — do case BI de Gestão de Tickets" loading="lazy">
@@ -247,7 +253,7 @@ footer a{color:#fff}
       </div>
     </article>
 
-    <article class="card case case-wide">
+    <article class="card case case-wide" id="projeto-bi-rastreio">
       <span class="kicker">IVISA-Rio · Power BI · Operação e cobrança</span>
       <h3>BI de Rastreio Postal de Multas e Autos de Infração — AR Digital</h3>
       <img class="case-img" src="assets/cases/print-bi-rastreio.png" alt="Print tratado, dados sigilosos ocultos — do case BI de Rastreio Postal" loading="lazy">
@@ -263,7 +269,7 @@ footer a{color:#fff}
       <p class="note">Este BI é uma tela operacional de consulta linha a linha, sem gráficos agregados na abertura — por isso a prova visual aqui é o fluxo, e não print da tabela de destinatários.</p>
     </article>
 
-    <article class="card case case-wide">
+    <article class="card case case-wide" id="projeto-civitas">
       <span class="kicker">Prefeitura do Rio · CIVITAS · Operação urbana crítica</span>
       <h3>CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana</h3>
       <img class="case-img" src="assets/cases/print-civitas.png" alt="Print tratado, dados sigilosos ocultos — do case CIVITAS — Sustentação" loading="lazy">
@@ -282,7 +288,7 @@ footer a{color:#fff}
     </article>
 
     <div class="grid">
-      <article class="card case">
+      <article class="card case" id="projeto-smartluz">
         <span class="kicker">SmartLuz · Site institucional · Governança digital</span>
         <h3>SmartLuz — evolução do site institucional</h3>
         <p>Apoio à estruturação do site: nova aba <strong>Institucional</strong> com segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, código de ética e conduta, penalidades, padrões comportamentais e missão, visão e valores — com sequência de fotos do Rio iluminado na tela inicial.</p>
@@ -293,7 +299,7 @@ footer a{color:#fff}
           <img src="assets/cases/smartluz-rio-3.jpg" alt="Arcos da Lapa com iluminação colorida à noite" loading="lazy">
         </div>
       </article>
-      <article class="card case">
+      <article class="card case" id="projeto-ecommerce-ti">
         <span class="kicker">E-commerce de TI · E-commerce · WordPress/WooCommerce</span>
         <h3>E-commerce de TI — auxílio e confecção de loja virtual de informática</h3>
       <img class="case-img" src="assets/cases/print-ecommerce-ti.png" alt="Print tratado, dados sigilosos ocultos — do case E-commerce de TI — auxílio" loading="lazy">
@@ -301,7 +307,7 @@ footer a{color:#fff}
         <p><strong>Bagagem:</strong> estrutura de catálogo, categorias, filtros por marca, páginas de produto, promoções, jornada de compra de PC sob medida e base WordPress/WooCommerce pronta para vender.</p>
         <div class="links"><a href="https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/" target="_blank" rel="noopener">Ver a loja — PC Gamer Padrão →</a></div>
       </article>
-      <article class="card case">
+      <article class="card case" id="projeto-appjus">
         <span class="kicker">Produto digital · Vendido online</span>
         <h3>APPJUS — caixa, empréstimos e CRM para pessoa física</h3>
       <img class="case-img" src="assets/cases/print-appjus.png" alt="Print tratado, dados sigilosos ocultos — do case APPJUS — caixa" loading="lazy">
