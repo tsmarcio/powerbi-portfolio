@@ -103,7 +103,8 @@ footer a{color:#fff}
 .flow div{flex:1;min-width:130px;background:#e9f1f8;border:1px solid #c9dcee;border-radius:12px;padding:12px;font-size:.9rem}
 .flow b{display:block;color:var(--navy)}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
-.project-menu{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 26px}.project-menu a{background:#f5c542;color:#111;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:999px}.project-menu a:hover{filter:brightness(1.08)}
+.cases-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}@media(max-width:760px){.cases-grid{grid-template-columns:1fr}}.case .more-content{display:none}.case.open .more-content{display:block}.mais-btn{background:#f5c542;color:#111;border:0;font-weight:800;padding:10px 22px;border-radius:999px;cursor:pointer;margin-top:12px}.doc-link{display:inline-block;margin-left:10px;font-weight:700}
+    .project-menu{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 26px}.project-menu a{background:#f5c542;color:#111;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:999px}.project-menu a:hover{filter:brightness(1.08)}
     .case-img{width:100%;height:auto;border-radius:14px;margin:14px 0;border:1px solid #2b3a52}
     .gallery img{width:100%;height:190px;object-fit:cover;border-radius:12px;display:block}
 .note{font-size:.9rem;color:var(--muted)}
@@ -190,21 +191,27 @@ footer a{color:#fff}
     </nav>
 
 
-      <article class="card case case-wide" id="projeto-mts">
+    <div class="cases-grid">
+      <article class="card case" id="projeto-mts">
         <span class="kicker">Projeto independente · Desde 2009 · Rio e Brasil</span>
         <h3>MTS INFO — MTS Informática e Consultoria, operação completa de TI desde 2009</h3>
         <img class="case-img" src="assets/cases/print-mts-real.png" alt="Print tratado, dados sigilosos ocultos — da operação MTS INFO" loading="lazy">
         <p>Projeto independente que atende <strong>milhares de clientes pelo Rio de Janeiro e pelo Brasil</strong>, além de clientes de expressão e consultoria sob consulta para todo o país. Site e loja próprios, painel de gestão, cupons/orçamentos, conteúdo e o produto APPJUS.</p>
+        <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="documentacao/sistemas/01-Site-e-Loja-MTS.pdf" target="_blank" rel="noopener">📄 Documentação MTS →</a>
+        <div class="more-content">
         <p>Bagagem completa: <strong>montagem</strong> de computadores e servidores sob medida, <strong>manutenção</strong> preventiva/corretiva, <strong>escalabilidade</strong> de infraestrutura, <strong>supervisão</strong> e <strong>atendimento N1, N2 e N3</strong> presencial, a domicílio e remoto com agendamento, retirada de equipamentos com equipe própria, redes cabeadas e Wi-Fi, CFTV e automação, controle de acesso, recuperação de dados com equipamentos próprios, servidores Windows, Active Directory/DNS/DHCP, virtualização, storage, backup, segurança da informação, suporte 24 horas agendado, sites, lojas virtuais, sistemas sob medida, painéis de gestão, cupons/orçamentos, conteúdo digital e produtos próprios como o APPJUS. Atendimento em todo o Rio e Grande Rio e, sob consulta, em todo o Brasil.</p>
         <p class="result">48 clientes de expressão exibidos, 25 depoimentos LinkedIn/Google e venda online com pagamento e frete para todo o Brasil.</p>
         <div class="links"><a href="https://www.mtsinforj.com.br/" target="_blank" rel="noopener">Acessar o site da MTS →</a><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/mts-sistemas-e-infraestrutura.md">Case MTS →</a></div>
+      </div>
       </article>
 
-    <article class="card case case-wide" id="projeto-bi-executivo">
+    <article class="card case" id="projeto-bi-executivo">
       <span class="kicker">IVISA-Rio · Rio Saúde · Vigilância Sanitária · Power BI</span>
       <h3>BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência</h3>
       <img class="case-img" src="assets/cases/print-bi-executivo.png" alt="Print tratado, dados sigilosos ocultos — do case BI Executivo de Licenciamento" loading="lazy">
       <p><strong>Para que serve:</strong> dar à gestão a visão do licenciamento sanitário do Rio: quem se licenciou, quem foi multado, quem não renovou, divergências entre as bases SINAE e SISVISA e quanto a arrecadação evoluiu. É o painel de decisão da presidência, com 4 páginas de análise.</p>
+        <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="documentacao/cases/08-BI-Executivo-IVISA.pdf" target="_blank" rel="noopener">📄 Documentação do case →</a>
+        <div class="more-content">
       <p><strong>O que eu fiz:</strong> atuação no SISVISA em C#/.NET e SQL Server, análise das regras e dos dados que alimentam os indicadores, correções e evolução do sistema por trás do BI.</p>
       <div class="kpis">
         <div class="kpi"><b>100.498</b><span>licenciados em 2024</span></div>
@@ -225,13 +232,16 @@ footer a{color:#fff}
       <p><strong>Bagagem:</strong> modelagem e leitura de indicadores executivos, cruzamento de bases (SINAE × SISVISA), análise de divergências, séries históricas, arrecadação, fiscalização orientada por dados e tradução de regra sanitária complexa em visual de decisão para a presidência.</p>
       <p class="result">De 2.891 licenciados em 2016 para 100.498 em 2024: o BI mostra a escala da regularização sanitária e onde a fiscalização precisa agir.</p>
       <div class="links"><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/sisvisa-vigilancia-sanitaria.md">Case SISVISA completo →</a></div>
+</div>
     </article>
 
-    <article class="card case case-wide" id="projeto-bi-tickets">
+    <article class="card case" id="projeto-bi-tickets">
       <span class="kicker">IVISA-Rio · ATI/DEV · Power BI · Correção de bugs</span>
       <h3>BI de Gestão de Tickets e Requerimentos — ATI DEV IVISA</h3>
       <img class="case-img" src="assets/cases/print-bi-tickets.png" alt="Print tratado, dados sigilosos ocultos — do case BI de Gestão de Tickets" loading="lazy">
       <p><strong>Para que serve:</strong> acompanhar os casos atendidos pela equipe de tecnologia do IVISA — divergências de complexidade/risco, cadastro, CEP e fluxo de licenciamento — mostrando volume por tipo de requerimento, status de resolução e onde a fila trava.</p>
+        <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="documentacao/cases/09-BI-Tickets-ATI-DEV-IVISA.pdf" target="_blank" rel="noopener">📄 Documentação do case →</a>
+        <div class="more-content">
       <p><strong>O que eu fiz:</strong> trabalhei diretamente nos <strong>bugs</strong> e na <strong>criação deste BI</strong>, transformando a fila de incidentes em indicador para priorizar correções.</p>
       <div class="kpis">
         <div class="kpi"><b>146</b><span>total de tickets</span></div>
@@ -251,13 +261,16 @@ footer a{color:#fff}
         <div class="hbar"><span>Resolvido/observação</span><div class="track"><div class="fill" style="width:6%"></div></div><b>7</b></div>
         <div class="hbar"><span>Em análise</span><div class="track"><div class="fill" style="width:5%"></div></div><b>6</b></div>
       </div>
+</div>
     </article>
 
-    <article class="card case case-wide" id="projeto-bi-rastreio">
+    <article class="card case" id="projeto-bi-rastreio">
       <span class="kicker">IVISA-Rio · Power BI · Operação e cobrança</span>
       <h3>BI de Rastreio Postal de Multas e Autos de Infração — AR Digital</h3>
       <img class="case-img" src="assets/cases/print-bi-rastreio.png" alt="Print tratado, dados sigilosos ocultos — do case BI de Rastreio Postal" loading="lazy">
       <p><strong>Para que serve:</strong> consultar o envio e a entrega postal das notificações de multas/autos, acompanhando status de entrega, vencimento e valor da receita de cada registro, com busca por número do auto, inscrição, documento, ano e destinatário.</p>
+        <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="documentacao/cases/10-BI-Rastreio-Multas-AR-IVISA.pdf" target="_blank" rel="noopener">📄 Documentação do case →</a>
+        <div class="more-content">
       <p><strong>O que eu fiz:</strong> atuação no ecossistema SISVISA/IVISA que gera e sustenta esses dados, com análise de regra, correções e suporte à operação.</p>
       <div class="flow">
         <div><b>1 · Auto emitido</b>Notificação gerada no fluxo sanitário</div>
@@ -267,13 +280,16 @@ footer a{color:#fff}
       </div>
       <p><strong>Bagagem:</strong> rastreabilidade postal ponta a ponta, status de entrega dos Correios, controle de vencimento e receita, busca operacional rápida e suporte à cobrança/fiscalização com dado confiável linha a linha.</p>
       <p class="note">Este BI é uma tela operacional de consulta linha a linha, sem gráficos agregados na abertura — por isso a prova visual aqui é o fluxo, e não print da tabela de destinatários.</p>
+</div>
     </article>
 
-    <article class="card case case-wide" id="projeto-civitas">
+    <article class="card case" id="projeto-civitas">
       <span class="kicker">Prefeitura do Rio · CIVITAS · Operação urbana crítica</span>
       <h3>CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana</h3>
       <img class="case-img" src="assets/cases/print-civitas.png" alt="Print tratado, dados sigilosos ocultos — do case CIVITAS — Sustentação" loading="lazy">
       <p><strong>Onde:</strong> ENPRODES / CIVITAS, Prefeitura do Rio. Ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento em 4+ sistemas críticos.</p>
+        <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="documentacao/cases/11-CIVITAS-SENTRY-DC3-VMS-Miro.pdf" target="_blank" rel="noopener">📄 Documentação do case →</a>
+        <div class="more-content">
       <div class="flow">
         <div><b>SENTRY</b>Manipulação, implementação e configuração</div>
         <div><b>HxGN dC3 / VMS</b>Vídeo-monitoramento: manipulação, implementação e configuração</div>
@@ -285,36 +301,46 @@ footer a{color:#fff}
       <p><strong>Bagagem:</strong> ponto focal entre cliente, fornecedores, suporte e desenvolvimento; sustentação N2/N3, monitoramento Zabbix/Grafana, storage e retenção de vídeo, rede, indicadores de disponibilidade, planejamento no Miro, dimensionamento DC3/VMS e gestão de incidentes em operação que não pode parar.</p>
       <p class="result">~95% de redução no tempo de indisponibilidade operacional reportado no projeto.</p>
       <div class="links"><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/civitas-operacao-urbana.md">Case CIVITAS completo →</a><a href="https://portal.octavesecurity.com/apps/hxgn-dc3-video-calculator/" target="_blank" rel="noopener">Calculadora HxGN dC3 →</a></div>
+</div>
     </article>
 
-    <div class="grid">
       <article class="card case" id="projeto-smartluz">
         <span class="kicker">SmartLuz · Site institucional · Governança digital</span>
         <h3>SmartLuz — evolução do site institucional</h3>
         <p>Apoio à estruturação do site: nova aba <strong>Institucional</strong> com segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, código de ética e conduta, penalidades, padrões comportamentais e missão, visão e valores — com sequência de fotos do Rio iluminado na tela inicial.</p>
+        <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="documentacao/cases/12-SmartLuz-Site-Institucional.pdf" target="_blank" rel="noopener">📄 Documentação do case →</a>
+        <div class="more-content">
         <p><strong>Bagagem:</strong> arquitetura de informação, governança digital, políticas institucionais, experiência do visitante, identidade visual com fotos do Rio iluminado e organização de conteúdo corporativo sensível em navegação clara.</p>
         <div class="gallery">
           <img src="assets/cases/smartluz-rio-1.jpg" alt="Rio de Janeiro iluminado à noite, vista aérea de avenida" loading="lazy">
           <img src="assets/cases/smartluz-rio-2.jpg" alt="Orla de Copacabana iluminada à noite, vista aérea" loading="lazy">
           <img src="assets/cases/smartluz-rio-3.jpg" alt="Arcos da Lapa com iluminação colorida à noite" loading="lazy">
         </div>
+      </div>
       </article>
       <article class="card case" id="projeto-ecommerce-ti">
         <span class="kicker">E-commerce de TI · E-commerce · WordPress/WooCommerce</span>
         <h3>E-commerce de TI — auxílio e confecção de loja virtual de informática</h3>
       <img class="case-img" src="assets/cases/print-ecommerce-ti.png" alt="Print tratado, dados sigilosos ocultos — do case E-commerce de TI — auxílio" loading="lazy">
         <p>Loja de PCs gamer e home office sob medida no Centro do Rio, com catálogo por categoria, filtros por marca, promoções e páginas de produto. Auxílio e confecção do site/loja virtual.</p>
+        <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/" target="_blank" rel="noopener">🛒 Ver a loja →</a>
+        <div class="more-content">
         <p><strong>Bagagem:</strong> estrutura de catálogo, categorias, filtros por marca, páginas de produto, promoções, jornada de compra de PC sob medida e base WordPress/WooCommerce pronta para vender.</p>
         <div class="links"><a href="https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/" target="_blank" rel="noopener">Ver a loja — PC Gamer Padrão →</a></div>
+      </div>
       </article>
       <article class="card case" id="projeto-appjus">
         <span class="kicker">Produto digital · Vendido online</span>
         <h3>APPJUS — caixa, empréstimos e CRM para pessoa física</h3>
       <img class="case-img" src="assets/cases/print-appjus-real.png" alt="Print tratado, dados sigilosos ocultos — do case APPJUS — caixa" loading="lazy">
         <p>Sistema vendido por R$ 99 vitalício, com pagamento online, liberação automática, segurança reforçada, manual e divulgação própria. Construído e evoluído com apoio de IA, com regra de cálculo e segurança sob meu controle.</p>
+        <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="documentacao/sistemas/03-APPJUS.pdf" target="_blank" rel="noopener">📄 Documentação APPJUS →</a>
+        <div class="more-content">
         <p><strong>Bagagem:</strong> regra financeira completa (juros, atraso, pausa, relatórios), CRM de clientes, pagamento e liberação automática, segurança auditada, painel administrativo, manual, treinamento e divulgação — produto inteiro, do código à venda.</p>
         <div class="links"><a href="https://mtsappjus.mtsappjus.workers.dev" target="_blank" rel="noopener">Conhecer o APPJUS →</a></div>
+      </div>
       </article>
+    </div>
     </div>
   </section>
 
