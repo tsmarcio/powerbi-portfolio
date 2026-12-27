@@ -41,3 +41,6 @@ Cada sistema tem o seu documento próprio, completo e independente: pode ser lid
 - Linktree: https://linktr.ee/marcioteles01
 - GitHub: https://github.com/tsmarcio
 - LinkedIn: https://www.linkedin.com/in/marcio-teles-63191387/
+
+
+> Nomes oficiais dos projetos: MTSINFORJ - Site, Loja e Painel; IVISA - BI Executivo; IVISA - BI Ticket(SLA) ATI/DEV; IVISA - BI Rastreio de Multas; PREFEITURA RJ - Projeto CIVITAS; SMARTLUZ - Site Institucional; E-COMMERCE DE TI - Loja Virtual; MTSINFORJ - Sistema APPJUS; MÁRCIO TELES - Projetos Realizados; VIVORIO - Sistemas COLIBRI e OMIE.
