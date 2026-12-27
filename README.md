@@ -79,7 +79,7 @@ Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): cat�
 ➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
 
 ### 8. APPJUS — produto digital vendido online
-![Visual APPJUS](assets/cases/print-appjus.png)
+![Visual APPJUS](assets/cases/print-appjus-real.png)
 Caixa, empréstimos e CRM para pessoa física, R$ 99 vitalício, pagamento e liberação automática, segurança auditada, painel administrativo, manual e treinamento. **Bagagem:** produto inteiro, da regra financeira à venda e divulgação.
 ➡️ [Conhecer o APPJUS](https://mtsappjus.mtsappjus.workers.dev)
 
