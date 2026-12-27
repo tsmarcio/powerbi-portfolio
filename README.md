@@ -48,13 +48,13 @@ Infraestrutura completa, do equipamento ao monitoramento: **montagem** sob medid
 **👉 Escolha o projeto (link individual de cada um):** [MTS INFO](https://tsmarcio.github.io/powerbi-portfolio/#projeto-mts) · [BI Executivo IVISA](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-executivo) · [BI Tickets ATI DEV](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-tickets) · [BI Rastreio de Multas](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-rastreio) · [CIVITAS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-civitas) · [SmartLuz](https://tsmarcio.github.io/powerbi-portfolio/#projeto-smartluz) · [E-commerce de TI](https://tsmarcio.github.io/powerbi-portfolio/#projeto-ecommerce-ti) · [APPJUS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-appjus)
 
 ### 1. MTS INFO — MTS Informática e Consultoria, operação completa de TI desde 2009
-![Visual MTS INFO](assets/cases/print-mts-real.png)
+![Visual MTS INFO](assets/cases/print-mts-sem-valores.png)
 Projeto independente atendendo **milhares de clientes pelo Rio de Janeiro e pelo Brasil**. Bagagem completa: montagem e manutenção sob medida, escalabilidade de infraestrutura, supervisão e atendimento N1/N2/N3 presencial, a domicílio e remoto, redes cabeadas/Wi-Fi, CFTV, automação, controle de acesso, recuperação de dados, servidores Windows, Active Directory/DNS/DHCP, virtualização, storage, backup, segurança, suporte 24h agendado, site e loja próprios, painel de gestão, cupons/orçamentos, conteúdo digital e o produto APPJUS. **Prova:** 48 clientes de expressão, 25 depoimentos LinkedIn/Google, venda online para todo o Brasil.
 ➡️ [Acessar o site da MTS](https://www.mtsinforj.com.br/) · [Case MTS](projetos/mts-sistemas-e-infraestrutura.md)
 
 ### 2. BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência (IVISA-Rio)
-![Visual BI Executivo IVISA](assets/cases/print-bi-executivo.png)
-**Para que serve:** visão gerencial do licenciamento sanitário do Rio — licenciados, multados, não renovados, divergências SINAE × SISVISA e arrecadação, em 4 páginas de análise para a presidência. **Bagagem:** cruzamento de bases, séries históricas, fiscalização orientada por dados e regra sanitária complexa traduzida em decisão. **Prova:** 100.498 licenciados em 2024 (2.891 em 2016), 37.788 multados em 2023, 393.889 IMs ativas sem licença em 2024, R$ 61,3 mi de arrecadação LSF em 2024. Atuação no SISVISA em C#/.NET e SQL Server.
+![Visual BI Executivo IVISA](assets/cases/print-bi-executivo-sem-valores.png)
+**Para que serve:** visão gerencial do licenciamento sanitário do Rio — licenciados, multados, não renovados, divergências SINAE × SISVISA e arrecadação, em 4 páginas de análise para a presidência. **Bagagem:** cruzamento de bases, séries históricas, fiscalização orientada por dados e regra sanitária complexa traduzida em decisão. **Prova:** 100.498 licenciados em 2024 (2.891 em 2016), 37.788 multados em 2023, 393.889 IMs ativas sem licença em 2024 e arrecadação LSF acompanhada. Atuação no SISVISA em C#/.NET e SQL Server.
 
 ### 3. BI de Gestão de Tickets e Requerimentos — ATI DEV IVISA
 ![Visual BI Tickets ATI DEV](assets/cases/print-bi-tickets.png)
@@ -79,8 +79,8 @@ Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): cat�
 ➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
 
 ### 8. APPJUS — produto digital vendido online
-![Visual APPJUS](assets/cases/print-appjus-real.png)
-Caixa, empréstimos e CRM para pessoa física, R$ 99 vitalício, pagamento e liberação automática, segurança auditada, painel administrativo, manual e treinamento. **Bagagem:** produto inteiro, da regra financeira à venda e divulgação.
+![Visual APPJUS](assets/cases/print-appjus-quadrado.png)
+Caixa, empréstimos e CRM para pessoa física, pagamento e liberação automática, segurança auditada, painel administrativo, manual e treinamento. **Bagagem:** produto inteiro, da regra financeira à venda e divulgação.
 ➡️ [Conhecer o APPJUS](https://mtsappjus.mtsappjus.workers.dev)
 
 ---
