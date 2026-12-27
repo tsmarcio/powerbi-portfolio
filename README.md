@@ -1,4 +1,4 @@
-# Márcio Teles da Silva — Power BI, Dados e Sistemas
+# 🏆 TOP — Márcio Teles · Dados, Sistemas e Infraestrutura de TI
 
 ### Transformo dados operacionais em decisão — e sustento o sistema por trás deles.
 
@@ -43,27 +43,27 @@ Infraestrutura completa, do equipamento ao monitoramento: **montagem** sob medid
 
 ## Cases, gráficos e entregas
 
-> Começa pela **MTS INFO**, meu projeto independente desde 2009. Nos BI do IVISA, os visuais são recriações fiéis dos indicadores agregados reais: as telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa. Gráficos completos: https://tsmarcio.github.io/powerbi-portfolio/#cases
+> Começa pela **MTS INFO**, meu projeto independente desde 2009. Nos BI do IVISA, os prints são tratados, com dados sigilosos ocultos, a partir dos indicadores dos indicadores agregados reais: as telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa. Gráficos completos: https://tsmarcio.github.io/powerbi-portfolio/#cases
 
 ### 1. MTS INFO — MTS Informática e Consultoria, operação completa de TI desde 2009
-![Visual MTS INFO](assets/cases/mts-operacao.png)
+![Visual MTS INFO](assets/cases/print-mts.png)
 Projeto independente atendendo **milhares de clientes pelo Rio de Janeiro e pelo Brasil**. Bagagem completa: montagem e manutenção sob medida, escalabilidade de infraestrutura, supervisão e atendimento N1/N2/N3 presencial, a domicílio e remoto, redes cabeadas/Wi-Fi, CFTV, automação, controle de acesso, recuperação de dados, servidores Windows, Active Directory/DNS/DHCP, virtualização, storage, backup, segurança, suporte 24h agendado, site e loja próprios, painel de gestão, cupons/orçamentos, conteúdo digital e o produto APPJUS. **Prova:** 48 clientes de expressão, 25 depoimentos LinkedIn/Google, venda online para todo o Brasil.
 ➡️ [Acessar o site da MTS](https://www.mtsinforj.com.br/) · [Case MTS](projetos/mts-sistemas-e-infraestrutura.md)
 
 ### 2. BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência (IVISA-Rio)
-![Visual BI Executivo IVISA](assets/cases/bi-executivo.png)
+![Visual BI Executivo IVISA](assets/cases/print-bi-executivo.png)
 **Para que serve:** visão gerencial do licenciamento sanitário do Rio — licenciados, multados, não renovados, divergências SINAE × SISVISA e arrecadação, em 4 páginas de análise para a presidência. **Bagagem:** cruzamento de bases, séries históricas, fiscalização orientada por dados e regra sanitária complexa traduzida em decisão. **Prova:** 100.498 licenciados em 2024 (2.891 em 2016), 37.788 multados em 2023, 393.889 IMs ativas sem licença em 2024, R$ 61,3 mi de arrecadação LSF em 2024. Atuação no SISVISA em C#/.NET e SQL Server.
 
 ### 3. BI de Gestão de Tickets e Requerimentos — ATI DEV IVISA
-![Visual BI Tickets ATI DEV](assets/cases/bi-tickets.png)
+![Visual BI Tickets ATI DEV](assets/cases/print-bi-tickets.png)
 **Para que serve:** acompanhar os casos da equipe de tecnologia do IVISA por tipo e status, mostrando onde a fila trava. **Trabalhei diretamente nos bugs e na criação deste BI.** **Bagagem:** causa raiz, correção em produção e fila de incidentes virando indicador de priorização. **Prova:** 146 tickets, 98,9% resolvidos; autodeclaração 93, outorga 32.
 
 ### 4. BI de Rastreio Postal de Multas e Autos de Infração — AR Digital (IVISA-Rio)
-![Visual BI Rastreio de Multas](assets/cases/bi-rastreio.png)
+![Visual BI Rastreio de Multas](assets/cases/print-bi-rastreio.png)
 **Para que serve:** consultar envio e entrega postal das notificações de multas/autos, status dos Correios, vencimento e receita, com busca por auto, inscrição, documento, ano e destinatário. **Bagagem:** rastreabilidade ponta a ponta e suporte à cobrança/fiscalização com dado confiável linha a linha.
 
 ### 5. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana (Prefeitura do Rio)
-![Visual CIVITAS](assets/cases/civitas-operacao.png)
+![Visual CIVITAS](assets/cases/print-civitas.png)
 Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (manipulação, implementação e configuração), storage, rede, monitoramento Zabbix/Grafana, KPIs em Power BI, planejamento no Miro e dimensionamento DC3/VMS (materiais internos, acesso restrito). **Resultado:** ~95% de redução na indisponibilidade operacional reportada.
 ➡️ [Case CIVITAS completo](projetos/civitas-operacao-urbana.md) · [Case SISVISA/IVISA completo](projetos/sisvisa-vigilancia-sanitaria.md)
 
@@ -72,12 +72,12 @@ Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (ma
 Estruturação da aba Institucional (segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, ética e conduta, penalidades, padrões comportamentais, missão/visão/valores) e sequência de fotos do Rio iluminado na tela inicial. **Bagagem:** arquitetura de informação e governança digital corporativa.
 
 ### 7. BB Info RJ — auxílio e confecção de e-commerce de informática
-![Visual BB Info RJ](assets/cases/bbinfo-ecommerce.png)
+![Visual BB Info RJ](assets/cases/print-bbinfo.png)
 Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): catálogo por categoria, filtros por marca, promoções e páginas de produto. **Bagagem:** jornada de compra completa de PC sob medida.
 ➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
 
 ### 8. APPJUS — produto digital vendido online
-![Visual APPJUS](assets/cases/appjus-produto.png)
+![Visual APPJUS](assets/cases/print-appjus.png)
 Caixa, empréstimos e CRM para pessoa física, R$ 99 vitalício, pagamento e liberação automática, segurança auditada, painel administrativo, manual e treinamento. **Bagagem:** produto inteiro, da regra financeira à venda e divulgação.
 ➡️ [Conhecer o APPJUS](https://mtsappjus.mtsappjus.workers.dev)
 
