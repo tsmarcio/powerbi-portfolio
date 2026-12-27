@@ -83,10 +83,43 @@ Projeto independente atendendo **milhares de clientes pelo Rio de Janeiro e pelo
 **Para que serve:** visão gerencial das capacitações ofertadas pelo IVISA-Rio (cursos, eventos, palestras e oficinas do SisCursos) em uma tela: ações, turmas, inscritos, participantes, certificados, vagas ociosas, ausência e aprovação, com filtros de período, tipo, modalidade, público e coordenação responsável. **Fiz esse BI e a análise de dados** durante minha atuação na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025); a tela mostra o recorte de 09/01/2023 a 30/11/2023, somente agregados. **Bagagem:** modelagem de dados, definição/validação de KPIs, medidas DAX, validação cruzada de totais e leitura gerencial do funil vaga → inscrição → presença → aprovação → certificado. **Prova:** 135 capacitações, 342 turmas/atividades, 24.508 inscritos, 15.658 participantes, 13.561 certificados; 26,54% de vagas ociosas, 36,11% de ausência e 94,36% de aprovação de quem participa.
 ➡️ [Documentação do case](documentacao/cases/17-BI-SISCursos-CAPACITACOES-IVISA.md)
 
-### 6. SISVISA 3.5 — Kanban de Manutenção e Correção de Bugs (IVISA-Rio)
-![Capa da vitrine SISVISA 3.5 — Kanban e correção de bugs](assets/cases/sisvisa-kanban-capa.svg)
-**Para que serve:** manter o sistema de licenciamento sanitário do Rio funcionando em produção. Relatos do suporte viram card no Kanban de manutenção (Backlog → Desenvolvimento → Homologação → Fase de Teste → Revisão de código → Concluído, mais chamados IPLAN), são diagnosticados em SQL Server antes de qualquer correção e só chegam à produção depois de validados em homologação. **O que eu fiz:** sustentei o SISVISA 3.5 na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025) — triagem, diagnóstico no banco, scripts validados em desenvolvimento e agendados em produção, integrações SICOP/DARM/DIEF/SINAE/Carioca Digital. **Categorias de bugs:** outorga, pagamento/indeferimento, sem opção de novo requerimento, erro 500, cancelamento bloqueado, complexidade/risco, licenças manuais, REPA, relatórios/KPI. **Bagagem:** sustentação N2/N3 de sistema regulado, causa raiz com evidência, correção em lote e comunicação com suporte, gestão e IPLAN. **Prova (agregados do quadro):** erro de indeferimento SICOP localizado por query para 1.856 inscrições e encaminhado em 30/05/2024; 111 inscrições com apropriação afetada pelo fim de semana de carnaval; 54 boletos pagos/apropriados sem baixa; REPA Automático em homologação mar–jun. **Ferramentas:** SQL Server · Trello/Kanban · IPLAN · homologação. **Linguagens:** SQL (T-SQL) · Markdown.
-➡️ [Vitrine completa no GitHub](https://github.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs) · [Documentação do case](documentacao/cases/18-SISVISA-3-5-KANBAN-CORRECAO-DE-BUGS.md)
+### 6. SISVISA 3.5 no IVISA-Rio — os chamados de manutenção que eu atendia
+
+![Cards do Trello de manutenção do SISVISA 3.5: scripts SQL para licenças manuais](https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-01-sql-e-scripts.jpg)
+
+*Print do quadro de manutenção: scripts para inserir no banco as licenças que tinham sido criadas à mão.*
+
+Eu trabalhava na sustentação do SISVISA 3.5, o sistema de licenciamento sanitário do Rio, pela Rio Saúde / IVISA-Rio, de julho de 2023 a fevereiro de 2025. O suporte abria o chamado, ele virava um card no Trello e eu pegava daí: lia o relato, conferia no banco de dados o que tinha acontecido, corrigia e só mandava para produção depois de testar em homologação.
+
+**O que chegava para mim:** erro ao outorgar inscrição, licença paga que não liberava, botão de novo requerimento que não aparecia, erro 500 ao imprimir a licença, cancelamento travado e cadastro divergente.
+
+**Como eu resolvia:** primeiro o diagnóstico em SQL Server — status do requerimento, histórico da licença, se o pagamento tinha sido apropriado, duplicidade e vínculo. Depois a correção mais simples e segura: script testado em desenvolvimento e agendado em produção, ajuste de relatório ou chamado para a IPLAN quando dependia de outro sistema (SICOP, DARM, DIEF, SINAE, Carioca Digital). O card andava assim: Backlog → Desenvolvimento → Homologação → Fase de Teste → Revisão de código → Concluído.
+
+![Cards do Trello com diagnósticos: 1.856 inscrições no indeferimento SICOP, 111 do carnaval e 54 boletos sem baixa](https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-02-diagnosticos.jpg)
+
+*Quando o problema era em lote, eu achava a causa pela query: foi assim com as 1.856 inscrições indeferidas pelo SICOP.*
+
+**Exemplos que ficaram registrados no quadro:**
+
+- Erro de indeferimento do SICOP localizado por query, afetando **1.856 inscrições** — encaminhei ao setor responsável em 30/05/2024.
+- **111 inscrições** com o valor não apropriado porque a data de pagamento caiu no fim de semana de carnaval.
+- **54 boletos** pagos e apropriados, mas sem a baixa no sistema.
+- REPA Automático em homologação de março a junho, sem ir para produção antes da hora.
+
+<table>
+<tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-03-sustentacao.jpg" alt="Cards do Trello: sustentação e regras de negócio do SISVISA 3.5"><br><em>Regra de negócio no dia a dia: REPA, LSAT paga e não liberada, complexidade e risco, erro 500.</em></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-04-relatorios-kpi.jpg" alt="Cards do Trello: relatórios e indicadores do SISVISA 3.5"><br><em>Relatórios que eu fazia: KPI de eventos, queries do relatório de eventos, SINAE e SisCursos.</em></td>
+</tr>
+<tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-05-gestao-de-demandas.jpg" alt="Cards do Trello: gestão das demandas de manutenção do SISVISA 3.5"><br><em>Organização do trabalho: atividades DEV no Trello, tickets, REPA Automático e chamados IPLAN.</em></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/fluxo-kanban.svg" alt="Como um chamado andava no Trello de manutenção do SISVISA 3.5"><br><em>Como um chamado andava no quadro, do relato do suporte até a produção.</em></td>
+</tr>
+</table>
+
+**Ferramentas do dia a dia:** SQL Server, Trello, homologação, chamados IPLAN e planilhas de conferência. **Linguagem:** SQL (T-SQL).
+
+➡️ [Projeto completo no GitHub](https://github.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs) · [Documentação do case](documentacao/cases/18-SISVISA-3-5-KANBAN-CORRECAO-DE-BUGS.md)
 
 ### 7. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana (Prefeitura do Rio)
 ![Visual CIVITAS](assets/cases/civitas-planejamento.jpg)
