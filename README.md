@@ -131,7 +131,7 @@ Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analyti
 - Estudos de pós-graduação em **Ciência de Dados e Analytics** — PUC-Rio (disciplinas aprovadas em Machine Learning, Analytics preditivo, Data Warehouse/Data Lake e Governança de Dados)
 - **Pós-graduação em IA Aplicada a Dados Corporativos — IFRJ**
 - Especialização em **Ciência de Dados e Big Data** — FAAL
-- Tecnólogo em **Análise e Desenvolvimento de Sistemas** — Estácio/UNESA
+- Graduação em **Análise e Desenvolvimento de Sistemas (ADS)** — UNESA
 - **HxGN dC3 Video System Administrator** · **Scrum Master Professional Certificate** (CertiProf) · Gestão de Projetos / fundamentos PMP (VEDUCA/USP) · AWS Planning a Generative AI Project
 
 ---
