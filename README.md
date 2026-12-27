@@ -103,6 +103,19 @@ Documentação profissional completa de tudo que construí — site e loja MTS, 
 - 📄 [Resumo Executivo (PDF, 3 páginas)](documentacao/Resumo-Executivo-Marcio-Teles.pdf)
 - 🗂️ [Inventário de Documentos e Materiais (PDF, 6 páginas)](documentacao/Inventario-de-Documentos-e-Materiais.pdf)
 - ✏️ Versões editáveis em Markdown na pasta [`documentacao/`](documentacao/)
+### Documentação por sistema (independente)
+
+Cada sistema tem seu documento completo, que se sustenta sozinho:
+
+- 00. [Índice da documentação por sistema (PDF)](documentacao/sistemas/00-Indice-Documentacao-por-Sistema.pdf)
+- 01. [Site e Loja MTS (PDF)](documentacao/sistemas/01-Site-e-Loja-MTS.pdf)
+- 02. [Painel Admin MTS (PDF)](documentacao/sistemas/02-Painel-Admin-MTS.pdf)
+- 03. [APPJUS (PDF)](documentacao/sistemas/03-APPJUS.pdf)
+- 04. [Cupons, Orçamentos e MtsCupomWeb (PDF)](documentacao/sistemas/04-Cupons-Orcamentos-e-MtsCupomWeb.pdf)
+- 05. [Portfólio e Linktree (PDF)](documentacao/sistemas/05-Portfolio-e-Linktree.pdf)
+- 06. [Conteúdo e Divulgação no Instagram (PDF)](documentacao/sistemas/06-Conteudo-e-Divulgacao-Instagram.pdf)
+- 07. [IA — Estudos e Implementações (PDF)](documentacao/sistemas/07-IA-Estudos-e-Implementacoes.pdf)
+
 
 ---
 
