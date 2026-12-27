@@ -82,10 +82,9 @@ Não fabrico nomes de tabelas, colunas ou rotinas internas: o método acima é a
 
 ## 7. LGPD e limites
 
-Somente agregados; nenhum dado individual, link direto do Power BI, base ou credencial. Exemplos de medidas na vitrine do GitHub são demonstrativos e genéricos, identificados como tal.
+Somente agregados; nenhum dado individual, link direto do Power BI, base ou credencial. Este case vive dentro do portfólio, como os demais BIs do IVISA, sem repositório separado.
 
 ## 8. Links
 
-- Vitrine do projeto: https://github.com/tsmarcio/ivisa-bi-siscursos-capacitacoes
 - Portfólio (card do case): https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-siscursos
 - LinkedIn: https://www.linkedin.com/in/m%C3%A1rcio-teles-63191387/
