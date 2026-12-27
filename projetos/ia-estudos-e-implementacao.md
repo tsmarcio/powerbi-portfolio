@@ -14,8 +14,7 @@ Estudos de pós-graduação lato sensu (360h, ingresso em 2023), com disciplinas
 - Projeto/MVP em Engenharia de Dados
 - Sprints de Machine Learning & Analytics e de Engenharia de Dados
 
-### Instituto Federal (IFRJ) — IA Aplicada a Dados Corporativos
-Inscrição realizada no processo seletivo 33/2026 para a pós-graduação lato sensu em **Inteligência Artificial Aplicada a Dados Corporativos** — o próximo passo da especialização, direto no uso corporativo da IA.
+### Pós-graduação em IA Aplicada a Dados Corporativos — IFRJ
 
 ### Formação complementar
 - Especialização em **Ciência de Dados e Big Data** — FAAL (2024)
