@@ -246,7 +246,7 @@ section{padding:36px 0 4px}
     <p class="sub">Cada case com nome profissional, onde foi feito, para que serve, o que eu fiz e a prova visual. Nos BI do IVISA, os gráficos abaixo são recriações fiéis dos indicadores agregados: as telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa.</p>
     <nav class="project-menu" aria-label="Escolha o projeto">
       <strong>👉 Escolha o projeto:</strong>
-      <a href="#projeto-mts">MTSINFORJ - Site, Loja e Painel</a><a href="#projeto-appjus">MTSINFORJ - Sistema APPJUS</a><a href="#projeto-ecommerce-ti">E-COMMERCE DE TI - Loja Virtual</a><a href="#projeto-clientes-mts">MÁRCIO TELES - Projetos Realizados</a><a href="#projeto-bi-executivo">IVISA - BI Executivo</a><a href="#projeto-bi-tickets">IVISA - BI Ticket(SLA) ATI/DEV</a><a href="#projeto-bi-rastreio">IVISA - BI Rastreio de Multas</a><a href="#projeto-bi-siscursos">IVISA - BI SisCursos (Capacitações)</a><a href="#projeto-sisvisa-kanban">IVISA — SISVISA 3.5, chamados de manutenção</a><a href="#projeto-civitas">PREFEITURA RJ - Projeto CIVITAS</a><a href="#projeto-smartluz">SMARTLUZ - Site Institucional</a><a href="#projeto-vivo">VIVORIO - Sistemas COLIBRI e OMIE</a>
+      <a href="#projeto-mts">MTSINFORJ - Site, Loja e Painel</a><a href="#projeto-appjus">MTSINFORJ - Sistema APPJUS</a><a href="#projeto-ecommerce-ti">E-COMMERCE DE TI - Loja Virtual</a><a href="#projeto-clientes-mts">MÁRCIO TELES - Projetos Realizados</a><a href="#projeto-bi-executivo">IVISA - BI Executivo</a><a href="#projeto-bi-tickets">IVISA — SISVISA 3.5: chamados e BI de Tickets</a><a href="#projeto-bi-rastreio">IVISA - BI Rastreio de Multas</a><a href="#projeto-bi-siscursos">IVISA - BI SisCursos (Capacitações)</a><a href="#projeto-civitas">PREFEITURA RJ - Projeto CIVITAS</a><a href="#projeto-smartluz">SMARTLUZ - Site Institucional</a><a href="#projeto-vivo">VIVORIO - Sistemas COLIBRI e OMIE</a>
     </nav>
 
 
@@ -321,16 +321,18 @@ section{padding:36px 0 4px}
       <div class="links"><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/sisvisa-vigilancia-sanitaria.md">Case SISVISA completo →</a></div>
 </div>
     </article>
-    <article class="card case" id="projeto-bi-tickets">
-      <span class="kicker">IVISA-Rio · ATI/DEV · Power BI · Correção de bugs</span>
-      <h3>BI de Gestão de Tickets e Requerimentos — ATI DEV IVISA</h3>
-      <div class="gal"><img class="case-img on" src="assets/cases/print-bi-tickets-real.jpg" alt="Print tratado, dados sigilosos ocultos — do case BI de Gestão de Tickets" loading="lazy"><img class="case-img" src="assets/cases/bi-tickets-indicadores.svg" alt="Indicadores do BI de Tickets — 146 tickets, 98,9% resolvidos, 93 autodeclaração, 32 outorga" loading="lazy"><button class="prev" type="button" aria-label="Foto anterior">‹</button><button class="next" type="button" aria-label="Próxima foto">›</button><figcaption>BI de Tickets ATI/DEV — tela do painel · Indicadores do case</figcaption></div>
-      <p class="case-summary"><strong>Para que serve:</strong> acompanhar os casos atendidos pela equipe de tecnologia do IVISA — divergências de complexidade/risco, cadastro, CEP e fluxo de licenciamento.</p>
-        <div class="case-foot"><button class="mais-btn" type="button" onclick="this.closest('article').classList.toggle('open');this.textContent=this.closest('article').classList.contains('open')?'Menos':'Mais'">Mais</button><div class="case-links"><a class="doc-link" href="documentacao/cases/09-BI-Tickets-ATI-DEV-IVISA.pdf" target="_blank" rel="noopener">📄 Documentação do case →</a></div></div>
-        <div class="more-content"><p>Mostra volume por tipo de requerimento, status de resolução e onde a fila trava.</p>
-      <p><strong>O que eu fiz:</strong> trabalhei diretamente nos <strong>bugs</strong> e na <strong>criação deste BI</strong>, transformando a fila de incidentes em indicador para priorizar correções.</p>
+    <article class="card case" id="projeto-bi-tickets"><span id="projeto-sisvisa-kanban" style="display:block;scroll-margin-top:96px"></span>
+      <span class="kicker">IVISA-Rio · jul/2023 a fev/2025 · SQL Server · Trello · Power BI ATI/DEV</span>
+      <h3>IVISA-Rio — SISVISA 3.5: chamados que eu atendia, corrigia e media no BI</h3>
+      <div class="gal"><img class="case-img on" src="assets/cases/print-bi-tickets-real.jpg" alt="Print tratado, dados sigilosos ocultos — painel do BI de Gestão de Tickets e Requerimentos ATI/DEV" loading="lazy"><img class="case-img" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-01-sql-e-scripts.jpg" alt="Cards do Trello de manutenção do SISVISA 3.5: scripts SQL para licenças manuais" loading="lazy"><img class="case-img" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-02-diagnosticos.jpg" alt="Cards do Trello com diagnósticos: 1.856 inscrições no indeferimento SICOP, 111 do carnaval e 54 boletos sem baixa" loading="lazy"><img class="case-img" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-03-sustentacao.jpg" alt="Cards do Trello: REPA, LSAT paga e não liberada, complexidade e risco, erro 500" loading="lazy"><img class="case-img" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-04-relatorios-kpi.jpg" alt="Cards do Trello: relatórios e indicadores que eu fazia no SISVISA 3.5" loading="lazy"><img class="case-img" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-05-gestao-de-demandas.jpg" alt="Cards do Trello: organização das demandas de manutenção do SISVISA 3.5" loading="lazy"><img class="case-img" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/fluxo-kanban.svg" alt="Como um chamado andava no Trello de manutenção do SISVISA 3.5" loading="lazy"><img class="case-img" src="assets/cases/bi-tickets-indicadores.svg" alt="Indicadores do BI de Tickets — 146 tickets, 98,9% resolvidos, 93 autodeclaração, 32 outorga" loading="lazy"><button class="prev" type="button" aria-label="Foto anterior">‹</button><button class="next" type="button" aria-label="Próxima foto">›</button><figcaption>Passe na setinha: painel do BI de Tickets, prints do Trello de manutenção, fluxo do chamado e indicadores — clique para ampliar</figcaption></div>
+      <p class="case-summary">Eu atendia os chamados de manutenção do licenciamento sanitário do Rio — diagnosticava no banco, corrigia e testava — e acompanhava a fila de tickets e requerimentos no BI da ATI/DEV.</p>
+        <div class="case-foot"><button class="mais-btn" type="button" onclick="this.closest('article').classList.toggle('open');this.textContent=this.closest('article').classList.contains('open')?'Menos':'Mais'">Mais</button><div class="case-links"><a class="doc-link" href="documentacao/cases/09-BI-Tickets-ATI-DEV-IVISA.pdf" target="_blank" rel="noopener">📄 Doc. BI Tickets →</a><a class="doc-link" href="documentacao/cases/18-SISVISA-3-5-KANBAN-CORRECAO-DE-BUGS.md" target="_blank" rel="noopener">📄 Doc. SISVISA →</a><a class="doc-link" href="https://github.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs" target="_blank" rel="noopener">💻 GitHub →</a></div></div>
+        <div class="more-content"><p>Na Rio Saúde / IVISA-Rio, eu sustentei o <strong>SISVISA 3.5</strong>, o sistema de licenciamento sanitário do Rio: o relato do suporte virava chamado de manutenção, eu diagnosticava no banco antes de qualquer correção e só mandava para produção depois de validar em homologação. Ao mesmo tempo, trabalhei nos <strong>bugs</strong> e na <strong>criação do BI de Gestão de Tickets e Requerimentos da ATI/DEV</strong>, que media essa fila por tipo e status para a equipe enxergar onde ela travava e decidir onde atacar primeiro.</p>
+      <p><strong>O que chegava para mim:</strong> requerentes e fiscais travados no licenciamento — erro ao outorgar inscrição, licença paga e não liberada, sem opção de novo requerimento, erro 500 ao imprimir ou validar licença, cancelamento bloqueado, divergências de cadastro, de complexidade/risco e de CEP. Cada relato podia ser caso isolado ou sintoma de erro em lote; só a investigação separava uma coisa da outra.</p>
+      <p><strong>Como eu atendia:</strong> no quadro de manutenção do Trello — <strong>Backlog → Desenvolvimento → Homologação → Fase de Teste → Revisão de código → Concluído</strong> — com raia própria para abertura e acompanhamento de chamados IPLAN. Triava o relato do suporte, diagnosticava em <strong>SQL Server</strong> antes de corrigir (status, vigência, histórico, apropriação do pagamento, duplicidades e vínculos), criava scripts validados em desenvolvimento e agendados em produção e apoiava as integrações <strong>SICOP, DARM, DIEF, SINAE e Carioca Digital</strong>.</p>
+      <p><strong>Como eu media a fila:</strong> o BI de tickets e requerimentos da ATI/DEV mostrava volume por tipo de requerimento, status de resolução e onde a fila trava, com filtros por mês/ano/status — a fila de incidentes virando indicador para priorizar correções, com leitura operacional para a equipe decidir onde atacar primeiro.</p>
       <div class="kpis">
-        <div class="kpi"><b>146</b><span>total de tickets</span></div>
+        <div class="kpi"><b>146</b><span>total de tickets no BI</span></div>
         <div class="kpi"><b>98,9%</b><span>resolvidos</span></div>
         <div class="kpi"><b>63,7%</b><span>autodeclaração</span></div>
         <div class="kpi"><b>21,9%</b><span>outorga</span></div>
@@ -341,12 +343,28 @@ section{padding:36px 0 4px}
         <div class="hbar"><span>Início de fabricação</span><div class="track"><div class="fill" style="width:9%"></div></div><b>8</b></div>
         <div class="hbar"><span>Demais tipos</span><div class="track"><div class="fill" style="width:14%"></div></div><b>13</b></div>
       </div>
-<p><strong>Bagagem:</strong> diagnóstico de causa raiz, correção de bugs em produção, fila de incidentes virando indicador, priorização por tipo/status, filtros por mês/ano/status e leitura operacional para a equipe ATI/DEV decidir onde atacar primeiro.</p>
       <div class="chart"><h4>Quantidade por status</h4>
         <div class="hbar"><span>Resolvido</span><div class="track"><div class="fill y" style="width:100%"></div></div><b>133</b></div>
         <div class="hbar"><span>Resolvido/observação</span><div class="track"><div class="fill" style="width:6%"></div></div><b>7</b></div>
         <div class="hbar"><span>Em análise</span><div class="track"><div class="fill" style="width:5%"></div></div><b>6</b></div>
       </div>
+      <div class="kpis">
+        <div class="kpi"><b>1.856</b><span>inscrições no erro de indeferimento SICOP localizado por query</span></div>
+        <div class="kpi"><b>111</b><span>inscrições com apropriação afetada pelo fim de semana de carnaval</span></div>
+        <div class="kpi"><b>54</b><span>boletos pagos e apropriados sem a baixa correspondente</span></div>
+        <div class="kpi"><b>mar–jun</b><span>REPA Automático em homologação, sem ir à produção antes da hora</span></div>
+      </div>
+      <p><strong>Os problemas que mais apareciam:</strong> outorga de inscrição; pagamento DARM/SICOP e indeferimento; sem opção de novo requerimento por rascunho "lixo"; erro 500, impressão e validação de licença; cancelamento bloqueado; complexidade, risco e motor de cálculo; licenças manuais e duplicidade; produto e documentos; CEP, endereço e vínculo; REPA; relatórios e KPI para a gestão.</p>
+      <p><strong>Ferramentas do dia a dia:</strong> SQL Server, Trello, Power BI, homologação, chamados IPLAN e planilhas de conferência. <strong>Linguagem:</strong> SQL (T-SQL). <strong>Bagagem:</strong> diagnóstico de causa raiz, correção de bugs em produção e fila de incidentes virando indicador de priorização.</p>
+      <p><strong>Os prints que estão na galeria do card</strong> (recortes do quadro de manutenção, com os dados sensíveis ocultados):</p>
+      <p><strong>Como o chamado andava:</strong> Backlog → Desenvolvimento → Homologação → Fase de Teste → Revisão de código → Concluído, com abertura de chamados IPLAN quando a correção dependia de outro órgão ou sistema.</p>
+      <p><strong>1. Scripts SQL:</strong> inserir no banco as licenças criadas à mão, conferir duplicidades, testar em desenvolvimento e agendar em produção.</p>
+      <p><strong>2. Problema em lote:</strong> 1.856 inscrições no indeferimento SICOP, 111 no carnaval e 54 boletos pagos sem baixa — causa achada pela query.</p>
+      <p><strong>3. Regra de negócio:</strong> numeração POA/REPA, log do sistema, LSAT paga e não liberada, complexidade/risco e erro 500 ao imprimir.</p>
+      <p><strong>4. Relatórios:</strong> KPI de eventos com filtros, correção das queries do relatório de eventos, SINAE e relatório SQL para o SisCursos.</p>
+      <p><strong>5. Organização do trabalho:</strong> atividades DEV no Trello a partir do suporte, sistema de tickets, REPA Automático em homologação e chamados IPLAN.</p>
+      <p class="result">Chamado que chegava, eu diagnosticava no banco, corrigia, testava e devolvia para o suporte com retorno claro — e a fila inteira aparecia medida no BI.</p>
+      <div class="links"><a href="https://github.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs" target="_blank" rel="noopener">Projeto completo no GitHub →</a></div>
 </div>
     </article>
     <article class="card case" id="projeto-bi-rastreio">
@@ -392,42 +410,6 @@ section{padding:36px 0 4px}
       <p><strong>Leitura dos resultados:</strong> o funil 38.367 vagas → 24.508 inscritos → 15.658 presentes → 13.561 certificados mostra onde a operação perde: 13.859 vagas ociosas (26,54%) e 8.850 ausentes (36,11% dos inscritos) são os vazamentos; quem participa vai bem, com 94,36% de aprovação (11.831 x 707) e certificados ≈86,6% dos participantes. Palestra domina o formato (83 de 135, 61,5%), o on-line predomina nos valores exibidos de modalidade (334 x 95 presenciais) e o público é majoritariamente externo nos valores exibidos (384 Ext. Público Geral x 23 Interno e 22 Int. Prefeitura).</p>
       <p><strong>Bagagem:</strong> modelagem de dados para BI, definição e validação de KPIs, medidas DAX respondendo a filtros de período/tipo/modalidade/público/coordenação, validação cruzada de totais (presentes + ausentes = inscritos; tipos somam capacitações) e tradução de operação de capacitação em decisão de oferta.</p>
       <p class="result">De vaga ofertada a certificado emitido em uma tela: a gestão passa a decidir a próxima oferta enxergando ociosidade, ausência e certificação — não no achismo.</p>
-</div>
-    </article>
-    <article class="card case" id="projeto-sisvisa-kanban">
-      <span class="kicker">IVISA-Rio · jul/2023 a fev/2025 · manutenção</span>
-      <h3>SISVISA 3.5 — os chamados de manutenção que eu atendia</h3>
-      <div class="gal"><img class="case-img on" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-01-sql-e-scripts.jpg" alt="Cards do Trello de manutenção do SISVISA 3.5: scripts SQL para licenças manuais" loading="lazy"><img class="case-img" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-02-diagnosticos.jpg" alt="Cards do Trello com diagnósticos: 1.856 inscrições no indeferimento SICOP, 111 do carnaval e 54 boletos sem baixa" loading="lazy"><img class="case-img" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-03-sustentacao.jpg" alt="Cards do Trello: REPA, LSAT paga e não liberada, complexidade e risco, erro 500" loading="lazy"><img class="case-img" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-04-relatorios-kpi.jpg" alt="Cards do Trello: relatórios e indicadores que eu fazia no SISVISA 3.5" loading="lazy"><img class="case-img" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/trello-sisvisa-05-gestao-de-demandas.jpg" alt="Cards do Trello: organização das demandas de manutenção do SISVISA 3.5" loading="lazy"><img class="case-img" src="https://raw.githubusercontent.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs/main/imagens/fluxo-kanban.svg" alt="Como um chamado andava no Trello de manutenção do SISVISA 3.5" loading="lazy"><button class="prev" type="button" aria-label="Foto anterior">‹</button><button class="next" type="button" aria-label="Próxima foto">›</button><figcaption>Prints do Trello de manutenção — passe na setinha e clique para ampliar</figcaption></div>
-      
-      <p class="case-summary">Eu atendia os chamados de manutenção do sistema de licenciamento sanitário do Rio: diagnosticava no banco, corrigia e testava antes de ir para produção.</p>
-        <div class="case-foot"><button class="mais-btn" type="button" onclick="this.closest('article').classList.toggle('open');this.textContent=this.closest('article').classList.contains('open')?'Menos':'Mais'">Mais</button><div class="case-links"><a class="doc-link" href="documentacao/cases/18-SISVISA-3-5-KANBAN-CORRECAO-DE-BUGS.md" target="_blank" rel="noopener">📄 Documentação do case →</a><a class="doc-link" href="https://github.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs" target="_blank" rel="noopener">💻 Ver no GitHub →</a></div></div>
-        <div class="more-content"><p>Relatos do suporte viram card no Kanban de manutenção, são diagnosticados no banco antes de qualquer correção e só chegam à produção depois de validados em homologação.</p>
-      <p><strong>O que chegava para mim:</strong> requerentes e fiscais travados no licenciamento — erro ao outorgar inscrição, licença paga e não liberada, sem opção de novo requerimento, erro 500 ao imprimir ou validar licença, cancelamento bloqueado e divergências de cadastro. Cada relato podia ser caso isolado ou sintoma de erro em lote; só a investigação separava uma coisa da outra.</p>
-      <p><strong>O que eu fiz:</strong> sustentei o SISVISA 3.5 na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025) no quadro de manutenção <strong>Backlog → Desenvolvimento → Homologação → Fase de Teste → Revisão de código → Concluído</strong>, com raia própria para abertura e acompanhamento de chamados IPLAN. Triava o relato do suporte, diagnosticava em <strong>SQL Server</strong> antes de corrigir (status, vigência, histórico, apropriação do pagamento, duplicidades e vínculos), criava scripts validados em desenvolvimento e agendados em produção e apoiava as integrações <strong>SICOP, DARM, DIEF, SINAE e Carioca Digital</strong>.</p>
-      <div class="kpis">
-        <div class="kpi"><b>1.856</b><span>inscrições no erro de indeferimento SICOP localizado por query</span></div>
-        <div class="kpi"><b>111</b><span>inscrições com apropriação afetada pelo fim de semana de carnaval</span></div>
-        <div class="kpi"><b>54</b><span>boletos pagos e apropriados sem a baixa correspondente</span></div>
-        <div class="kpi"><b>mar–jun</b><span>REPA Automático em homologação, sem ir à produção antes da hora</span></div>
-      </div>
-      <p><strong>Os problemas que mais apareciam:</strong> outorga de inscrição; pagamento DARM/SICOP e indeferimento; sem opção de novo requerimento por rascunho "lixo"; erro 500, impressão e validação de licença; cancelamento bloqueado; complexidade, risco e motor de cálculo; licenças manuais e duplicidade; produto e documentos; CEP, endereço e vínculo; REPA; relatórios e KPI para a gestão.</p>
-      <p><strong>Ferramentas do dia a dia:</strong> SQL Server, Trello, homologação, chamados IPLAN e planilhas de conferência. <strong>Linguagem:</strong> SQL (T-SQL).</p>
-      <p>No fim, o trabalho era esse: achar a causa no banco, corrigir sem quebrar o resto, testar em homologação e dar retorno claro para o suporte, a gestão e a IPLAN.</p>
-      <p><strong>Os prints que estão na galeria do card</strong> (recortes do quadro de manutenção, com os dados sensíveis ocultados):</p>
-      
-      <p><strong>Como o chamado andava:</strong> Backlog → Desenvolvimento → Homologação → Fase de Teste → Revisão de código → Concluído, com abertura de chamados IPLAN quando a correção dependia de outro órgão ou sistema.</p>
-      
-      <p><strong>1. Scripts SQL:</strong> inserir no banco as licenças criadas à mão, conferir duplicidades, testar em desenvolvimento e agendar em produção.</p>
-      
-      <p><strong>2. Problema em lote:</strong> 1.856 inscrições no indeferimento SICOP, 111 no carnaval e 54 boletos pagos sem baixa — causa achada pela query.</p>
-      
-      <p><strong>3. Regra de negócio:</strong> numeração POA/REPA, log do sistema, LSAT paga e não liberada, complexidade/risco e erro 500 ao imprimir.</p>
-      
-      <p><strong>4. Relatórios:</strong> KPI de eventos com filtros, correção das queries do relatório de eventos, SINAE e relatório SQL para o SisCursos.</p>
-      
-      <p><strong>5. Organização do trabalho:</strong> atividades DEV no Trello a partir do suporte, sistema de tickets, REPA Automático em homologação e chamados IPLAN.</p>
-      <p class="result">Chamado que chegava, eu diagnosticava no banco, corrigia, testava e devolvia para o suporte com retorno claro.</p>
-      <div class="links"><a href="https://github.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs" target="_blank" rel="noopener">Projeto completo no GitHub →</a></div>
 </div>
     </article>
     <article class="card case" id="projeto-civitas">
