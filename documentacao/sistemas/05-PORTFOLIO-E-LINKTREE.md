@@ -146,7 +146,7 @@ Não verificado ainda: **conferência em celular real** aguarda a olhada de Marc
 - Site e loja MTS: https://www.mtsinforj.com.br/
 - APPJUS: https://mtsappjus.mtsappjus.workers.dev/
 - LinkedIn: https://www.linkedin.com/in/marcio-teles-63191387/
-- GitHub: https://github.com/tsmarcio · Visão computacional: https://github.com/tsmarcio/desafio_scraping
+- GitHub: https://github.com/tsmarcio · Visão computacional: https://github.com/tsmarcio/axur_desafio_scraping
 - E-mail: marcio@mtsinforj.com.br · WhatsApp comercial MTS: (21) 96983-7032
 
 ---

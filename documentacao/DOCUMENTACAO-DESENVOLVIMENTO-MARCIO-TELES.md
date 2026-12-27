@@ -365,7 +365,7 @@ Inscrição realizada no processo seletivo 33/2026 para a pós-graduação lato 
 
 ### 10.4 Implementação de IA além do estudo
 
-- **Visão computacional em Python**: script de desafio técnico que extrai imagem de página web, envia para modelo de IA analisar e submete a resposta — código público no GitHub ([tsmarcio/desafio_scraping](https://github.com/tsmarcio/desafio_scraping)).
+- **Visão computacional em Python**: script de desafio técnico que extrai imagem de página web, envia para modelo de IA analisar e submete a resposta — código público no GitHub ([tsmarcio/axur_desafio_scraping](https://github.com/tsmarcio/axur_desafio_scraping)).
 - **Produtos e operação com apoio de IA**: APPJUS, loja e painel da MTS, automações de e-mail, avisos, relatórios e conteúdo — desenvolvidos e evoluídos com IA supervisionada, conforme a seção 2.
 - **Base de dados para IA corporativa**: modelagem, ETL, governança e indicadores (Power BI, SQL Server) — a fundação sem a qual nenhum projeto de IA se sustenta.
 

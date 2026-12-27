@@ -26,7 +26,7 @@
 | `mts_appjus` | Privado | Código completo do APPJUS (branch no ar: continuidade-mts-appjus) | `~/workspace/appjus/mts_appjus/` |
 | `powerbi-portfolio` | Público | Portfólio, cases e seção de IA | `~/workspace/powerbi-portfolio/powerbi-portfolio/` |
 | `MtsCupomWeb` | Público | Sistema original de nota/cupom em ASP.NET Core + SQLite | `~/workspace/mtscupomweb/MtsCupomWeb/` |
-| `desafio_scraping` | Público | Python, visão computacional e APIs de IA | — |
+| `axur_desafio_scraping` | Público | Python, visão computacional e APIs de IA | — |
 | `CadastroClientesmts` | Público | ASP.NET MVC, CRUD de clientes | — |
 | `project-manager-desafio-tecnico` | Público | Sistema de gerenciamento de projetos (JavaScript) | — |
 | `marcio-teles-readme` | Público | Portfólio pessoal anterior (substituído pelo novo) | — |

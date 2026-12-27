@@ -24,7 +24,7 @@ Estudos de pós-graduação lato sensu (360h, ingresso em 2023), com disciplinas
 ## Implementações e cases
 
 ### Visão computacional e APIs de IA (Python)
-Script em Python desenvolvido para desafio técnico, com foco em **visão computacional e integração de APIs**: extrai imagem de página web, envia para um modelo de IA analisar e submete a resposta do modelo. Código público no GitHub: [tsmarcio/desafio_scraping](https://github.com/tsmarcio/desafio_scraping)
+Script em Python desenvolvido para desafio técnico, com foco em **visão computacional e integração de APIs**: extrai imagem de página web, envia para um modelo de IA analisar e submete a resposta do modelo. Código público no GitHub: [tsmarcio/axur_desafio_scraping](https://github.com/tsmarcio/axur_desafio_scraping)
 
 ### APPJUS — produto digital completo
 Sistema de organização de caixa, empréstimos e CRM para pessoa física, vendido por **R$ 99 vitalício**, com pagamento online, liberação automática, painel administrativo, métricas e divulgação própria. Desenvolvimento e evolução contínuos com apoio de IA, mantendo regra de negócio, segurança e cálculo sob meu controle.

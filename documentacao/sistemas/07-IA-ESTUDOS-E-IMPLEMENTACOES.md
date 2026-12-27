@@ -78,7 +78,7 @@ A linha: sistemas (ADS), dados e Big Data (FAAL), Machine Learning e engenharia 
 
 ### 4.1 Visão computacional em Python e APIs de IA — desafio público
 
-O repositório público [tsmarcio/desafio_scraping](https://github.com/tsmarcio/desafio_scraping) traz um script em **Python** de desafio técnico, com foco em **visão computacional e integração de APIs de IA**: extrai uma imagem de uma página web, envia para um modelo de IA analisar e submete a resposta do modelo de volta ao fluxo. É a implementação mais “pura” de IA do conjunto — código próprio, integração com modelo externo via API e código aberto para qualquer recrutador ler e avaliar.
+O repositório público [tsmarcio/axur_desafio_scraping](https://github.com/tsmarcio/axur_desafio_scraping) traz um script em **Python** de desafio técnico, com foco em **visão computacional e integração de APIs de IA**: extrai uma imagem de uma página web, envia para um modelo de IA analisar e submete a resposta do modelo de volta ao fluxo. É a implementação mais “pura” de IA do conjunto — código próprio, integração com modelo externo via API e código aberto para qualquer recrutador ler e avaliar.
 
 ### 4.2 APPJUS — produto digital evoluído com apoio de IA, sob regras de Marcio
 
@@ -175,7 +175,7 @@ No desafio de visão computacional: extrair a imagem, enviar ao modelo, receber 
 
 | Prova | Onde conferir |
 |---|---|
-| Visão computacional em Python com APIs de IA, código aberto | [github.com/tsmarcio/desafio_scraping](https://github.com/tsmarcio/desafio_scraping) |
+| Visão computacional em Python com APIs de IA, código aberto | [github.com/tsmarcio/axur_desafio_scraping](https://github.com/tsmarcio/axur_desafio_scraping) |
 | Seção de IA do portfólio | [tsmarcio.github.io/powerbi-portfolio/#ia](https://tsmarcio.github.io/powerbi-portfolio/#ia) |
 | APPJUS no ar, R$ 99 vitalício | [mtsappjus.mtsappjus.workers.dev](https://mtsappjus.mtsappjus.workers.dev/) |
 | Loja vendendo, compra real concluída | [www.mtsinforj.com.br](https://www.mtsinforj.com.br/) |
@@ -198,7 +198,7 @@ Em síntese: base aprovada em Machine Learning, analytics e engenharia de dados;
 - Portfólio, seção de IA: [https://tsmarcio.github.io/powerbi-portfolio/#ia](https://tsmarcio.github.io/powerbi-portfolio/#ia)
 - Página de IA: [projetos/ia-estudos-e-implementacao.md](https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/ia-estudos-e-implementacao.md)
 - GitHub: [https://github.com/tsmarcio](https://github.com/tsmarcio)
-- Desafio de visão computacional: [https://github.com/tsmarcio/desafio_scraping](https://github.com/tsmarcio/desafio_scraping)
+- Desafio de visão computacional: [https://github.com/tsmarcio/axur_desafio_scraping](https://github.com/tsmarcio/axur_desafio_scraping)
 - Site e loja MTS: [https://www.mtsinforj.com.br/](https://www.mtsinforj.com.br/)
 - APPJUS: [https://mtsappjus.mtsappjus.workers.dev/](https://mtsappjus.mtsappjus.workers.dev/)
 - LinkedIn: [https://www.linkedin.com/in/marcio-teles-63191387/](https://www.linkedin.com/in/marcio-teles-63191387/)
