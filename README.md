@@ -71,8 +71,8 @@ Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (ma
 ![Rio iluminado — SmartLuz](assets/cases/smartluz-rio-1.jpg)
 Estruturação da aba Institucional (segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, ética e conduta, penalidades, padrões comportamentais, missão/visão/valores) e sequência de fotos do Rio iluminado na tela inicial. **Bagagem:** arquitetura de informação e governança digital corporativa.
 
-### 7. BB Info RJ — auxílio e confecção de e-commerce de informática
-![Visual BB Info RJ](assets/cases/print-bbinfo.png)
+### 7. E-commerce de TI — auxílio e confecção de loja virtual de informática
+![Print tratado E-commerce de TI](assets/cases/print-ecommerce-ti.png)
 Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): catálogo por categoria, filtros por marca, promoções e páginas de produto. **Bagagem:** jornada de compra completa de PC sob medida.
 ➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
 
