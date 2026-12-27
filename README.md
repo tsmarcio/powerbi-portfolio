@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Márcio_Teles-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m%C3%A1rcio-teles-63191387/)
 [![GitHub](https://img.shields.io/badge/GitHub-tsmarcio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tsmarcio)
 [![MTS](https://img.shields.io/badge/MTS-mtsinforj.com.br-F2C811?style=for-the-badge&logoColor=black)](https://www.mtsinforj.com.br/)
-[![E-mail](https://img.shields.io/badge/E--mail-marcio@mtsinforj.com.br-0B2A4A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI)
+[![E-mail](https://img.shields.io/badge/E--mail-tsmarcio@hotmail.com-0B2A4A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tsmarcio@hotmail.com?subject=Contato%20pelo%20portf%C3%B3lio)
 
 > **Quer um dashboard que a gestão realmente use?** Eu não entrego só gráfico bonito: levanto a regra do negócio, modelo os dados, construo os indicadores e deixo a operação acompanhável no dia a dia.
 
@@ -172,7 +172,7 @@ Cada sistema tem seu documento completo, que se sustenta sozinho:
 
 Se a sua operação tem dado espalhado, relatório manual ou sistema crítico sem indicador confiável, eu posso ajudar — como analista sênior, consultor ou parceiro de entrega.
 
-- 📧 **E-mails:** [marcio@mtsinforj.com.br](mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI) · [tsmarcio@hotmail.com](mailto:tsmarcio@hotmail.com?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI)
+- 📧 **E-mails:** [tsmarcio@hotmail.com](mailto:tsmarcio@hotmail.com?subject=Contato%20pelo%20portf%C3%B3lio) · [marcio@mtsinforj.com.br](mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio)
 - 💼 **LinkedIn:** [linkedin.com/in/márcio-teles-63191387](https://www.linkedin.com/in/m%C3%A1rcio-teles-63191387/)
 - 🌐 **MTS Informática e Consultoria:** [mtsinforj.com.br](https://www.mtsinforj.com.br/)
 - 💻 **GitHub:** [github.com/tsmarcio](https://github.com/tsmarcio)
