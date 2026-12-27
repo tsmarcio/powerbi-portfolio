@@ -136,6 +136,14 @@ Cada sistema tem seu documento completo, que se sustenta sozinho:
 - 07. [IA — Estudos e Implementações (PDF)](documentacao/sistemas/07-IA-Estudos-e-Implementacoes.pdf)
 
 
+### Documentação por case
+
+- 08. [BI Executivo IVISA (PDF)](documentacao/cases/08-BI-Executivo-IVISA.pdf)
+- 09. [BI de Tickets ATI DEV IVISA (PDF)](documentacao/cases/09-BI-Tickets-ATI-DEV-IVISA.pdf)
+- 10. [BI Rastreio de Multas e AR (PDF)](documentacao/cases/10-BI-Rastreio-Multas-AR-IVISA.pdf)
+- 11. [CIVITAS — SENTRY, DC3/VMS e Miro (PDF)](documentacao/cases/11-CIVITAS-SENTRY-DC3-VMS-Miro.pdf)
+- 12. [SmartLuz — Site Institucional (PDF)](documentacao/cases/12-SmartLuz-Site-Institucional.pdf)
+
 ---
 
 ## Vamos conversar?
