@@ -380,6 +380,40 @@ pre,table{max-width:100%;overflow-x:auto}
   .cases-grid .case-img{height:52px!important}
   .cases-grid .gal .prev,.cases-grid .gal .next{top:30px}
 }
+
+/* O que eu entrego e Trajetoria: padraozinho menor com ver mais, so tablet e celular — pedido do Marcio 2026-12-27 */
+.ver-mais{display:none}
+@media(max-width:1100px){
+  #entrega .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+  #entrega .card{padding:11px;border-radius:12px}
+  #entrega .card h3{font-size:.88rem;line-height:1.3;min-height:3.9em}
+  #entrega .card p{font-size:.8rem;line-height:1.45;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:4px}
+  #entrega .card.aberto p{-webkit-line-clamp:unset;overflow:visible}
+  #entrega .tag{font-size:.64rem;padding:1px 6px;margin:0 3px 4px 0}
+  #entrega details summary,#trajetoria .job details summary{display:none}
+  .ver-mais{display:inline-block;background:none;border:0;color:#0b5ed7;font-weight:700;font-size:.78rem;padding:2px 0 6px;cursor:pointer;text-decoration:underline}
+  #trajetoria .timeline{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+  #trajetoria .job{padding:11px;border-radius:12px}
+  #trajetoria .job h3{font-size:.88rem;line-height:1.3;min-height:3.9em}
+  #trajetoria .job .when{font-size:.74rem;line-height:1.35;display:block}
+  #trajetoria .job p{font-size:.8rem;line-height:1.45;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;margin:6px 0 4px}
+  #trajetoria .job.aberto p{-webkit-line-clamp:unset;overflow:visible}
+  #trajetoria .links{margin-top:4px}
+  #trajetoria .links a{font-size:.74rem;padding:5px 9px}
+}
+@media(max-width:640px){
+  #entrega .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  #entrega .card{padding:9px}
+  #entrega .card h3{font-size:.8rem;min-height:3.9em}
+  #entrega .card p{font-size:.74rem;-webkit-line-clamp:5}
+  #entrega .tag{font-size:.58rem}
+  .ver-mais{font-size:.72rem}
+  #trajetoria .timeline{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  #trajetoria .job{padding:9px}
+  #trajetoria .job h3{font-size:.8rem}
+  #trajetoria .job .when{font-size:.68rem}
+  #trajetoria .job p{font-size:.74rem;-webkit-line-clamp:5}
+}
 </style>
 </head>
 <body>
@@ -427,22 +461,26 @@ pre,table{max-width:100%;overflow-x:auto}
       <article class="card">
         <h3>📊 Dashboards Power BI que viram rotina de gestão</h3>
         <p>Indicadores executivos e operacionais com DAX, Power Query e modelagem de dados: KPIs, séries históricas, cruzamento de bases, divergências, alertas e leitura em segundos — focados na pergunta que a gestão precisa responder, não em enfeite. Do painel da presidência ao BI operacional de tickets e rastreio.</p>
-        <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">KPIs</span>
+        <button class="ver-mais" type="button" onclick="var c=this.closest('.card');c.classList.toggle('aberto');var d=c.querySelector('details');if(d)d.open=c.classList.contains('aberto');this.textContent=c.classList.contains('aberto')?'ver menos':'ver mais'">ver mais</button>
+                <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">KPIs</span>
       </article>
       <article class="card">
         <h3>🗄️ Dados organizados antes do gráfico</h3>
         <p>Consultas, ETL, saneamento, modelagem relacional, integração de fontes, qualidade e governança de dados para o indicador nascer confiável e continuar batendo com a realidade — inclusive quando as bases discordam entre si.</p>
-        <span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">ETL</span>
+        <button class="ver-mais" type="button" onclick="var c=this.closest('.card');c.classList.toggle('aberto');var d=c.querySelector('details');if(d)d.open=c.classList.contains('aberto');this.textContent=c.classList.contains('aberto')?'ver menos':'ver mais'">ver mais</button>
+                <span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">ETL</span>
       </article>
       <article class="card">
         <h3>🧩 Sistemas e integração</h3>
         <p>Quem constrói o dashboard entende também o sistema que gera o dado: desenvolvimento full stack, APIs REST, correção de bugs em produção, backlog, requisitos com o negócio e evolução de aplicações corporativas e produtos digitais vendidos online.</p>
-        <span class="tag">C#</span><span class="tag">.NET 6/7</span><span class="tag">ASP.NET Core</span><span class="tag">APIs REST</span><span class="tag">Python</span>
+        <button class="ver-mais" type="button" onclick="var c=this.closest('.card');c.classList.toggle('aberto');var d=c.querySelector('details');if(d)d.open=c.classList.contains('aberto');this.textContent=c.classList.contains('aberto')?'ver menos':'ver mais'">ver mais</button>
+                <span class="tag">C#</span><span class="tag">.NET 6/7</span><span class="tag">ASP.NET Core</span><span class="tag">APIs REST</span><span class="tag">Python</span>
       </article>
       <article class="card">
         <h3>🛡️ Infraestrutura de TI, sustentação e operação crítica</h3>
         <p>Infraestrutura completa, do equipamento ao monitoramento: <strong>montagem</strong> sob medida, <strong>manutenção</strong> preventiva e corretiva, <strong>escalabilidade</strong> planejada para crescer sem parar a operação, <strong>supervisão</strong> contínua e <strong>atendimento N1, N2 e N3</strong> — do primeiro chamado ao incidente crítico, com menos indisponibilidade e mais previsibilidade.</p>
-        <details><summary>Ver mais</summary><p>Servidores e virtualização, Active Directory, DNS e DHCP, redes cabeadas e Wi-Fi, storage e backup, CFTV/VMS, segurança e controle de acesso, monitoramento com alertas e indicadores de disponibilidade.</p></details>
+        <button class="ver-mais" type="button" onclick="var c=this.closest('.card');c.classList.toggle('aberto');var d=c.querySelector('details');if(d)d.open=c.classList.contains('aberto');this.textContent=c.classList.contains('aberto')?'ver menos':'ver mais'">ver mais</button>
+                <details><summary>Ver mais</summary><p>Servidores e virtualização, Active Directory, DNS e DHCP, redes cabeadas e Wi-Fi, storage e backup, CFTV/VMS, segurança e controle de acesso, monitoramento com alertas e indicadores de disponibilidade.</p></details>
         <span class="tag">Montagem</span><span class="tag">Manutenção</span><span class="tag">Escalabilidade</span><span class="tag">N1 · N2 · N3</span><span class="tag">Supervisão</span><span class="tag">Atendimento</span><span class="tag">Zabbix</span><span class="tag">Grafana</span><span class="tag">Windows Server</span><span class="tag">VMware</span><span class="tag">Redes</span><span class="tag">Active Directory</span><span class="tag">Storage</span><span class="tag">Backup</span><span class="tag">CFTV/VMS</span>
       </article>
     </div>
@@ -691,23 +729,27 @@ pre,table{max-width:100%;overflow-x:auto}
       <article class="job">
         <h3>MTS INFO — MTS Informática e Consultoria · Fundador e consultor</h3>
         <span class="when">jun/2009 – atual · Rio de Janeiro e Brasil</span>
-        <p>Projeto independente atendendo <strong>milhares de clientes pelo Rio de Janeiro e pelo Brasil</strong>. Consultoria completa de TI para pessoas, PMEs e clientes corporativos: montagem e manutenção sob medida, escalabilidade de infraestrutura, supervisão e atendimento N1/N2/N3 presencial, a domicílio e remoto, redes cabeadas/Wi-Fi, CFTV, automação e controle de acesso, recuperação de dados, servidores Windows, Active Directory/DNS/DHCP, virtualização, storage, backup e segurança. Também sistemas, sites, lojas virtuais, painéis de gestão, cupons/orçamentos, conteúdo digital e o produto APPJUS vendido online. 48 clientes de expressão, 25 depoimentos no LinkedIn/Google e suporte 24 horas agendado.</p><details><summary>Ver mais</summary><p>Atendimento presencial, a domicílio ou remoto com agendamento, retirada de equipamentos por motoboy ou carro próprio, montagem personalizada, recuperação de dados com equipamentos próprios, redes cabeadas e Wi-Fi, loja virtual com pagamento online, painel de gestão, cupons e orçamentos, anúncios em marketplaces e conteúdo digital. Clientes de expressão desde 2007, depoimentos e milhares de pessoas atendidas.</p></details>
+        <p>Projeto independente atendendo <strong>milhares de clientes pelo Rio de Janeiro e pelo Brasil</strong>. Consultoria completa de TI para pessoas, PMEs e clientes corporativos: montagem e manutenção sob medida, escalabilidade de infraestrutura, supervisão e atendimento N1/N2/N3 presencial, a domicílio e remoto, redes cabeadas/Wi-Fi, CFTV, automação e controle de acesso, recuperação de dados, servidores Windows, Active Directory/DNS/DHCP, virtualização, storage, backup e segurança. Também sistemas, sites, lojas virtuais, painéis de gestão, cupons/orçamentos, conteúdo digital e o produto APPJUS vendido online. 48 clientes de expressão, 25 depoimentos no LinkedIn/Google e suporte 24 horas agendado.</p><button class="ver-mais" type="button" onclick="var c=this.closest('.job');c.classList.toggle('aberto');var d=c.querySelector('details');if(d)d.open=c.classList.contains('aberto');this.textContent=c.classList.contains('aberto')?'ver menos':'ver mais'">ver mais</button>
+        <details><summary>Ver mais</summary><p>Atendimento presencial, a domicílio ou remoto com agendamento, retirada de equipamentos por motoboy ou carro próprio, montagem personalizada, recuperação de dados com equipamentos próprios, redes cabeadas e Wi-Fi, loja virtual com pagamento online, painel de gestão, cupons e orçamentos, anúncios em marketplaces e conteúdo digital. Clientes de expressão desde 2007, depoimentos e milhares de pessoas atendidas.</p></details>
         <div class="links"><a href="https://www.mtsinforj.com.br/" target="_blank" rel="noopener">Acessar o site da MTS →</a></div>
       </article>
       <article class="job">
         <h3>ENPRODES — Analista de Sistemas Sênior · CIVITAS / Prefeitura do Rio</h3>
         <span class="when">set/2025 – fev/2026</span>
-        <p>Ponto focal técnico em 4+ sistemas críticos de operação urbana: SENTRY e HxGN dC3/VMS (manipulação, implementação e configuração), storage, rede, monitoramento Zabbix/Grafana, indicadores Power BI/KPIs, acompanhamento organizacional no Miro e dimensionamento DC3/VMS. Interface entre cliente, fornecedores, suporte e desenvolvimento, com melhorias associadas a ~95% de redução no tempo de indisponibilidade operacional reportado.</p><details><summary>Ver mais</summary><p>Análise de posicionamento de câmeras, máquina de IA com leitura de placas LPR/OCR, reconhecimento facial e analítico de vídeo, planejamento e instalação por bairro, documentação operacional para NOC, POPs, checklist, necessidades do projeto e certificação HxGN dC3. Expansão citada de 1.500 para 2.000 câmeras.</p></details>
+        <p>Ponto focal técnico em 4+ sistemas críticos de operação urbana: SENTRY e HxGN dC3/VMS (manipulação, implementação e configuração), storage, rede, monitoramento Zabbix/Grafana, indicadores Power BI/KPIs, acompanhamento organizacional no Miro e dimensionamento DC3/VMS. Interface entre cliente, fornecedores, suporte e desenvolvimento, com melhorias associadas a ~95% de redução no tempo de indisponibilidade operacional reportado.</p><button class="ver-mais" type="button" onclick="var c=this.closest('.job');c.classList.toggle('aberto');var d=c.querySelector('details');if(d)d.open=c.classList.contains('aberto');this.textContent=c.classList.contains('aberto')?'ver menos':'ver mais'">ver mais</button>
+        <details><summary>Ver mais</summary><p>Análise de posicionamento de câmeras, máquina de IA com leitura de placas LPR/OCR, reconhecimento facial e analítico de vídeo, planejamento e instalação por bairro, documentação operacional para NOC, POPs, checklist, necessidades do projeto e certificação HxGN dC3. Expansão citada de 1.500 para 2.000 câmeras.</p></details>
       </article>
       <article class="job">
         <h3>Rio Saúde / IVISA-Rio — SISVISA, SigPROC e BI SisCursos de capacitações — Analista de Sistemas · SISVISA</h3>
         <span class="when">jul/2023 – fev/2025</span>
-        <p>Desenvolvimento full stack em C#, ASP.NET Core/.NET 6/7, APIs REST e SQL Server no sistema de Vigilância Sanitária: requisitos com o negócio, backlog, incidentes, correções em produção e dashboards Power BI por região. Atuação direta nos BI Executivo (licenciamento/multas/arrecadação), de Tickets ATI DEV (bugs e criação), de Rastreio de Multas/AR e na criação do BI SisCursos de capacitações, participação e certificação.</p><details><summary>Ver mais</summary><p>Alterações e manipulação em SQL Server, projeto de implementação SISVISA 4.0, apoio aos sistemas SigPROC e SisCursos, modelagem de dados, ETL, qualidade e governança, indicadores por região, licenciamento, multas, arrecadação, tickets com SLA e rastreio postal de notificações.</p></details>
+        <p>Desenvolvimento full stack em C#, ASP.NET Core/.NET 6/7, APIs REST e SQL Server no sistema de Vigilância Sanitária: requisitos com o negócio, backlog, incidentes, correções em produção e dashboards Power BI por região. Atuação direta nos BI Executivo (licenciamento/multas/arrecadação), de Tickets ATI DEV (bugs e criação), de Rastreio de Multas/AR e na criação do BI SisCursos de capacitações, participação e certificação.</p><button class="ver-mais" type="button" onclick="var c=this.closest('.job');c.classList.toggle('aberto');var d=c.querySelector('details');if(d)d.open=c.classList.contains('aberto');this.textContent=c.classList.contains('aberto')?'ver menos':'ver mais'">ver mais</button>
+        <details><summary>Ver mais</summary><p>Alterações e manipulação em SQL Server, projeto de implementação SISVISA 4.0, apoio aos sistemas SigPROC e SisCursos, modelagem de dados, ETL, qualidade e governança, indicadores por região, licenciamento, multas, arrecadação, tickets com SLA e rastreio postal de notificações.</p></details>
       </article>
       <article class="job">
         <h3>Vivo Rio — Analista de TI / Suporte a Sistemas</h3>
         <span class="when">jan/2023 – nov/2023</span>
-        <p>Suporte N2/N3 na casa de espetáculos Vivo Rio, no Aterro do Flamengo: diagnóstico de hardware, software e redes, atendimento aos usuários da casa e apoio aos sistemas COLIBRI e OMIE, com foco em resolver na causa e não só no sintoma.</p><details><summary>Ver mais</summary><p>Apoio ao COLIBRI em caixa, vendas, fechamento e relatórios e ao OMIE em gestão, financeiro, contas a pagar e receber e fluxo de caixa. Atendimento em alta demanda, com SLA, diagnóstico de incidentes e apoio direto aos usuários da operação.</p></details>
+        <p>Suporte N2/N3 na casa de espetáculos Vivo Rio, no Aterro do Flamengo: diagnóstico de hardware, software e redes, atendimento aos usuários da casa e apoio aos sistemas COLIBRI e OMIE, com foco em resolver na causa e não só no sintoma.</p><button class="ver-mais" type="button" onclick="var c=this.closest('.job');c.classList.toggle('aberto');var d=c.querySelector('details');if(d)d.open=c.classList.contains('aberto');this.textContent=c.classList.contains('aberto')?'ver menos':'ver mais'">ver mais</button>
+        <details><summary>Ver mais</summary><p>Apoio ao COLIBRI em caixa, vendas, fechamento e relatórios e ao OMIE em gestão, financeiro, contas a pagar e receber e fluxo de caixa. Atendimento em alta demanda, com SLA, diagnóstico de incidentes e apoio direto aos usuários da operação.</p></details>
       </article>
     </div>
   <details><summary>Ver mais — trajetória completa do LinkedIn</strong></summary>
