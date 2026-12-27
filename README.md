@@ -13,6 +13,20 @@
 
 ---
 
+## 🛠️ Ferramentas
+- Power BI
+- Power Query
+- SQL Server
+- GitHub Pages
+
+## 💻 Linguagens usadas
+- HTML
+- CSS
+- JavaScript
+- DAX
+- SQL
+- C# (nos cases de sistemas)
+
 ## Provas, não promessas
 
 | Resultado | Onde |
@@ -157,7 +171,6 @@ Cada sistema tem seu documento completo, que se sustenta sozinho:
 - 06. [Conteúdo e Divulgação no Instagram (PDF)](documentacao/sistemas/06-Conteudo-e-Divulgacao-Instagram.pdf)
 - 07. [IA — Estudos e Implementações (PDF)](documentacao/sistemas/07-IA-Estudos-e-Implementacoes.pdf)
 
-
 ### Documentação por case
 
 - 08. [BI Executivo IVISA (PDF)](documentacao/cases/08-BI-Executivo-IVISA.pdf)
@@ -178,6 +191,5 @@ Se a sua operação tem dado espalhado, relatório manual ou sistema crítico se
 - 💻 **GitHub:** [github.com/tsmarcio](https://github.com/tsmarcio)
 
 <sub>Portfólio público sem dados pessoais de terceiros: os cases descrevem contexto, atuação e resultado em nível agregado. Detalhes de projetos internos são apresentados em conversa, respeitando o sigilo de cada cliente.</sub>
-
 
 > Nomes oficiais dos projetos: MTSINFORJ - Site, Loja e Painel; IVISA - BI Executivo; IVISA - BI Ticket(SLA) ATI/DEV; IVISA - BI Rastreio de Multas; PREFEITURA RJ - Projeto CIVITAS; SMARTLUZ - Site Institucional; E-COMMERCE DE TI - Loja Virtual; MTSINFORJ - Sistema APPJUS; MÁRCIO TELES - Projetos Realizados; VIVORIO - Sistemas COLIBRI e OMIE.
