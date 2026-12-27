@@ -87,18 +87,6 @@ Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analyti
 
 ---
 
-## ⭐ Recomendações
-
-Recomendações recebidas no LinkedIn, abertas para qualquer pessoa na página do portfólio: https://tsmarcio.github.io/powerbi-portfolio/#recomendacoes
-
-- **Vinicius Santos** (Orçamento e Finanças, PRODERJ) — domínio técnico, profissionalismo, agilidade e comunicação clara.
-- **Janaina Montal** (Professora, Prefeitura do Rio de Janeiro) — excelente trabalho de TI, manutenções, atendimento remoto/presencial e comprometimento.
-- **Ronaldo Cavalcante** (Planejamento, Operações e Projetos) — competência, soluções práticas e foco em resultados.
-
-➡️ [Recomendações originais no LinkedIn](https://www.linkedin.com/in/m%C3%A1rcio-teles-63191387/details/recommendations/?detailScreenTabIndex=0)
-
----
-
 ## Como eu trabalho
 
 1. **Entendo a decisão** — qual pergunta o dashboard precisa responder e quem vai usar.
