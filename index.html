@@ -114,7 +114,7 @@ article[id^="projeto-"]{scroll-margin-top:96px}.cases-grid{display:grid;grid-tem
 @media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr;margin-top:18px}.hero{padding:44px 0 40px}nav{gap:12px}.contact{padding:26px 20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-</style>
+.gal{position:relative}.gal img{display:none;width:100%}.gal img.on{display:block}.gal button{position:absolute;top:45%;background:#f5c542;color:#111;border:0;border-radius:50%;width:34px;height:34px;font-weight:900;cursor:pointer;opacity:.92}.gal .prev{left:8px}.gal .next{right:8px}.gal figcaption{font-size:.9rem;opacity:.85;margin-top:6px}</style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -195,7 +195,7 @@ article[id^="projeto-"]{scroll-margin-top:96px}.cases-grid{display:grid;grid-tem
       <article class="card case" id="projeto-mts">
         <span class="kicker">Projeto independente · Desde 2009 · Rio e Brasil</span>
         <h3>MTS INFO — MTS Informática e Consultoria, operação completa de TI desde 2009</h3>
-        <img class="case-img" src="assets/cases/print-mts-sem-valores.png" alt="Print tratado, dados sigilosos ocultos — da operação MTS INFO" loading="lazy">
+        <div class="gal"><img class="case-img on" src="assets/cases/print-mts-sem-valores.png" alt="Loja MTS" loading="lazy"><img class="case-img" src="assets/cases/print-painel-mts.jpg" alt="Painel MTS — produtos, estoque e pedidos" loading="lazy"><button class="prev" aria-label="Foto anterior">‹</button><button class="next" aria-label="Próxima foto">›</button><figcaption>Loja MTS · Painel MTS — produtos, estoque e pedidos</figcaption></div>
         <p>Projeto independente que atende <strong>milhares de clientes pelo Rio de Janeiro e pelo Brasil</strong>, além de clientes de expressão e consultoria sob consulta para todo o país. Site e loja próprios, painel de gestão, cupons/orçamentos, conteúdo e o produto APPJUS.</p>
         <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="documentacao/sistemas/01-Site-e-Loja-MTS.pdf" target="_blank" rel="noopener">📄 Documentação MTS →</a>
         <div class="more-content">
@@ -287,7 +287,7 @@ article[id^="projeto-"]{scroll-margin-top:96px}.cases-grid{display:grid;grid-tem
     <article class="card case" id="projeto-civitas">
       <span class="kicker">Prefeitura do Rio · CIVITAS · Operação urbana crítica</span>
       <h3>CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana</h3>
-      <img class="case-img" src="assets/cases/print-civitas.png" alt="Print tratado, dados sigilosos ocultos — do case CIVITAS — Sustentação" loading="lazy">
+      <div class="gal"><img class="case-img on" src="assets/cases/civitas-planejamento.jpg" alt="CIVITAS — painel de planejamento de câmeras" loading="lazy"><img class="case-img" src="assets/cases/dc3-mapa.jpg" alt="DC3/VMS — mapa de instalação por bairro" loading="lazy"><img class="case-img" src="assets/cases/sentry-dia.jpg" alt="SENTRY — análise de posicionamento e leitura de placas (dia)" loading="lazy"><img class="case-img" src="assets/cases/sentry-noite.jpg" alt="SENTRY — análise de posicionamento e leitura de placas (noite)" loading="lazy"><img class="case-img" src="assets/cases/certificado-dc3.jpg" alt="Certificação HxGN dC3 Video System Administrator" loading="lazy"><button class="prev" aria-label="Foto anterior">‹</button><button class="next" aria-label="Próxima foto">›</button><figcaption>CIVITAS — painel de planejamento de câmeras · DC3/VMS — mapa de instalação por bairro · SENTRY — análise de posicionamento e leitura de placas (dia) · SENTRY — análise de posicionamento e leitura de placas (noite) · Certificação HxGN dC3 Video System Administrator</figcaption></div>
       <p><strong>Onde:</strong> ENPRODES / CIVITAS, Prefeitura do Rio. Ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento em 4+ sistemas críticos.</p>
         <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="documentacao/cases/11-CIVITAS-SENTRY-DC3-VMS-Miro.pdf" target="_blank" rel="noopener">📄 Documentação do case →</a>
         <div class="more-content">
@@ -483,5 +483,5 @@ article[id^="projeto-"]{scroll-margin-top:96px}.cases-grid{display:grid;grid-tem
   </div>
 </footer>
 <script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
-</body>
+<script>document.querySelectorAll('.gal').forEach(g=>{let i=0;const im=[...g.querySelectorAll('img')];const go=d=>{im[i].classList.remove('on');i=(i+d+im.length)%im.length;im[i].classList.add('on')};g.querySelector('.prev').onclick=()=>go(-1);g.querySelector('.next').onclick=()=>go(1)});</script></body>
 </html>
