@@ -1,0 +1,13 @@
+# Anúncios em Marketplaces — Testes e qualidade
+
+## O que foi verificado
+A guia Anúncios foi publicada no painel da MTS em dezembro de 2026, dentro da mesma publicação da loja, e o desenho de uso foi conferido contra as regras decididas pelo responsável: um local só para anunciar, um produto e um e-commerce por vez, opções em popup por canal com seleção única, botão Enviar entregando título, descrição, fotos e especificações para copiar e abrindo o canal escolhido, sem publicação universal ou em massa. A lista de canais contempla Mercado Livre, OLX, Shopee, Amazon, Magalu, Americanas, Casas Bahia, TikTok Shop, Shein, Facebook Marketplace, KaBuM, Carrefour e Enjoei (13 canais). Também foi publicado um projeto público sanitizado no GitHub apresentando a solução, conferido para não conter dados de clientes, segredos nem o código privado da loja.
+
+## Critérios de qualidade do desenho
+A qualidade aqui é, antes de tudo, de regra: seleção única impede disparo em massa por engano; fonte única no cadastro do produto impede anúncio divergente da loja; valor separado por canal respeita as condições diferentes de cada e-commerce; e estoque, baixa única, pedido e aviso interligados ao painel impedem vender fora e furar o inventário dentro. O modo assistido mantém uma pessoa conferindo cada anúncio antes do envio, o que, para uma operação de uma pessoa só, vale mais do que automação apressada.
+
+## Limites honestos
+Nenhum anúncio real foi publicado ainda por esse caminho. Portanto, não há prova prática de como cada canal recebe o conteúdo colado, de quanto tempo leva a primeira publicação em cada e-commerce, de eventuais exigências próprias de categoria ou de foto de cada site, nem de venda originada em canal externo refletida no estoque em caso real. O fluxo logado completo, do clique no Enviar ao anúncio no ar, aguarda a primeira conferência de uso real pelo responsável. A ligação direta e automática com os canais, onde houver caminho oficial, não está entregue: nenhuma conta de canal externo está autorizada e conectada ao painel no estado atual, e o modo vigente é o assistido.
+
+## Próximas verificações recomendadas
+O primeiro uso deve ser um teste controlado: escolher um produto com estoque conferido, um único canal, preparar pelo botão Enviar, colar, conferir o anúncio publicado campo a campo e registrar o que cada canal pediu de diferente. Depois, repetir em um segundo canal e só então tratar o fluxo como rotina. Qualquer venda real vinda de canal externo deve ser acompanhada no painel para confirmar baixa única, pedido e aviso funcionando juntos. Até lá, este projeto é capacidade pronta e publicada, não resultado de venda comprovado.

@@ -221,10 +221,10 @@ Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (ma
 ![Rio iluminado — SmartLuz](assets/cases/smartluz-rio-1.jpg)
 Estruturação da aba Institucional (segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, ética e conduta, penalidades, padrões comportamentais, missão/visão/valores) e sequência de fotos do Rio iluminado na tela inicial. **Bagagem:** arquitetura de informação e governança digital corporativa.
 
-### 11. 📡 VivoRIO — apoio aos sistemas COLIBRI e OMIE · Suporte N2/N3
+### 11. 🎭 Vivo Rio — casa de espetáculos: apoio aos sistemas COLIBRI e OMIE · Suporte N2/N3
 ![COLIBRI — tela de caixa](https://www.simeona.com.br/assets/telas/colibri-pos.webp)
 
-Apoio a sistema de caixa e organização, com suporte avançado em operadora de telecom.
+O **Vivo Rio é uma casa de espetáculos no Aterro do Flamengo**, anexa ao MAM — não é a operadora de telefonia. Eu apoiava os sistemas de caixa, vendas e financeiro da casa.
 
 **O que eu fiz:** suporte N2/N3 ao **COLIBRI** (caixa, vendas, fechamento e relatórios) e ao **OMIE** (gestão, financeiro, contas a pagar/receber e fluxo de caixa): diagnóstico de incidentes, apoio aos usuários, hardware, software e redes, em ambiente de alta demanda e SLA.
 
@@ -237,7 +237,7 @@ Apoio a sistema de caixa e organização, com suporte avançado em operadora de 
 
 *COLIBRI · OMIE — telas ilustrativas dos sistemas.*
 
-➡️ [Documentação do case (PDF)](documentacao/cases/15-VivoRIO-COLIBRI-OMIE.pdf)
+➡️ [Documentação do case](documentacao/cases/15-VIVORIO-SISTEMAS-COLIBRI-E-OMIE.md) · [PDF](documentacao/cases/15-VivoRIO-COLIBRI-OMIE.pdf) · [Boas práticas (9 documentos)](documentacao/boas-praticas/10-VIVORIO-Sistemas-COLIBRI-e-OMIE/00-README.md)
 
 ---
 
@@ -253,7 +253,7 @@ Ponto focal em 4+ sistemas críticos de operação urbana, SENTRY, HxGN dC3/VMS,
 Full stack C#/.NET, APIs REST, SQL Server, backlog, incidentes, os BI Executivo, Tickets ATI DEV e Rastreio de Multas/AR da Vigilância Sanitária e a criação do BI SisCursos de capacitações, participação e certificação.
 
 ### 4. Vivo Rio — Analista de TI / Suporte a Sistemas (jan/2023 – nov/2023)
-Suporte N2/N3, hardware/software/redes e apoio ao sistema COLIBRI (Python) e seus indicadores.
+Casa de espetáculos no Aterro do Flamengo: suporte N2/N3 ao COLIBRI (caixa, vendas, fechamento e relatórios) e ao OMIE (financeiro e fluxo de caixa), com diagnóstico de hardware, software e redes.
 
 ---
 
@@ -326,6 +326,26 @@ Cada sistema tem seu documento completo, que se sustenta sozinho:
 - 16. [MTSINFORJ — Anúncios em Marketplaces (PDF)](documentacao/cases/16-MTSINFORJ-Anuncios.pdf)
 - 17. [BI SisCursos — Capacitações IVISA (documentação do case)](documentacao/cases/17-BI-SISCursos-CAPACITACOES-IVISA.md)
 - 18. [SISVISA 3.5 — Kanban e Correção de Bugs IVISA (documentação do case)](documentacao/cases/18-SISVISA-3-5-KANBAN-CORRECAO-DE-BUGS.md)
+
+### Boas práticas por projeto (9 documentos cada, em ordem)
+
+Cada projeto tem os mesmos 9 documentos, na mesma ordem: 1 README, 2 Requisitos, 3 Arquitetura, 4 Instalação e Configuração, 5 Manual do Usuário, 6 Testes e Qualidade, 7 Segurança e Privacidade, 8 Changelog e 9 Operação e Suporte.
+
+- 01. [MTSINFORJ — Site, Loja e Painel](documentacao/boas-praticas/01-MTSINFORJ-Site-Loja-Painel/00-README.md)
+- 02. [MTSINFORJ — Sistema APPJUS](documentacao/boas-praticas/02-MTSINFORJ-Sistema-APPJUS/00-README.md)
+- 03. [IVISA — BI Executivo](documentacao/boas-praticas/03-IVISA-BI-Executivo/00-README.md)
+- 04. [IVISA — BI Ticket (SLA) ATI/DEV](documentacao/boas-praticas/04-IVISA-BI-Ticket-SLA-ATI-DEV/00-README.md)
+- 05. [IVISA — BI Rastreio de Multas](documentacao/boas-praticas/05-IVISA-BI-Rastreio-de-Multas/00-README.md)
+- 06. [PREFEITURA RJ — Projeto CIVITAS](documentacao/boas-praticas/06-PREFEITURA-RJ-Projeto-CIVITAS/00-README.md)
+- 07. [SMARTLUZ — Site Institucional](documentacao/boas-praticas/07-SMARTLUZ-Site-Institucional/00-README.md)
+- 08. [E-COMMERCE DE TI — Loja Virtual](documentacao/boas-praticas/08-ECOMMERCE-DE-TI-Loja-Virtual/00-README.md)
+- 09. [MÁRCIO TELES — Projetos Realizados](documentacao/boas-praticas/09-MARCIO-TELES-Projetos-Realizados/00-README.md)
+- 10. [VIVO RIO — Sistemas COLIBRI e OMIE (casa de espetáculos)](documentacao/boas-praticas/10-VIVORIO-Sistemas-COLIBRI-e-OMIE/00-README.md)
+- 11. [MTSINFORJ — Anúncios em Marketplaces](documentacao/boas-praticas/11-MTSINFORJ-Anuncios-Marketplaces/00-README.md)
+- 12. [Portfólio e Linktree](documentacao/boas-praticas/12-Portfolio-e-Linktree/00-README.md)
+- 13. [IA — Estudos e Implementações](documentacao/boas-praticas/13-IA-Estudos-e-Implementacoes/00-README.md)
+- 14. [IVISA — BI SisCursos (Capacitações)](documentacao/boas-praticas/14-IVISA-BI-SisCursos-Capacitacoes/00-README.md)
+- 15. [IVISA — SISVISA 3.5: manutenção e correção de bugs](documentacao/boas-praticas/15-IVISA-SISVISA-3-5-Manutencao-e-Bugs/00-README.md)
 
 ---
 

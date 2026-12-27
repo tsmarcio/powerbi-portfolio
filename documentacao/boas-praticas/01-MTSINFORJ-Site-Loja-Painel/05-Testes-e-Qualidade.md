@@ -1,0 +1,13 @@
+# Site, Loja e Painel MTS — Testes e qualidade
+
+## O que foi verificado
+O fato mais forte de qualidade deste projeto é comercial: a integração de pagamento foi testada em produção e validada com compra real concluída com sucesso, confirmada pelo responsável em dezembro de 2026. Com isso ficaram provados, de ponta a ponta, o fechamento do pedido, o pagamento no serviço especializado, o aviso de venda por e-mail, o registro do pedido no painel e a baixa automática de estoque uma única vez. Também foram verificados o site no ar no domínio próprio, o catálogo com vinte produtos e estoque visível travando a compra no limite, a busca com sugestões, o carrinho interligado guardando itens por sessenta minutos, os depoimentos e clientes expressivos publicados com fontes clicáveis, o e-mail corporativo preservado na migração e as visitas separando pessoas, robôs e acessos suspeitos.
+
+## Testes da guia Cupons
+Os documentos comerciais foram testados localmente de ponta a ponta, com banco simulado, cobrindo emissão de nota, comprovante e orçamento, conversão de orçamento mantendo o original e as regras de baixa de estoque: só comprovante emitido baixa, uma única vez e só em item ligado ao estoque; item manual não baixa; rascunho, nota e orçamento nunca baixam; editar ajusta a diferença; cancelar ou excluir devolve uma vez; sem saldo suficiente, a emissão é bloqueada por inteiro. Em produção, sem login, foi confirmado que a área restrita recusa acesso sem sessão e que link de documento com identificação inválida não revela documento algum.
+
+## Auditoria estimada
+Uma auditoria interna de dezembro de 2026 estimou o site em oitenta e oito por cento e o painel em noventa e dois por cento de maturidade. Isso é estimativa de trabalho para orientar melhoria contínua, não medição oficial, certificação nem nota de terceiros, e deve ser lido assim.
+
+## Limites honestos
+Nem tudo foi exercitado com caso real. O envio automático de aviso de reposição para quem pediu para ser avisado foi implementado, mas ainda não testado de ponta a ponta com envio de verdade. O fluxo logado completo da guia Cupons em produção, incluindo o envio real do documento por e-mail e pelo canal de mensagens e a abertura do link pelo cliente, aguarda a primeira conferência visual do responsável no uso real. A palavra visual final sobre rodapé realinhado, modo de lista de produtos, logo flutuante, ícone de aplicativo e bloco de depoimentos ainda não foi registrada. Um aviso antigo sobre a vinculação do serviço de pagamento, visto pelo responsável, nunca foi localizado; os testes e a compra real indicam a integração funcionando. Qualidade, aqui, é declarar esses limites em vez de escondê-los.
