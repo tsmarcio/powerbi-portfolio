@@ -1,34 +1,21 @@
-# 📊 Dashboards - Power BI
+# Índice de cases e dashboards — Márcio Teles da Silva
 
-Este repositório apresenta alguns dos dashboards desenvolvidos por mim utilizando o **Power BI**, com foco em análise de dados, visualização intuitiva e tomada de decisão orientada por dados.
+Este arquivo organiza os trabalhos apresentados no portfólio. Os cases públicos são descritos em nível agregado, sem dados pessoais de terceiros; detalhes de projetos internos são apresentados em conversa, respeitando o sigilo de cada cliente.
 
-## 🔗 Acesse os Dashboards
+| Case | O que demonstra | Leitura |
+|---|---|---|
+| **CIVITAS — operação urbana** | Ponto focal em 4+ sistemas críticos, KPIs em Power BI e redução aproximada de 95% na indisponibilidade operacional reportada no projeto | [projetos/civitas-operacao-urbana.md](projetos/civitas-operacao-urbana.md) |
+| **SISVISA — Vigilância Sanitária** | Desenvolvimento C#/.NET, SQL Server e dashboards Power BI com indicadores por região | [projetos/sisvisa-vigilancia-sanitaria.md](projetos/sisvisa-vigilancia-sanitaria.md) |
+| **MTS Informática e Consultoria** | Consultoria de ponta a ponta desde 2009: infraestrutura, sistemas, sites, e-commerce e indicadores | [projetos/mts-sistemas-e-infraestrutura.md](projetos/mts-sistemas-e-infraestrutura.md) |
 
-| Projeto | Descrição | Link |
-|--------|-----------|------|
-| **Análise de erros** | Dashboard interativo com overview de desempenho comercial, incluindo KPIs, faturamento e ticket médio. | [Visualizar](https://drive.google.com/file/d/11xtWqdZ7-7BGDb6FvQQrY5J0JcQFbtmS/view?usp=drive_link) |
-| **Controle de Atendimento Técnico** | Visualização de chamados, tipos de atendimento e tempo de resolução com foco em eficiência operacional. | [Visualizar](https://docs.google.com/spreadsheets/d/1tj8xKeIrYaVXNfJDOOrUhoflkNZnbZzU/edit?usp=drive_link&ouid=104024924164605934930&rtpof=true&sd=true) |
-| **Monitoramento de Rede e Infraestrutura** | Acompanhamento de dispositivos, falhas e status da rede em tempo real. | [Visualizar](https://drive.google.com/file/d/1gtI8tT6_0w3KIVQvQOq8UjG7SSkh3pJz/view?usp=drive_link) |
+## Tecnologias
 
----
+Power BI · DAX · Power Query · SQL Server · C#/.NET · APIs REST · Python · JavaScript · Zabbix · Grafana · Windows Server · redes e infraestrutura
 
-## 🛠️ Tecnologias Utilizadas
+## Contato
 
-- Power BI
-- Excel / Power Query
-- SQL Server
+- E-mail: [marcio@mtsinforj.com.br](mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI)
+- LinkedIn: [linkedin.com/in/marcio-teles-63191387](https://www.linkedin.com/in/marcio-teles-63191387/)
+- MTS: [mtsinforj.com.br](https://www.mtsinforj.com.br/)
 
-## 📁 Estrutura do Projeto
-
-- `dashboards/` → Contém o índice e descrição dos dashboards com os links para visualização.
-
----
-
-## 📬 Contato
-
-Caso tenha interesse em algum projeto, ou deseje falar comigo:
-
-**Nome:** Márcio Teles da Silva 
-**Email:** tsmarcio@hotmail.com
-**LinkedIn:** [🔗 Perfil no LinkedIn](https://www.linkedin.com/in/márcio-teles-63191387/
-
+[⬅ Voltar ao portfólio](README.md)

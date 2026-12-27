@@ -1,17 +1,98 @@
-📊 Power BI Portfolio
-Bem-vindo(a) ao meu portfólio de projetos em Power BI! Aqui você encontrará dashboards interativos e análises de dados aplicadas a diferentes contextos, com foco em transformar informações em insights valiosos para a tomada de decisões.
+# Márcio Teles da Silva — Power BI, Dados e Sistemas
 
-🚀 O que você vai encontrar:
-Visualizações intuitivas e responsivas
+### Transformo dados operacionais em decisão — e sustento o sistema por trás deles.
 
-Modelagem de dados eficiente (Power Query / DAX)
+**Analista de Sistemas Sênior** com **17+ anos de experiência** conectando negócio e tecnologia: **Power BI, SQL Server, C#/.NET, sustentação de aplicações críticas e infraestrutura**. Rio de Janeiro, Brasil.
 
-Relatórios baseados em dados reais ou simulados
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Márcio_Teles-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcio-teles-63191387/)
+[![GitHub](https://img.shields.io/badge/GitHub-tsmarcio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tsmarcio)
+[![MTS](https://img.shields.io/badge/MTS-mtsinforj.com.br-F2C811?style=for-the-badge&logoColor=black)](https://www.mtsinforj.com.br/)
+[![E-mail](https://img.shields.io/badge/E--mail-marcio@mtsinforj.com.br-0B2A4A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI)
 
-Casos de uso em áreas como: vendas, atendimento, desempenho operacional, saúde pública, entre outros
+> **Quer um dashboard que a gestão realmente use?** Eu não entrego só gráfico bonito: levanto a regra do negócio, modelo os dados, construo os indicadores e deixo a operação acompanhável no dia a dia.
 
-Projetos integrados com SQL Server e outras fontes de dados
+---
 
-💡 Objetivo
-Demonstrar habilidades técnicas em análise de dados, storytelling com dados e construção de relatórios interativos, com foco em clareza, usabilidade e valor para o negócio.
+## Provas, não promessas
 
+| Resultado | Onde |
+|---|---|
+| **17+ anos** em TI, dados, sistemas e infraestrutura | Trajetória completa, do suporte N2/N3 à análise sênior |
+| **4+ sistemas críticos** integrados sob minha atuação como ponto focal técnico | **CIVITAS / Prefeitura do Rio** — operação urbana |
+| **~95% de redução** no tempo de indisponibilidade operacional reportado no projeto | Melhorias em VMS, SENTRY e storage no CIVITAS |
+| Dashboards e KPIs de **Vigilância Sanitária por região** | **SISVISA / IVISA-Rio** — Rio Saúde |
+| Consultoria própria desde **2009** | **MTS Informática e Consultoria** — PMEs e clientes corporativos |
+
+---
+
+## O que eu entrego
+
+### 📊 Dashboards Power BI que viram rotina de gestão
+Indicadores executivos e operacionais, DAX, Power Query, modelagem de dados e storytelling focado na pergunta que a gestão precisa responder — não em enfeite.
+
+### 🗄️ Dados organizados antes do gráfico
+SQL Server, MySQL, MariaDB e MongoDB: consultas, ETL, saneamento, modelagem relacional e integração de fontes para o indicador nascer confiável.
+
+### 🧩 Sistemas e integração
+C#, .NET 6/7, ASP.NET Core, Web API e APIs REST, Python e JavaScript. Quem constrói o dashboard entende também o sistema que gera o dado.
+
+### 🛡️ Sustentação e operação crítica
+Incidentes N2/N3, monitoramento com Zabbix e Grafana, Windows Server, Active Directory, redes, VMware, storage e CFTV/VMS. Menos indisponibilidade, mais previsibilidade.
+
+---
+
+## Cases
+
+### 1. CIVITAS — operação urbana da Prefeitura do Rio
+Ponto focal entre cliente, fornecedores, suporte e desenvolvimento em **4+ sistemas críticos** (HxGN dC3/VMS, SENTRY e soluções correlatas). Reorganização de VMS, SENTRY e storage associada a **redução aproximada de 95% na indisponibilidade operacional**, com relatórios, dashboards e KPIs em Power BI para acompanhamento e decisão técnica.
+
+➡️ [Ler o case completo](projetos/civitas-operacao-urbana.md)
+
+### 2. SISVISA — Vigilância Sanitária (IVISA-Rio)
+Desenvolvimento e evolução do SISVISA em **C#, ASP.NET Core, .NET 6/7 e APIs REST**, análise em SQL Server e construção de relatórios e dashboards Power BI com **indicadores por região**. Também atuei na análise de erros e problemas pendentes do sistema, transformando fila de incidentes em informação para priorizar correções.
+
+➡️ [Ler o case completo](projetos/sisvisa-vigilancia-sanitaria.md)
+
+### 3. MTS Informática e Consultoria — desde 2009
+Consultoria de ponta a ponta para PMEs e clientes corporativos: requisitos, escopo, implementação e sustentação de redes e servidores, além de sistemas, sites e e-commerce. É a visão de dono do problema inteiro: vender, entregar, sustentar e responder pelo resultado.
+
+➡️ [Ler o case completo](projetos/mts-sistemas-e-infraestrutura.md) · [Conhecer a MTS](https://www.mtsinforj.com.br/)
+
+---
+
+## Como eu trabalho
+
+1. **Entendo a decisão** — qual pergunta o dashboard precisa responder e quem vai usar.
+2. **Organizo a fonte** — modelo os dados e valido a regra antes de desenhar qualquer gráfico.
+3. **Construo o indicador** — Power BI, DAX e Power Query com leitura rápida para gestão e operação.
+4. **Valido com quem usa** — ajuste de regra, filtro e leitura até virar ferramenta de rotina.
+5. **Sustento e evoluo** — acompanhamento, incidentes e melhoria contínua, sem abandonar o cliente depois da entrega.
+
+---
+
+## Stack
+
+**Dados e BI:** Power BI · DAX · Power Query · ETL · modelagem de dados · KPIs · SQL Server · MySQL · MariaDB · MongoDB
+**Desenvolvimento:** C# · .NET 6/7 · ASP.NET Core · Web API · APIs REST · Python · JavaScript · PHP · HTML/CSS · Bootstrap · Git/GitHub/GitLab · Docker
+**Infraestrutura e sustentação:** Windows Server · Active Directory · DNS · DHCP · redes LAN · VMware · storage · Zabbix · Grafana · HxGN dC3/VMS · SENTRY · CFTV · backup · troubleshooting N2/N3
+**Cloud e gestão:** Azure · AWS · CI/CD · DevOps · requisitos · backlog · incidentes · Scrum · Kanban · ITIL · PMBOK
+
+## Formação e certificações
+
+- Pós-graduação em **Analytics e Inteligência Artificial** — PUC-Rio
+- Especialização em **Ciência de Dados e Big Data** — FAAL
+- Tecnólogo em **Análise e Desenvolvimento de Sistemas** — Estácio/UNESA
+- **HxGN dC3 Video System Administrator** · **Scrum Master Professional Certificate** (CertiProf) · Gestão de Projetos / fundamentos PMP (VEDUCA/USP) · AWS Planning a Generative AI Project
+
+---
+
+## Vamos conversar?
+
+Se a sua operação tem dado espalhado, relatório manual ou sistema crítico sem indicador confiável, eu posso ajudar — como analista sênior, consultor ou parceiro de entrega.
+
+- 📧 **E-mail:** [marcio@mtsinforj.com.br](mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI)
+- 💼 **LinkedIn:** [linkedin.com/in/marcio-teles-63191387](https://www.linkedin.com/in/marcio-teles-63191387/)
+- 🌐 **MTS Informática e Consultoria:** [mtsinforj.com.br](https://www.mtsinforj.com.br/)
+- 💻 **GitHub:** [github.com/tsmarcio](https://github.com/tsmarcio)
+
+<sub>Portfólio público sem dados pessoais de terceiros: os cases descrevem contexto, atuação e resultado em nível agregado. Detalhes de projetos internos são apresentados em conversa, respeitando o sigilo de cada cliente.</sub>

@@ -1,349 +1,261 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio Power BI - Márcio Teles</title>
-    <style>
-        :root {
-            --primary: #2b579a;
-            --secondary: #f25022;
-            --light: #f8f9fa;
-            --dark: #212529;
-            --success: #7fba00;
-            --info: #00a4ef;
-        }
-        
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: var(--dark);
-            background-color: #f5f5f5;
-            margin: 0;
-            padding: 0;
-        }
-        
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        
-        header {
-            background: linear-gradient(135deg, var(--primary), var(--info));
-            color: white;
-            padding: 2rem 0;
-            text-align: center;
-            border-radius: 0 0 10px 10px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-            margin-bottom: 2rem;
-        }
-        
-        h1 {
-            margin: 0;
-            font-size: 2.5rem;
-        }
-        
-        .subtitle {
-            font-weight: 300;
-            margin-top: 0.5rem;
-            opacity: 0.9;
-        }
-        
-        .dashboard-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-            gap: 25px;
-            margin-bottom: 3rem;
-        }
-        
-        .dashboard-card {
-            background: white;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        
-        .dashboard-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
-        }
-        
-        .card-image {
-            height: 200px;
-            background-color: #eee;
-            background-size: cover;
-            background-position: center;
-            position: relative;
-        }
-        
-        .card-overlay {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: rgba(0, 0, 0, 0.7);
-            color: white;
-            padding: 15px;
-        }
-        
-        .card-body {
-            padding: 20px;
-        }
-        
-        .card-title {
-            margin: 0 0 10px 0;
-            font-size: 1.3rem;
-            color: var(--primary);
-        }
-        
-        .card-text {
-            margin-bottom: 15px;
-            color: #555;
-        }
-        
-        .btn {
-            display: inline-block;
-            padding: 8px 16px;
-            background-color: var(--primary);
-            color: white;
-            text-decoration: none;
-            border-radius: 4px;
-            transition: background-color 0.3s;
-            font-weight: 500;
-            border: none;
-            cursor: pointer;
-        }
-        
-        .btn:hover {
-            background-color: #1e3f6f;
-            color: white;
-        }
-        
-        .btn-outline {
-            background-color: transparent;
-            border: 1px solid var(--primary);
-            color: var(--primary);
-        }
-        
-        .btn-outline:hover {
-            background-color: var(--primary);
-            color: white;
-        }
-        
-        .section-title {
-            text-align: center;
-            margin-bottom: 2rem;
-            color: var(--primary);
-            position: relative;
-        }
-        
-        .section-title:after {
-            content: "";
-            display: block;
-            width: 80px;
-            height: 3px;
-            background: var(--secondary);
-            margin: 10px auto;
-        }
-        
-        .skills-section {
-            background-color: white;
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            margin-bottom: 3rem;
-        }
-        
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-            gap: 20px;
-        }
-        
-        .skill-item {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        
-        .skill-icon {
-            width: 40px;
-            height: 40px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background-color: #e9f2ff;
-            border-radius: 50%;
-            color: var(--primary);
-            font-size: 1.2rem;
-        }
-        
-        footer {
-            background-color: var(--dark);
-            color: white;
-            text-align: center;
-            padding: 2rem 0;
-            border-radius: 10px 10px 0 0;
-        }
-        
-        .contact-links {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            margin-top: 1rem;
-        }
-        
-        .contact-link {
-            color: white;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 5px;
-            transition: color 0.3s;
-        }
-        
-        .contact-link:hover {
-            color: var(--info);
-        }
-        
-        @media (max-width: 768px) {
-            .dashboard-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .skills-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Márcio Teles da Silva — Power BI, Dados e Sistemas | Analista de Sistemas Sênior</title>
+<meta name="description" content="Analista de Sistemas Sênior com 17+ anos de experiência em Power BI, SQL Server, C#/.NET, sustentação de aplicações críticas e infraestrutura. Cases CIVITAS, SISVISA e MTS. Rio de Janeiro.">
+<meta name="author" content="Márcio Teles da Silva">
+<meta name="theme-color" content="#0b2a4a">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Márcio Teles da Silva — Power BI, Dados e Sistemas">
+<meta property="og:description" content="Transformo dados operacionais em decisão — e sustento o sistema por trás deles. 17+ anos, cases CIVITAS e SISVISA, consultoria MTS desde 2009.">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Márcio Teles da Silva","jobTitle":"Analista de Sistemas Sênior","description":"Power BI, dados, C#/.NET, sustentação de aplicações críticas e infraestrutura.","email":"mailto:marcio@mtsinforj.com.br","address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressCountry":"BR"},"sameAs":["https://www.linkedin.com/in/marcio-teles-63191387/","https://github.com/tsmarcio","https://www.mtsinforj.com.br/"]}
+</script>
+<style>
+:root{
+  --navy:#0b2a4a; --navy2:#103a63; --yellow:#f2c811; --ink:#17212b; --muted:#52606d;
+  --bg:#f4f6f8; --card:#fff; --line:#dde4ea; --radius:16px;
+  --shadow:0 10px 30px rgba(11,42,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:var(--navy2)}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--yellow);color:#000;padding:.6rem 1rem;font-weight:700;z-index:20}
+.skip:focus{left:0}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+header.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{font-weight:800;letter-spacing:.02em;color:#fff;text-decoration:none}
+.brand span{color:var(--yellow)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:#dbe7f3;text-decoration:none;font-size:.95rem;font-weight:600}
+nav a:hover{color:var(--yellow)}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 62%,#14507f 100%);color:#fff;padding:64px 0 56px}
+.eyebrow{display:inline-block;background:rgba(242,200,17,.16);color:var(--yellow);border:1px solid rgba(242,200,17,.55);padding:4px 12px;border-radius:999px;font-size:.85rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:18px 0 14px;max-width:20ch}
+h1 .hl{color:var(--yellow)}
+.lead{font-size:clamp(1.02rem,2.2vw,1.2rem);color:#dbe7f3;max-width:68ch;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:800;text-decoration:none;border:2px solid transparent;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-yellow{background:var(--yellow);color:#111}
+.btn-ghost{border-color:#9fc0dd;color:#fff}
+.btn-ghost:hover{border-color:var(--yellow);color:var(--yellow)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:-34px auto 0;position:relative}
+.stat{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--yellow);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.7rem;color:var(--navy);line-height:1.1}
+.stat span{color:var(--muted);font-size:.93rem}
+section{padding:56px 0 8px}
+h2{font-size:clamp(1.5rem,3.4vw,2rem);color:var(--navy);margin:0 0 8px}
+.sub{color:var(--muted);max-width:72ch;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 4px 16px rgba(11,42,74,.06)}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:1.15rem}
+.card p{margin:0 0 12px;color:#33414f}
+.tag{display:inline-block;background:#e9f1f8;color:var(--navy2);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:700;margin:0 6px 6px 0}
+.case{border-top:6px solid var(--navy2);display:flex;flex-direction:column}
+.case .kicker{font-size:.82rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a6d00}
+.case .result{background:#fff8d6;border:1px solid #f0df8a;border-radius:12px;padding:12px 14px;font-weight:600;color:#4d3f00}
+.case .more{margin-top:auto;padding-top:8px;font-weight:800;text-decoration:none}
+.case .more:hover{text-decoration:underline}
+.bars{display:flex;align-items:flex-end;gap:6px;height:54px;margin:14px 0 4px}
+.bars i{flex:1;background:linear-gradient(180deg,var(--yellow),#d9ae00);border-radius:5px 5px 0 0;display:block}
+.bars i:nth-child(1){height:34%}.bars i:nth-child(2){height:52%}.bars i:nth-child(3){height:44%}
+.bars i:nth-child(4){height:72%}.bars i:nth-child(5){height:62%}.bars i:nth-child(6){height:92%}
+.timeline{display:grid;gap:14px}
+.job{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--yellow);border-radius:12px;padding:18px 20px}
+.job h3{margin:0;color:var(--navy)}
+.job .when{color:var(--muted);font-weight:700;font-size:.9rem}
+.job p{margin:6px 0 0;color:#33414f}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.step::before{counter-increment:step;content:counter(step);display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--yellow);font-weight:800;margin-bottom:10px}
+.step h3{margin:0 0 6px;font-size:1rem;color:var(--navy)}
+.step p{margin:0;color:var(--muted);font-size:.94rem}
+.stack p{margin:0 0 14px}
+.stack b{color:var(--navy)}
+.contact{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:20px;padding:36px;margin:48px 0 56px}
+.contact h2{color:#fff}
+.contact p{color:#dbe7f3;max-width:68ch}
+footer{background:#071c33;color:#b9cbdd;padding:26px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:#fff}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr;margin-top:18px}.hero{padding:44px 0 40px}nav{gap:12px}.contact{padding:26px 20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h1>Márcio Teles da Silva</h1>
-            <p class="subtitle">Portfólio de Dashboards Power BI</p>
-        </div>
-    </header>
-    
-    <div class="container">
-        <section>
-            <h2 class="section-title">Meus Projetos</h2>
-            <div class="dashboard-grid">
-                <!-- Dashboard 1 -->
-                <div class="dashboard-card">
-                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
-                        <div class="card-overlay">
-                            <h3 class="card-title">Análise de erros(bugs) - SISVISA</h3>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <p class="card-text">Dashboard interativo com overview de desempenho de erros do analista, incluindo KPIs e ticket médio.</p>
-                        <a href="https://app.powerbi.com/view?r=eyJrIjoiMGY3MzE0MjYtOWFjNy00YjAyLTkwMDEtZjIxOTE2NjQ2MzFmIiwidCI6Ijk1MzVlMWY2LTk3MDYtNGNiNy04ZjIzLTk1YWEzODA5OGFiYiJ9" class="btn" target="_blank">
-                            <i class="fas fa-external-link-alt"></i> Acessar Dashboard
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- Dashboard 2 -->
-                <div class="dashboard-card">
-                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1581093450021-4a7360e9a3c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
-                        <div class="card-overlay">
-                            <h3 class="card-title">Controle de Atendimento Técnico</h3>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <p class="card-text">Visualização de chamados, tipos de atendimento e tempo de resolução com foco em eficiência operacional.</p>
-                        <a href="https://docs.google.com/spreadsheets/d/1tj8xKeIrYaVXNfJDOOrUhoflkNZnbZzU/edit?usp=drive_link&ouid=104024924164605934930&rtpof=true&sd=true" class="btn" target="_blank">
-                            <i class="fas fa-file-excel"></i> Acessar Planilha
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- Dashboard 3 -->
-                <div class="dashboard-card">
-                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
-                        <div class="card-overlay">
-                            <h3 class="card-title">Diagrama Relacional - Estrutura de Dados</h3>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <p class="card-text">Estruturas centrais do sistema. Armazenam os dados essenciais para o funcionamento da aplicação.</p>
-                        <a href="https://drive.google.com/file/d/1gtI8tT6_0w3KIVQvQOq8UjG7SSkh3pJz/view?usp=drive_link" class="btn" target="_blank">
-                            <i class="fas fa-file-pdf"></i> Acessar diagrama de banco de dados
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <section class="skills-section">
-            <h2 class="section-title">Tecnologias Utilizadas</h2>
-            <div class="skills-grid">
-                <div class="skill-item">
-                    <div class="skill-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <div>
-                        <h3>Power BI</h3>
-                        <p>Dashboard & Visualização</p>
-                    </div>
-                </div>
-                
-                <div class="skill-item">
-                    <div class="skill-icon">
-                        <i class="fas fa-table"></i>
-                    </div>
-                    <div>
-                        <h3>Excel</h3>
-                        <p>Power Query & Análise</p>
-                    </div>
-                </div>
-                
-                <div class="skill-item">
-                    <div class="skill-icon">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <div>
-                        <h3>SQL Server</h3>
-                        <p>Consultas & Modelagem</p>
-                    </div>
-                </div>
-                
-                <div class="skill-item">
-                    <div class="skill-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <div>
-                        <h3>DAX</h3>
-                        <p>Linguagem de fórmula</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio">Márcio Teles <span>· Dados &amp; Sistemas</span></a>
+    <nav aria-label="Seções do portfólio">
+      <a href="#entrega">O que entrego</a>
+      <a href="#cases">Cases</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<div class="hero" id="inicio">
+  <div class="wrap">
+    <span class="eyebrow">Analista de Sistemas Sênior · Rio de Janeiro</span>
+    <h1>Transformo dados operacionais em <span class="hl">decisão</span> — e sustento o sistema por trás deles.</h1>
+    <p class="lead">Sou <strong>Márcio Teles da Silva</strong>, com <strong>17+ anos de experiência</strong> conectando negócio e tecnologia: Power BI, SQL Server, C#/.NET, sustentação de aplicações críticas e infraestrutura. Não entrego só gráfico bonito — levanto a regra, modelo os dados, construo o indicador e deixo a operação acompanhável no dia a dia.</p>
+    <div class="cta">
+      <a class="btn btn-yellow" href="mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI">Falar comigo</a>
+      <a class="btn btn-ghost" href="#cases">Ver os cases</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/marcio-teles-63191387/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-    
-    <footer>
-        <div class="container">
-            <h2>Entre em Contato</h2>
-            <p>Interessado em meu trabalho? Vamos conversar!</p>
-            
-            <div class="contact-links">
-                <a href="mailto:tsmarcio@hotmail.com" class="contact-link">
-                    <i class="fas fa-envelope"></i> tsmarcio@hotmail.com
-                </a>
-                
-                <a href="https://www.linkedin.com/in/márcio-teles-63191387/" class="contact-link" target="_blank">
-                    <i class="fab fa-linkedin"></i> LinkedIn
-                </a>
-            </div>
-            
-            <p style="margin-top: 2rem; opacity: 0.8;">
-                &copy; <script>document.write(new Date().getFullYear())</script> Márcio Teles. Todos os direitos reservados.
-            </p>
-        </div>
-    </footer>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="stats" aria-label="Resultados em destaque">
+    <div class="stat"><b>17+ anos</b><span>em TI, dados, sistemas e infraestrutura</span></div>
+    <div class="stat"><b>4+ sistemas</b><span>críticos integrados como ponto focal no CIVITAS</span></div>
+    <div class="stat"><b>~95%</b><span>de redução na indisponibilidade operacional reportada no projeto</span></div>
+    <div class="stat"><b>Desde 2009</b><span>consultoria própria pela MTS Informática</span></div>
+  </div>
+
+  <section id="entrega">
+    <h2>O que eu entrego</h2>
+    <p class="sub">Quatro frentes que se completam: o indicador, o dado, o sistema e a operação. É essa combinação que faz o dashboard continuar confiável depois da entrega.</p>
+    <div class="grid">
+      <article class="card">
+        <h3>📊 Dashboards Power BI que viram rotina de gestão</h3>
+        <p>Indicadores executivos e operacionais com DAX, Power Query e modelagem de dados — focados na pergunta que a gestão precisa responder, não em enfeite.</p>
+        <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">KPIs</span>
+      </article>
+      <article class="card">
+        <h3>🗄️ Dados organizados antes do gráfico</h3>
+        <p>Consultas, ETL, saneamento, modelagem relacional e integração de fontes para o indicador nascer confiável e continuar batendo com a realidade.</p>
+        <span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">ETL</span>
+      </article>
+      <article class="card">
+        <h3>🧩 Sistemas e integração</h3>
+        <p>Quem constrói o dashboard entende também o sistema que gera o dado: desenvolvimento, APIs e evolução de aplicações corporativas.</p>
+        <span class="tag">C#</span><span class="tag">.NET 6/7</span><span class="tag">ASP.NET Core</span><span class="tag">APIs REST</span><span class="tag">Python</span>
+      </article>
+      <article class="card">
+        <h3>🛡️ Sustentação e operação crítica</h3>
+        <p>Incidentes N2/N3, monitoramento e infraestrutura para menos indisponibilidade e mais previsibilidade na operação.</p>
+        <span class="tag">Zabbix</span><span class="tag">Grafana</span><span class="tag">Windows Server</span><span class="tag">VMware</span><span class="tag">Redes</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="cases">
+    <h2>Cases</h2>
+    <p class="sub">Contexto, atuação e resultado — sem exposição de dados de terceiros. Detalhes de projetos internos são apresentados em conversa, respeitando o sigilo de cada cliente.</p>
+    <div class="grid3">
+      <article class="card case">
+        <span class="kicker">Prefeitura do Rio · Operação urbana</span>
+        <h3>CIVITAS</h3>
+        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p>Ponto focal entre cliente, fornecedores, suporte e desenvolvimento em 4+ sistemas críticos (HxGN dC3/VMS, SENTRY e correlatos), com dashboards e KPIs em Power BI para acompanhamento operacional.</p>
+        <p class="result">~95% de redução no tempo de indisponibilidade operacional reportado no projeto.</p>
+        <a class="more" href="projetos/civitas-operacao-urbana.md">Ler o case completo →</a>
+      </article>
+      <article class="card case">
+        <span class="kicker">IVISA-Rio · Saúde pública</span>
+        <h3>SISVISA</h3>
+        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p>Desenvolvimento e evolução do sistema em C#, ASP.NET Core e APIs REST, análise em SQL Server e dashboards Power BI com indicadores de Vigilância Sanitária por região.</p>
+        <p class="result">Fila de erros e pendências transformada em informação para priorizar correções.</p>
+        <a class="more" href="projetos/sisvisa-vigilancia-sanitaria.md">Ler o case completo →</a>
+      </article>
+      <article class="card case">
+        <span class="kicker">Consultoria própria · Desde 2009</span>
+        <h3>MTS Informática</h3>
+        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p>Consultoria de ponta a ponta para PMEs e clientes corporativos: requisitos, infraestrutura, sistemas, sites e e-commerce — com visão de dono do problema inteiro.</p>
+        <p class="result">Quem vende é quem entrega, sustenta e responde pelo resultado.</p>
+        <a class="more" href="projetos/mts-sistemas-e-infraestrutura.md">Ler o case completo →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="trajetoria">
+    <h2>Trajetória</h2>
+    <p class="sub">Do suporte N2/N3 à análise sênior de sistemas críticos — sempre entre o negócio e a tecnologia.</p>
+    <div class="timeline">
+      <article class="job">
+        <h3>ENPRODES — Analista de Sistemas Sênior · CIVITAS / Prefeitura do Rio</h3>
+        <span class="when">set/2025 – fev/2026</span>
+        <p>Ponto focal técnico em 4+ sistemas de operação urbana, sustentação, integrações e indicadores Power BI.</p>
+      </article>
+      <article class="job">
+        <h3>Rio Saúde / IVISA-Rio — Analista de Sistemas · SISVISA</h3>
+        <span class="when">jul/2023 – fev/2025</span>
+        <p>Desenvolvimento full stack C#/.NET, SQL Server, backlog, incidentes e dashboards de Vigilância Sanitária.</p>
+      </article>
+      <article class="job">
+        <h3>Vivo Rio — Analista de TI / Suporte a Sistemas</h3>
+        <span class="when">jan/2023 – nov/2023</span>
+        <p>Suporte N2/N3, diagnóstico de hardware, software e redes, apoio ao sistema COLIBRI (Python) e seus indicadores.</p>
+      </article>
+      <article class="job">
+        <h3>MTS Informática e Consultoria — Autônomo</h3>
+        <span class="when">jun/2009 – atual</span>
+        <p>Consultoria completa para PMEs e clientes corporativos: infraestrutura, sistemas, sites e e-commerce.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Como eu trabalho</h2>
+    <p class="sub">Método simples e direto, para o indicador nascer certo e continuar útil.</p>
+    <div class="steps">
+      <div class="step"><h3>Entendo a decisão</h3><p>Qual pergunta o dashboard precisa responder e quem vai usar.</p></div>
+      <div class="step"><h3>Organizo a fonte</h3><p>Modelo os dados e valido a regra antes de desenhar gráfico.</p></div>
+      <div class="step"><h3>Construo o indicador</h3><p>Power BI, DAX e Power Query com leitura rápida.</p></div>
+      <div class="step"><h3>Valido com quem usa</h3><p>Ajuste de regra, filtro e leitura até virar rotina.</p></div>
+      <div class="step"><h3>Sustento e evoluo</h3><p>Acompanhamento e melhoria contínua após a entrega.</p></div>
+    </div>
+  </section>
+
+  <section class="stack">
+    <h2>Stack e formação</h2>
+    <p class="sub">Repertório completo para cuidar do dado, do sistema e da operação.</p>
+    <div class="card">
+      <p><b>Dados e BI:</b> Power BI · DAX · Power Query · ETL · modelagem de dados · KPIs · SQL Server · MySQL · MariaDB · MongoDB</p>
+      <p><b>Desenvolvimento:</b> C# · .NET 6/7 · ASP.NET Core · Web API · APIs REST · Python · JavaScript · PHP · HTML/CSS · Bootstrap · Git/GitHub/GitLab · Docker</p>
+      <p><b>Infraestrutura:</b> Windows Server · Active Directory · DNS · DHCP · redes LAN · VMware · storage · Zabbix · Grafana · HxGN dC3/VMS · SENTRY · CFTV · backup · N2/N3</p>
+      <p><b>Cloud e gestão:</b> Azure · AWS · CI/CD · DevOps · requisitos · backlog · incidentes · Scrum · Kanban · ITIL · PMBOK</p>
+      <p><b>Formação:</b> Pós-graduação em Analytics e Inteligência Artificial (PUC-Rio) · Especialização em Ciência de Dados e Big Data (FAAL) · Análise e Desenvolvimento de Sistemas (Estácio/UNESA)</p>
+      <p style="margin:0"><b>Certificações:</b> HxGN dC3 Video System Administrator · Scrum Master Professional Certificate (CertiProf) · Gestão de Projetos / fundamentos PMP (VEDUCA/USP) · AWS Planning a Generative AI Project</p>
+    </div>
+  </section>
+
+  <div class="contact" id="contato">
+    <h2>Vamos conversar?</h2>
+    <p>Se a sua operação tem dado espalhado, relatório manual ou sistema crítico sem indicador confiável, eu posso ajudar — como analista sênior, consultor ou parceiro de entrega.</p>
+    <div class="cta">
+      <a class="btn btn-yellow" href="mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI">marcio@mtsinforj.com.br</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/marcio-teles-63191387/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost" href="https://www.mtsinforj.com.br/" target="_blank" rel="noopener">MTS Informática</a>
+      <a class="btn btn-ghost" href="https://github.com/tsmarcio" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="ano">2026</span> Márcio Teles da Silva · Rio de Janeiro, Brasil</span>
+    <span>Portfólio público sem dados pessoais de terceiros.</span>
+  </div>
+</footer>
+<script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
 </body>
 </html>
