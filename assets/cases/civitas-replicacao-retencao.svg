@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Diagrama de arquitetura de replicação e retenção">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a7a7a"/></marker></defs>
+<rect width="1600" height="900" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222}.t{font-size:25px;font-weight:700}.s{font-size:21px}.sm{font-size:18px;fill:#555}.box{stroke-width:2}</style>
+<rect class="box" x="640" y="28" width="320" height="74" rx="12" fill="#dbe4ff" stroke="#8aa2e8"/>
+<text class="t" x="800.0" y="73.0" text-anchor="middle">Servidor central / VMs</text>
+<rect class="box" x="285" y="178" width="230" height="74" rx="12" fill="#bfe3ff" stroke="#6db3e8"/>
+<text class="t" x="400.0" y="223.0" text-anchor="middle">Ambiente A</text>
+<rect class="box" x="1085" y="178" width="230" height="74" rx="12" fill="#bfe3ff" stroke="#6db3e8"/>
+<text class="t" x="1200.0" y="223.0" text-anchor="middle">Ambiente B</text>
+<path d="M700,102 L700,140 L400,140 L400,172" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M900,102 L900,140 L1200,140 L1200,172" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect class="box" x="35" y="330" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="106.0" y="364.0" text-anchor="middle">Nó 01 · 170TB</text>
+<text class="sm" x="106.0" y="394.0" text-anchor="middle">(15 dias)</text>
+<rect class="box" x="35" y="540" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="106.0" y="574.0" text-anchor="middle">Nó 01 · 170TB</text>
+<text class="sm" x="106.0" y="604.0" text-anchor="middle">replicação</text>
+<path d="M400,252 L400,292 L106,292 L106,324" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M106,412 L106,534" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect class="box" x="193" y="330" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="264.0" y="364.0" text-anchor="middle">Nó 02 · 170TB</text>
+<text class="sm" x="264.0" y="394.0" text-anchor="middle">(15 dias)</text>
+<rect class="box" x="193" y="540" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="264.0" y="574.0" text-anchor="middle">Nó 02 · 170TB</text>
+<text class="sm" x="264.0" y="604.0" text-anchor="middle">replicação</text>
+<path d="M400,252 L400,292 L264,292 L264,324" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M264,412 L264,534" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect class="box" x="351" y="330" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="422.0" y="364.0" text-anchor="middle">Nó 03 · 170TB</text>
+<text class="sm" x="422.0" y="394.0" text-anchor="middle">(15 dias)</text>
+<rect class="box" x="351" y="540" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="422.0" y="574.0" text-anchor="middle">Nó 03 · 170TB</text>
+<text class="sm" x="422.0" y="604.0" text-anchor="middle">replicação</text>
+<path d="M400,252 L400,292 L422,292 L422,324" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M422,412 L422,534" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect class="box" x="509" y="330" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="580.0" y="364.0" text-anchor="middle">Nó 04 · 170TB</text>
+<text class="sm" x="580.0" y="394.0" text-anchor="middle">(15 dias)</text>
+<rect class="box" x="509" y="540" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="580.0" y="574.0" text-anchor="middle">Nó 04 · 170TB</text>
+<text class="sm" x="580.0" y="604.0" text-anchor="middle">replicação</text>
+<path d="M400,252 L400,292 L580,292 L580,324" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M580,412 L580,534" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect class="box" x="667" y="330" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="738.0" y="364.0" text-anchor="middle">Nó 05 · 170TB</text>
+<text class="sm" x="738.0" y="394.0" text-anchor="middle">(15 dias)</text>
+<rect class="box" x="667" y="540" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="738.0" y="574.0" text-anchor="middle">Nó 05 · 170TB</text>
+<text class="sm" x="738.0" y="604.0" text-anchor="middle">replicação</text>
+<path d="M400,252 L400,292 L738,292 L738,324" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M738,412 L738,534" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect class="box" x="825" y="330" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="896.0" y="364.0" text-anchor="middle">Nó 01 · 330TB</text>
+<text class="sm" x="896.0" y="394.0" text-anchor="middle">(30 dias)</text>
+<path d="M1200,252 L1200,292 L896,292 L896,324" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect class="box" x="983" y="330" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="1054.0" y="364.0" text-anchor="middle">Nó 02 · 330TB</text>
+<text class="sm" x="1054.0" y="394.0" text-anchor="middle">(30 dias)</text>
+<path d="M1200,252 L1200,292 L1054,292 L1054,324" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect class="box" x="1141" y="330" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="1212.0" y="364.0" text-anchor="middle">Nó 03 · 330TB</text>
+<text class="sm" x="1212.0" y="394.0" text-anchor="middle">(30 dias)</text>
+<path d="M1200,252 L1200,292 L1212,292 L1212,324" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect class="box" x="1299" y="330" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="1370.0" y="364.0" text-anchor="middle">Nó 04 · 330TB</text>
+<text class="sm" x="1370.0" y="394.0" text-anchor="middle">(30 dias)</text>
+<path d="M1200,252 L1200,292 L1370,292 L1370,324" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<rect class="box" x="1457" y="330" width="142" height="82" rx="12" fill="#ffe066" stroke="#e6b800"/>
+<text class="s" x="1528.0" y="364.0" text-anchor="middle">Nó 05 · 330TB</text>
+<text class="sm" x="1528.0" y="394.0" text-anchor="middle">(30 dias)</text>
+<path d="M1200,252 L1200,292 L1528,292 L1528,324" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<text class="sm" x="400" y="482" text-anchor="middle">replicação / espelho</text>
+<text class="sm" x="1200" y="482" text-anchor="middle">replicação / espelho</text>
+<rect class="box" x="470" y="742" width="660" height="96" rx="12" fill="#ffd8b0" stroke="#e89b4c"/>
+<text class="t" x="800.0" y="783.0" text-anchor="middle">Recuperação dedicada</text>
+<text class="sm" x="800.0" y="813.0" text-anchor="middle">(45 dias)</text>
+<path d="M106,622 L106,680 L560,680 L560,736" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M264,622 L264,691 L584,691 L584,736" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M422,622 L422,702 L608,702 L608,736" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M580,622 L580,713 L632,713 L632,736" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M738,622 L738,724 L656,724 L656,736" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M896,412 L896,680 L920,680 L920,736" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M1054,412 L1054,691 L944,691 L944,736" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M1212,412 L1212,702 L968,702 L968,736" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M1370,412 L1370,713 L992,713 L992,736" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M1528,412 L1528,724 L1016,724 L1016,736" fill="none" stroke="#7a7a7a" stroke-width="2.5" marker-end="url(#a)"/>
+</svg>

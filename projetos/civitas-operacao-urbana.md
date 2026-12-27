@@ -16,6 +16,10 @@ Operação urbana não pode parar. Com vários sistemas integrados — HxGN dC3/
 - Acompanhei a operação com monitoramento em **Zabbix e Grafana**.
 - Produzi **relatórios, dashboards e KPIs em Power BI** (DAX e Power Query) para acompanhamento operacional e decisões técnicas.
 
+![Arquitetura de replicação e retenção (diagrama anonimizado)](../assets/cases/civitas-replicacao-retencao.svg)
+
+*Diagrama anonimizado da arquitetura de replicação/backup: dois ambientes com nós de retenção de 15 e 30 dias, convergindo para recuperação dedicada de 45 dias.*
+
 ## Resultado
 
 As melhorias foram associadas a uma **redução aproximada de 95% no tempo de indisponibilidade operacional** reportado no projeto, conforme os registros do próprio projeto.

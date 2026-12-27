@@ -214,6 +214,8 @@ Na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025), eu sustentei o **SISVISA 3.5**,
 
 ### 9. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana
 ![Visual CIVITAS](assets/cases/civitas-planejamento.jpg)
+![CIVITAS — arquitetura de replicação e retenção (diagrama anonimizado)](assets/cases/civitas-replicacao-retencao.svg)
+*Diagrama anonimizado da arquitetura de replicação/backup: dois ambientes com nós de retenção de 15 e 30 dias, convergindo para recuperação dedicada de 45 dias.*
 Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (manipulação, implementação e configuração), storage, rede, monitoramento Zabbix/Grafana, KPIs em Power BI, planejamento no Miro e dimensionamento DC3/VMS (materiais internos, acesso restrito). **Resultado:** ~95% de redução na indisponibilidade operacional reportada.
 ➡️ [Case CIVITAS completo](projetos/civitas-operacao-urbana.md) · [Case SISVISA/IVISA completo](projetos/sisvisa-vigilancia-sanitaria.md)
 
