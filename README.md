@@ -60,6 +60,14 @@ Consultoria de ponta a ponta para PMEs e clientes corporativos: requisitos, esco
 
 ---
 
+## 🤖 IA — estudos e implementações
+
+Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analytics preditivo, Data Warehouse/Data Lake, Governança de Dados), especialização em Ciência de Dados e Big Data (FAAL), inscrição na pós em **IA Aplicada a Dados Corporativos do IFRJ** e implementações reais: visão computacional com APIs de IA em Python, o produto digital **APPJUS** e a operação digital automatizada da **MTS**.
+
+➡️ [Estudos, cases e implementações com IA](projetos/ia-estudos-e-implementacao.md)
+
+---
+
 ## Como eu trabalho
 
 1. **Entendo a decisão** — qual pergunta o dashboard precisa responder e quem vai usar.
@@ -79,7 +87,8 @@ Consultoria de ponta a ponta para PMEs e clientes corporativos: requisitos, esco
 
 ## Formação e certificações
 
-- Pós-graduação em **Analytics e Inteligência Artificial** — PUC-Rio
+- Estudos de pós-graduação em **Ciência de Dados e Analytics** — PUC-Rio (disciplinas aprovadas em Machine Learning, Analytics preditivo, Data Warehouse/Data Lake e Governança de Dados)
+- Inscrição realizada na pós-graduação em **Inteligência Artificial Aplicada a Dados Corporativos** — Instituto Federal (IFRJ), processo 33/2026
 - Especialização em **Ciência de Dados e Big Data** — FAAL
 - Tecnólogo em **Análise e Desenvolvimento de Sistemas** — Estácio/UNESA
 - **HxGN dC3 Video System Administrator** · **Scrum Master Professional Certificate** (CertiProf) · Gestão de Projetos / fundamentos PMP (VEDUCA/USP) · AWS Planning a Generative AI Project
