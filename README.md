@@ -66,11 +66,102 @@ Infraestrutura completa, do equipamento ao monitoramento: **montagem** sob medid
 Projeto independente atendendo **milhares de clientes pelo Rio de Janeiro e pelo Brasil**. Bagagem completa: montagem e manutenção sob medida, escalabilidade de infraestrutura, supervisão e atendimento N1/N2/N3 presencial, a domicílio e remoto, redes cabeadas/Wi-Fi, CFTV, automação, controle de acesso, recuperação de dados, servidores Windows, Active Directory/DNS/DHCP, virtualização, storage, backup, segurança, suporte 24h agendado, site e loja próprios, painel de gestão, cupons/orçamentos, conteúdo digital e o produto APPJUS. **Prova:** 48 clientes de expressão, 25 depoimentos LinkedIn/Google, venda online para todo o Brasil.
 ➡️ [Acessar o site da MTS](https://www.mtsinforj.com.br/) · [Case MTS](projetos/mts-sistemas-e-infraestrutura.md)
 
-### 2. BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência (IVISA-Rio)
+### 2. APPJUS — caixa, empréstimos e CRM para pessoa física
+![Visual APPJUS](assets/cases/print-appjus-quadrado.png)
+Caixa, empréstimos e CRM para pessoa física, pagamento e liberação automática, segurança auditada, painel administrativo, manual e treinamento. **Bagagem:** produto inteiro, da regra financeira à venda e divulgação.
+➡️ [Conhecer o APPJUS](https://mtsappjus.mtsappjus.workers.dev)
+
+### 3. E-commerce de TI — auxílio e confecção de loja virtual de informática
+![Print tratado E-commerce de TI](assets/cases/print-ecommerce-ti-real.jpg)
+Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): catálogo por categoria, filtros por marca, promoções e páginas de produto. **Bagagem:** jornada de compra completa de PC sob medida.
+➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
+
+### 4. 🤝 MÁRCIO TELES - Projetos Realizados no meu trabalho desde 2007
+**48 clientes de expressão e milhares de pessoas atendidas no Rio e no Brasil** — infraestrutura, redes, servidores, CFTV e suporte N1/N2/N3.
+
+Atendimento pessoal a cada cliente — presencial, a domicílio e remoto: manutenção, redes, sistemas, sites e suporte contínuo, sem inflar a relação: quando o atendimento foi a um profissional, está escrito “Profissional da...”.
+
+**Infraestrutura que eu entrego:** servidores Windows, AD/DNS/DHCP, redes cabeadas/Wi-Fi, CFTV, racks, automação e monitoramento — operação crítica com atendimento N1, N2 e N3.
+
+<table>
+<tr>
+<td width="50%"><img src="assets/cases/clientes-mts-1.jpg" alt="Clientes atendidos pelo Marcio 1"></td>
+<td width="50%"><img src="assets/cases/clientes-mts-2.jpg" alt="Clientes atendidos pelo Marcio 2"></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/cases/clientes-mts-3.jpg" alt="Clientes atendidos pelo Marcio 3"></td>
+<td width="50%"><img src="assets/cases/clientes-mts-4.jpg" alt="Clientes atendidos pelo Marcio 4"></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/cases/clientes-mts-5.jpg" alt="Clientes atendidos pelo Marcio 5"></td>
+<td width="50%"><img src="assets/cases/clientes-mts-6.jpg" alt="Clientes atendidos pelo Marcio 6"></td>
+</tr>
+</table>
+
+*Clientes atendidos pelo Marcio desde 2007. Lista completa com logos e anos no site da MTS.*
+
+<details>
+<summary>Clientes e projetos desde 2007 — lista do card</summary>
+
+- Fanáticos pelo Cesso (desde 2007) — Consultoria especializada de TI
+- Imobiliária Compra Imóveis (2007) — Atendimento e suporte à infraestrutura de TI
+- Terapeuta Deborah (desde 2008) — Site responsivo e atendimento personalizado de TI
+- Profissional da Cimed (desde 2009) — Atendimento e suporte de TI
+- Fly Horus (desde 2009) — Atendimento especializado de TI
+- BRserviços (2010) — Atendimento completo de TI
+- Tendência Tecnologia (2011) — Atendimento completo de TI
+- Clube de Regatas Vasco da Gama (2011) — Consultoria especializada de TI
+- Coca-Cola (2015) — Atendimento completo de TI
+- Toque a Campainha (2015) — Atendimento completo de TI
+- Garagem do Brutus BBQ (desde 2015) — Venda e implantação de sistema
+- BVR Seguros (desde 2015) — Atendimento personalizado de TI em MG
+- Profissional da Polícia Militar do Rio de Janeiro (2015) — atendimento e consultoria de TI
+- Profissional da Millenium (2015–2019) — Atendimento de infraestrutura de TI
+- Universidade Estácio de Sá (2015–2023) — Desenvolvimento de sistemas
+- BRKirin (2017) — Atendimento completo de TI
+- Profissional da Polícia Civil de MG (2017) — Consultoria especializada de TI
+- Shopping dos Parachoques (desde 2017) — Consultoria especializada de TI
+- Solor (2018) — Atendimento completo de TI
+- EMTech (2019) — Atendimento completo de TI
+- Agência Cookie (2020) — Análise de negócios de sistemas
+- Profissional da Claro (2020) — Análise de negócios de sistemas
+- RGM (2020) — Consultoria especializada de TI e venda de produtos de informática
+- Página Bonsucesso da Zoeira (2020) — Consultoria especializada de TI
+- Clube do Carro Detail (2020) — Plataforma personalizada e manutenção de notebooks
+- Profissional da SME (desde 2020) — Atendimento e suporte de TI
+- UniCesumar (desde 2020) — Atendimento e suporte de TI
+- VivoRIO (2021) — Atendimento completo de TI
+- JG Burguer (2021) — Manutenção de microcomputador
+- Doce de Cheiro (2021) — Manutenção de microcomputador
+- Ag. Cakesmais (2021) — Manutenção de notebook
+- Original Assistência Técnica (2021) — Consultoria especializada de TI
+- Clash of Lanches (2021) — Consultoria especializada de TI
+- Profissional da Somma Rio (2021) — Consultoria especializada de TI
+- Rão Burguer (desde 2022) — Atendimento e suporte de TI e sistemas
+- Profissional da Prefeitura de São Gonçalo (desde 2022) — Atendimento e suporte de TI
+- Amar Motors (2023) — Manutenção de notebooks
+- Prefeitura do Rio de Janeiro (desde 2024) — Atendimento e suporte de TI
+- Articular — Artefatos e Reformas (desde 2024) — Manutenção de computadores
+- Profissional da Polícia Civil do RJ (desde 2024) — Consultoria especializada de TI
+- Provista Engenharia (2024) — Plataforma institucional
+- Levs Bebidas (desde 2025) — Manutenção e sistema de caixa
+- Bar da Portuguesa (2025) — Manutenção de PCs e rede
+- Tecnopartes (desde 2026) — Câmeras e manutenção de TI
+- Zenha Burguer (desde 2026) — Atendimento de infraestrutura de TI
+- LZ Machado Reformas (2026) — Manutenção de notebooks
+- Profissional da Secretaria de Educação do Estado do RJ (2026) — Instalação de CFTV
+- Axur (2025) — Atendimento a sistemas
+- Página Bairro Bonsucesso (2026) — Atendimento, consultoria e suporte de TI
+
+</details>
+
+➡️ [Ver clientes no site MTS](https://www.mtsinforj.com.br/) · [Documentação do case (PDF)](documentacao/cases/14-Marcio-Teles-Projetos-Realizados.pdf)
+
+### 5. BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência
 ![Visual BI Executivo IVISA](assets/cases/print-bi-executivo-real.jpg)
 **Para que serve:** visão gerencial do licenciamento sanitário do Rio — licenciados, multados, não renovados, divergências SINAE × SISVISA e arrecadação, em 4 páginas de análise para a presidência. **Bagagem:** cruzamento de bases, séries históricas, fiscalização orientada por dados e regra sanitária complexa traduzida em decisão. **Prova:** 100.498 licenciados em 2024 (2.891 em 2016), 37.788 multados em 2023, 393.889 IMs ativas sem licença em 2024 e arrecadação LSF acompanhada. Atuação no SISVISA em C#/.NET e SQL Server.
 
-### 3. IVISA-Rio — SISVISA 3.5: chamados que eu atendia, corrigia e media no BI
+### 6. IVISA-Rio — SISVISA 3.5: chamados que eu atendia, corrigia e media no BI
 ![Visual BI Tickets ATI DEV](assets/cases/print-bi-tickets-real.jpg)
 Na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025), eu sustentei o **SISVISA 3.5**, o sistema de licenciamento sanitário do Rio: o suporte abria o chamado, ele virava um card no Trello e eu pegava daí — lia o relato, conferia no banco de dados o que tinha acontecido, corrigia e só mandava para produção depois de testar em homologação. Ao mesmo tempo, trabalhei nos **bugs** e na **criação do BI de Gestão de Tickets e Requerimentos da ATI/DEV**, que media a fila de tickets e requerimentos por tipo e status, mostrando onde ela travava para a equipe decidir onde atacar primeiro.
 
@@ -112,33 +203,41 @@ Na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025), eu sustentei o **SISVISA 3.5**,
 
 ➡️ [Documentação do BI de Tickets](documentacao/cases/09-BI-Tickets-ATI-DEV-IVISA.pdf) · [Documentação do SISVISA 3.5](documentacao/cases/18-SISVISA-3-5-KANBAN-CORRECAO-DE-BUGS.md) · [Projeto completo no GitHub](https://github.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs)
 
-### 4. BI de Rastreio Postal de Multas e Autos de Infração — AR Digital (IVISA-Rio)
+### 7. BI de Rastreio Postal de Multas e Autos de Infração — AR Digital
 ![Visual BI Rastreio de Multas](assets/cases/print-bi-rastreio-real.jpg)
 **Para que serve:** consultar envio e entrega postal das notificações de multas/autos, status dos Correios, vencimento e receita, com busca por auto, inscrição, documento, ano e destinatário. **Bagagem:** rastreabilidade ponta a ponta e suporte à cobrança/fiscalização com dado confiável linha a linha.
 
-### 5. BI SisCursos — Capacitações, Participação e Certificação (IVISA-Rio)
+### 8. BI SisCursos — Capacitações, Participação e Certificação
 ![Dashboard BI SisCursos IVISA-Rio](assets/cases/print-bi-siscursos-ivisa.jpg)
 **Para que serve:** visão gerencial das capacitações ofertadas pelo IVISA-Rio (cursos, eventos, palestras e oficinas do SisCursos) em uma tela: ações, turmas, inscritos, participantes, certificados, vagas ociosas, ausência e aprovação, com filtros de período, tipo, modalidade, público e coordenação responsável. **Fiz esse BI e a análise de dados** durante minha atuação na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025); a tela mostra o recorte de 09/01/2023 a 30/11/2023, somente agregados. **Bagagem:** modelagem de dados, definição/validação de KPIs, medidas DAX, validação cruzada de totais e leitura gerencial do funil vaga → inscrição → presença → aprovação → certificado. **Prova:** 135 capacitações, 342 turmas/atividades, 24.508 inscritos, 15.658 participantes, 13.561 certificados; 26,54% de vagas ociosas, 36,11% de ausência e 94,36% de aprovação de quem participa.
 ➡️ [Documentação do case](documentacao/cases/17-BI-SISCursos-CAPACITACOES-IVISA.md)
 
-### 6. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana (Prefeitura do Rio)
+### 9. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana
 ![Visual CIVITAS](assets/cases/civitas-planejamento.jpg)
 Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (manipulação, implementação e configuração), storage, rede, monitoramento Zabbix/Grafana, KPIs em Power BI, planejamento no Miro e dimensionamento DC3/VMS (materiais internos, acesso restrito). **Resultado:** ~95% de redução na indisponibilidade operacional reportada.
 ➡️ [Case CIVITAS completo](projetos/civitas-operacao-urbana.md) · [Case SISVISA/IVISA completo](projetos/sisvisa-vigilancia-sanitaria.md)
 
-### 7. SmartLuz — evolução do site institucional e governança digital
+### 10. SmartLuz — evolução do site institucional
 ![Rio iluminado — SmartLuz](assets/cases/smartluz-rio-1.jpg)
 Estruturação da aba Institucional (segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, ética e conduta, penalidades, padrões comportamentais, missão/visão/valores) e sequência de fotos do Rio iluminado na tela inicial. **Bagagem:** arquitetura de informação e governança digital corporativa.
 
-### 8. E-commerce de TI — auxílio e confecção de loja virtual de informática
-![Print tratado E-commerce de TI](assets/cases/print-ecommerce-ti-real.jpg)
-Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): catálogo por categoria, filtros por marca, promoções e páginas de produto. **Bagagem:** jornada de compra completa de PC sob medida.
-➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
+### 11. 📡 VivoRIO — apoio aos sistemas COLIBRI e OMIE · Suporte N2/N3
+![COLIBRI — tela de caixa](https://www.simeona.com.br/assets/telas/colibri-pos.webp)
 
-### 9. APPJUS — produto digital vendido online
-![Visual APPJUS](assets/cases/print-appjus-quadrado.png)
-Caixa, empréstimos e CRM para pessoa física, pagamento e liberação automática, segurança auditada, painel administrativo, manual e treinamento. **Bagagem:** produto inteiro, da regra financeira à venda e divulgação.
-➡️ [Conhecer o APPJUS](https://mtsappjus.mtsappjus.workers.dev)
+Apoio a sistema de caixa e organização, com suporte avançado em operadora de telecom.
+
+**O que eu fiz:** suporte N2/N3 ao **COLIBRI** (caixa, vendas, fechamento e relatórios) e ao **OMIE** (gestão, financeiro, contas a pagar/receber e fluxo de caixa): diagnóstico de incidentes, apoio aos usuários, hardware, software e redes, em ambiente de alta demanda e SLA.
+
+<table>
+<tr>
+<td width="50%"><img src="https://www.simeona.com.br/assets/telas/colibri-financeiro.webp" alt="COLIBRI — financeiro"></td>
+<td width="50%"><img src="https://cdn.prod.website-files.com/618d2912818669913e63c92e/6ae2454c396adbf818f41399_download%20(10).png" alt="OMIE — painel de gestão"></td>
+</tr>
+</table>
+
+*COLIBRI · OMIE — telas ilustrativas dos sistemas.*
+
+➡️ [Documentação do case (PDF)](documentacao/cases/15-VivoRIO-COLIBRI-OMIE.pdf)
 
 ---
 
