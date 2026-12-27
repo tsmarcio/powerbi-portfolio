@@ -48,7 +48,7 @@ Infraestrutura completa, do equipamento ao monitoramento: **montagem** sob medid
 **👉 Escolha o projeto (link individual de cada um):** [MTS INFO](https://tsmarcio.github.io/powerbi-portfolio/#projeto-mts) · [BI Executivo IVISA](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-executivo) · [BI Tickets ATI DEV](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-tickets) · [BI Rastreio de Multas](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-rastreio) · [CIVITAS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-civitas) · [SmartLuz](https://tsmarcio.github.io/powerbi-portfolio/#projeto-smartluz) · [E-commerce de TI](https://tsmarcio.github.io/powerbi-portfolio/#projeto-ecommerce-ti) · [APPJUS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-appjus)
 
 ### 1. MTS INFO — MTS Informática e Consultoria, operação completa de TI desde 2009
-![Visual MTS INFO](assets/cases/print-mts.png)
+![Visual MTS INFO](assets/cases/print-mts-real.png)
 Projeto independente atendendo **milhares de clientes pelo Rio de Janeiro e pelo Brasil**. Bagagem completa: montagem e manutenção sob medida, escalabilidade de infraestrutura, supervisão e atendimento N1/N2/N3 presencial, a domicílio e remoto, redes cabeadas/Wi-Fi, CFTV, automação, controle de acesso, recuperação de dados, servidores Windows, Active Directory/DNS/DHCP, virtualização, storage, backup, segurança, suporte 24h agendado, site e loja próprios, painel de gestão, cupons/orçamentos, conteúdo digital e o produto APPJUS. **Prova:** 48 clientes de expressão, 25 depoimentos LinkedIn/Google, venda online para todo o Brasil.
 ➡️ [Acessar o site da MTS](https://www.mtsinforj.com.br/) · [Case MTS](projetos/mts-sistemas-e-infraestrutura.md)
 
