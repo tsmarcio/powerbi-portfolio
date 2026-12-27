@@ -284,13 +284,22 @@ Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analyti
 **Infraestrutura e sustentação:** Windows Server · Active Directory · DNS · DHCP · redes LAN · VMware · storage · Zabbix · Grafana · HxGN dC3/VMS · SENTRY · CFTV · backup · troubleshooting N2/N3
 **Cloud e gestão:** Azure · AWS · CI/CD · DevOps · requisitos · backlog · incidentes · Scrum · Kanban · ITIL · PMBOK
 
-## Formação e certificações
+## Formação
 
-- Estudos de pós-graduação em **Ciência de Dados e Analytics** — PUC-Rio (disciplinas aprovadas em Machine Learning, Analytics preditivo, Data Warehouse/Data Lake e Governança de Dados)
-- **Pós-graduação em IA Aplicada a Dados Corporativos — IFRJ**
-- Especialização em **Ciência de Dados e Big Data** — FAAL
-- Graduação em **Análise e Desenvolvimento de Sistemas (ADS)** — UNESA
-- **HxGN dC3 Video System Administrator** · **Scrum Master Professional Certificate** (CertiProf) · Gestão de Projetos / fundamentos PMP (VEDUCA/USP) · AWS Planning a Generative AI Project
+- **UNESA** — Graduação em Análise e Desenvolvimento de Sistemas (ADS)
+- **PUC-Rio** — Pós-graduação em Ciência de Dados e Analytics (disciplinas aprovadas em Machine Learning, Analytics preditivo, Data Warehouse/Data Lake e Governança de Dados)
+- **IFRJ** — Pós-graduação em IA Aplicada a Dados Corporativos
+- **FAAL — Faculdade Alcance** — Especialização em Ciência de Dados e Big Data
+
+## Certificações
+
+- **Hexagon AB** — HxGN dC3 Video System Administrator Certification (nov/2025 · válida até nov/2027 · credencial 641_37_23769_17637650)
+- **FAAL — Faculdade Alcance** — Sistemas de Informações Gerenciais (SIG) (out/2025 · credencial 40d2dc13-e648-4785-821c-c3867a02ea04)
+- **Veduca / USP** — Certificação de Profissional de Gestão de Projetos (PMP)® (jun/2025)
+- **Amazon Web Services (AWS)** — Planning a Generative AI Project (mai/2025)
+- **Amazon Web Services (AWS)** — Monitor .NET Applications Using Amazon CloudWatch Application Signals (mai/2025)
+- **Amazon Web Services (AWS)** — IoT Microcontrollers: Onboarding the Amazon FreeRTOS Simulator for Windows (mai/2025)
+- **CertiProf** — Scrum Master Professional Certificate (abr/2025)
 
 ---
 

@@ -414,6 +414,22 @@ pre,table{max-width:100%;overflow-x:auto}
   #trajetoria .job .when{font-size:.68rem}
   #trajetoria .job p{font-size:.74rem;-webkit-line-clamp:5}
 }
+
+/* Stack e formacao organizados: instituicao e formacao/certificacao — pedido do Marcio 2026-12-27 */
+.formacao-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}
+.formacao-grid h3{margin:0 0 8px;color:var(--navy);font-size:1.05rem}
+.cred-list{margin:0;padding-left:1.1em}
+.cred-list li{margin-bottom:8px;line-height:1.5;font-size:.95rem;overflow-wrap:anywhere}
+.cred-meta{color:var(--muted);font-size:.85em}
+@media(max-width:1100px){
+  .formacao-grid{gap:12px;margin-top:12px}
+  .formacao-grid h3{font-size:.95rem}
+  .cred-list li{font-size:.85rem;margin-bottom:6px}
+}
+@media(max-width:640px){
+  .formacao-grid{grid-template-columns:1fr;gap:10px}
+  .cred-list li{font-size:.8rem;line-height:1.45}
+}
 </style>
 </head>
 <body>
@@ -787,8 +803,29 @@ pre,table{max-width:100%;overflow-x:auto}
       <p><b>Desenvolvimento:</b> C# · .NET 6/7 · ASP.NET Core · Web API · APIs REST · Python · JavaScript · PHP · HTML/CSS · Bootstrap · Git/GitHub/GitLab · Docker</p>
       <p><b>Infraestrutura:</b> Windows Server · Active Directory · DNS · DHCP · redes LAN · VMware · storage · Zabbix · Grafana · HxGN dC3/VMS · SENTRY · CFTV · backup · N2/N3</p>
       <p><b>Cloud e gestão:</b> Azure · AWS · CI/CD · DevOps · requisitos · backlog · incidentes · Scrum · Kanban · ITIL · PMBOK</p>
-      <p><b>Formação:</b> Graduação em Análise e Desenvolvimento de Sistemas (ADS) — UNESA · Pós-graduação em Ciência de Dados e Analytics — PUC-Rio (Machine Learning, Analytics preditivo, Data Warehouse/Data Lake) · Pós-graduação em IA Aplicada a Dados Corporativos — IFRJ · Especialização em Ciência de Dados e Big Data — FAAL</p>
-      <p style="margin:0"><b>Certificações:</b> HxGN dC3 Video System Administrator · Scrum Master Professional Certificate (CertiProf) · Gestão de Projetos / fundamentos PMP (VEDUCA/USP) · AWS Planning a Generative AI Project</p>
+      <div class="formacao-grid">
+        <div>
+          <h3>🎓 Formação</h3>
+          <ul class="cred-list">
+            <li><b>UNESA</b> — Graduação em Análise e Desenvolvimento de Sistemas (ADS)</li>
+            <li><b>PUC-Rio</b> — Pós-graduação em Ciência de Dados e Analytics (Machine Learning, Analytics preditivo, Data Warehouse/Data Lake)</li>
+            <li><b>IFRJ</b> — Pós-graduação em IA Aplicada a Dados Corporativos</li>
+            <li><b>FAAL — Faculdade Alcance</b> — Especialização em Ciência de Dados e Big Data</li>
+          </ul>
+        </div>
+        <div>
+          <h3>🏅 Certificações</h3>
+          <ul class="cred-list">
+            <li><b>Hexagon AB</b> — HxGN dC3 Video System Administrator Certification <span class="cred-meta">(nov/2025 · válida até nov/2027 · credencial 641_37_23769_17637650)</span></li>
+            <li><b>FAAL — Faculdade Alcance</b> — Sistemas de Informações Gerenciais (SIG) <span class="cred-meta">(out/2025 · credencial 40d2dc13-e648-4785-821c-c3867a02ea04)</span></li>
+            <li><b>Veduca / USP</b> — Certificação de Profissional de Gestão de Projetos (PMP)® <span class="cred-meta">(jun/2025)</span></li>
+            <li><b>Amazon Web Services (AWS)</b> — Planning a Generative AI Project <span class="cred-meta">(mai/2025)</span></li>
+            <li><b>Amazon Web Services (AWS)</b> — Monitor .NET Applications Using Amazon CloudWatch Application Signals <span class="cred-meta">(mai/2025)</span></li>
+            <li><b>Amazon Web Services (AWS)</b> — IoT Microcontrollers: Onboarding the Amazon FreeRTOS Simulator for Windows <span class="cred-meta">(mai/2025)</span></li>
+            <li><b>CertiProf</b> — Scrum Master Professional Certificate <span class="cred-meta">(abr/2025)</span></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
