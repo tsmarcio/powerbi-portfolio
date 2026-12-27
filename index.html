@@ -273,8 +273,8 @@ button,a{touch-action:manipulation}
 
 /* Correcao do enquadro no celular — palavra longa nao pode empurrar a pagina (2026-12-27) */
 html,body{max-width:100%}
-main,section,header,footer,.wrap{max-width:100%}
-.wrap{width:100%}
+main,section,header,footer{max-width:100%}
+/* rollback desktop: .wrap volta ao max-width padrao de 1360px, centralizado no computador */
 nav{min-width:0}
 .cases-grid .kicker,.cases-grid h3,.cases-grid p,.cases-grid a,.cases-grid figcaption,.cases-grid li,.cases-grid .tag{overflow-wrap:anywhere}
 .card,.job,.stat,.project-menu a,.clients-list li{overflow-wrap:anywhere}
