@@ -53,19 +53,19 @@ Projeto independente atendendo **milhares de clientes pelo Rio de Janeiro e pelo
 ➡️ [Acessar o site da MTS](https://www.mtsinforj.com.br/) · [Case MTS](projetos/mts-sistemas-e-infraestrutura.md)
 
 ### 2. BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência (IVISA-Rio)
-![Visual BI Executivo IVISA](assets/cases/print-bi-executivo-sem-valores.png)
+![Visual BI Executivo IVISA](assets/cases/print-bi-executivo-real.jpg)
 **Para que serve:** visão gerencial do licenciamento sanitário do Rio — licenciados, multados, não renovados, divergências SINAE × SISVISA e arrecadação, em 4 páginas de análise para a presidência. **Bagagem:** cruzamento de bases, séries históricas, fiscalização orientada por dados e regra sanitária complexa traduzida em decisão. **Prova:** 100.498 licenciados em 2024 (2.891 em 2016), 37.788 multados em 2023, 393.889 IMs ativas sem licença em 2024 e arrecadação LSF acompanhada. Atuação no SISVISA em C#/.NET e SQL Server.
 
 ### 3. BI de Gestão de Tickets e Requerimentos — ATI DEV IVISA
-![Visual BI Tickets ATI DEV](assets/cases/print-bi-tickets.png)
+![Visual BI Tickets ATI DEV](assets/cases/print-bi-tickets-real.jpg)
 **Para que serve:** acompanhar os casos da equipe de tecnologia do IVISA por tipo e status, mostrando onde a fila trava. **Trabalhei diretamente nos bugs e na criação deste BI.** **Bagagem:** causa raiz, correção em produção e fila de incidentes virando indicador de priorização. **Prova:** 146 tickets, 98,9% resolvidos; autodeclaração 93, outorga 32.
 
 ### 4. BI de Rastreio Postal de Multas e Autos de Infração — AR Digital (IVISA-Rio)
-![Visual BI Rastreio de Multas](assets/cases/print-bi-rastreio.png)
+![Visual BI Rastreio de Multas](assets/cases/print-bi-rastreio-real.jpg)
 **Para que serve:** consultar envio e entrega postal das notificações de multas/autos, status dos Correios, vencimento e receita, com busca por auto, inscrição, documento, ano e destinatário. **Bagagem:** rastreabilidade ponta a ponta e suporte à cobrança/fiscalização com dado confiável linha a linha.
 
 ### 5. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana (Prefeitura do Rio)
-![Visual CIVITAS](assets/cases/print-civitas.png)
+![Visual CIVITAS](assets/cases/civitas-planejamento.jpg)
 Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (manipulação, implementação e configuração), storage, rede, monitoramento Zabbix/Grafana, KPIs em Power BI, planejamento no Miro e dimensionamento DC3/VMS (materiais internos, acesso restrito). **Resultado:** ~95% de redução na indisponibilidade operacional reportada.
 ➡️ [Case CIVITAS completo](projetos/civitas-operacao-urbana.md) · [Case SISVISA/IVISA completo](projetos/sisvisa-vigilancia-sanitaria.md)
 
@@ -74,7 +74,7 @@ Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (ma
 Estruturação da aba Institucional (segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, ética e conduta, penalidades, padrões comportamentais, missão/visão/valores) e sequência de fotos do Rio iluminado na tela inicial. **Bagagem:** arquitetura de informação e governança digital corporativa.
 
 ### 7. E-commerce de TI — auxílio e confecção de loja virtual de informática
-![Print tratado E-commerce de TI](assets/cases/print-ecommerce-ti.png)
+![Print tratado E-commerce de TI](assets/cases/print-ecommerce-ti-real.jpg)
 Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): catálogo por categoria, filtros por marca, promoções e páginas de produto. **Bagagem:** jornada de compra completa de PC sob medida.
 ➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
 
