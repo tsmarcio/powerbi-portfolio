@@ -36,8 +36,8 @@ SQL Server, MySQL, MariaDB e MongoDB: consultas, ETL, saneamento, modelagem rela
 ### 🧩 Sistemas e integração
 C#, .NET 6/7, ASP.NET Core, Web API e APIs REST, Python e JavaScript. Quem constrói o dashboard entende também o sistema que gera o dado.
 
-### 🛡️ Sustentação e operação crítica
-Incidentes N2/N3, monitoramento com Zabbix e Grafana, Windows Server, Active Directory, redes, VMware, storage e CFTV/VMS. Menos indisponibilidade, mais previsibilidade.
+### 🛡️ Infraestrutura de TI, sustentação e operação crítica
+Infraestrutura completa, do equipamento ao monitoramento: **montagem** sob medida, **manutenção** preventiva e corretiva, **escalabilidade** planejada, **supervisão** contínua e **atendimento N1, N2 e N3** — do primeiro chamado ao incidente crítico. Servidores e virtualização, Active Directory, DNS/DHCP, redes cabeadas e Wi-Fi, storage e backup, CFTV/VMS, segurança e controle de acesso, monitoramento com Zabbix e Grafana e indicadores de disponibilidade. Menos indisponibilidade, mais previsibilidade.
 
 ---
 
