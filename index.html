@@ -187,7 +187,7 @@ article[id^="projeto-"]{scroll-margin-top:96px}.cases-grid{display:grid;grid-tem
     <p class="sub">Cada case com nome profissional, onde foi feito, para que serve, o que eu fiz e a prova visual. Nos BI do IVISA, os gráficos abaixo são recriações fiéis dos indicadores agregados: as telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa.</p>
     <nav class="project-menu" aria-label="Escolha o projeto">
       <strong>👉 Escolha o projeto:</strong>
-      <a href="#projeto-mts">MTSINFORJ - Site, Loja e Painel</a><a href="#projeto-bi-executivo">IVISA - BI Executivo</a><a href="#projeto-bi-tickets">IVISA - BI Ticket(SLA) ATI/DEV</a><a href="#projeto-bi-rastreio">IVISA - BI Rastreio de Multas</a><a href="#projeto-civitas">PREFEITURA RJ - Projeto CIVITAS</a><a href="#projeto-smartluz">SMARTLUZ - Site Institucional</a><a href="#projeto-ecommerce-ti">E-COMMERCE DE TI - Loja Virtual</a><a href="#projeto-appjus">MTSINFORJ - Sistema APPJUS</a><a href="#projeto-clientes-mts">MÁRCIO TELES - Projetos Realizados</a><a href="#projeto-vivo">VIVORIO - Sistemas COLIBRI e OMIE</a>
+      <a href="#projeto-mts">MTSINFORJ - Site, Loja e Painel</a><a href="#projeto-bi-executivo">IVISA - BI Executivo</a><a href="#projeto-bi-tickets">IVISA - BI Ticket(SLA) ATI/DEV</a><a href="#projeto-bi-rastreio">IVISA - BI Rastreio de Multas</a><a href="#projeto-bi-siscursos">IVISA - BI SisCursos (Capacitações)</a><a href="#projeto-civitas">PREFEITURA RJ - Projeto CIVITAS</a><a href="#projeto-smartluz">SMARTLUZ - Site Institucional</a><a href="#projeto-ecommerce-ti">E-COMMERCE DE TI - Loja Virtual</a><a href="#projeto-appjus">MTSINFORJ - Sistema APPJUS</a><a href="#projeto-clientes-mts">MÁRCIO TELES - Projetos Realizados</a><a href="#projeto-vivo">VIVORIO - Sistemas COLIBRI e OMIE</a>
     </nav>
 
 
@@ -286,6 +286,35 @@ article[id^="projeto-"]{scroll-margin-top:96px}.cases-grid{display:grid;grid-tem
       </div>
       <p><strong>Bagagem:</strong> rastreabilidade postal ponta a ponta, status de entrega dos Correios, controle de vencimento e receita, busca operacional rápida e suporte à cobrança/fiscalização com dado confiável linha a linha.</p>
       <p class="note">Este BI é uma tela operacional de consulta linha a linha, sem gráficos agregados na abertura — por isso a prova visual aqui é o fluxo, e não print da tabela de destinatários.</p>
+</div>
+    </article>
+
+    <article class="card case" id="projeto-bi-siscursos">
+      <span class="kicker">IVISA-Rio · SisCursos · Power BI · Capacitações</span>
+      <h3>BI SisCursos — Capacitações, Participação e Certificação</h3>
+      <img class="case-img" src="assets/cases/print-bi-siscursos-ivisa.jpg" alt="Dashboard Power BI IVISA-Rio SisCursos — capacitações, turmas, inscritos, participantes e certificados, somente agregados" loading="lazy">
+      <p><strong>Para que serve:</strong> dar à gestão do IVISA-Rio a visão completa das capacitações ofertadas (cursos, eventos, palestras e oficinas): quantas ações e turmas foram realizadas, quantas pessoas se inscreveram, participaram e foram certificadas, onde há vaga ociosa e onde a ausência consome a oferta.</p>
+        <button class="mais-btn" type="button" onclick="this.parentElement.classList.toggle('open');this.textContent=this.parentElement.classList.contains('open')?'Menos':'Mais'">Mais</button><a class="doc-link" href="documentacao/cases/17-BI-SISCursos-CAPACITACOES-IVISA.md" target="_blank" rel="noopener">📄 Documentação do case →</a><a class="doc-link" href="https://github.com/tsmarcio/ivisa-bi-siscursos-capacitacoes" target="_blank" rel="noopener">💻 Ver no GitHub →</a>
+        <div class="more-content">
+      <p><strong>A demanda:</strong> os registros das capacitações existiam no SisCursos, mas sem visão consolidada a gestão não enxergava o funil vaga → inscrição → presença → aprovação → certificado, nem comparava tipo, modalidade, público e coordenação responsável com a mesma régua.</p>
+      <p><strong>O que eu fiz:</strong> fiz esse BI e a análise de dados das capacitações durante minha atuação na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025), com Power BI e SQL Server no dia a dia. Entendi a demanda com a área, organizei e modelei os dados separando capacitação, turma/atividade, vaga, inscrito, participante e certificado, defini as regras de contagem de cada indicador, construí as medidas e os visuais na identidade IVISA-Rio / Saúde Pública Carioca, validei os totais cruzando os números entre si e entreguei a leitura gerencial. A tela mostra o recorte de 09/01/2023 a 30/11/2023, somente com agregados — nenhum dado individual.</p>
+      <div class="kpis">
+        <div class="kpi"><b>135</b><span>capacitações</span></div>
+        <div class="kpi"><b>342</b><span>turmas/atividades</span></div>
+        <div class="kpi"><b>24.508</b><span>inscritos</span></div>
+        <div class="kpi"><b>15.658</b><span>participantes</span></div>
+        <div class="kpi"><b>13.561</b><span>certificados</span></div>
+      </div>
+      <div class="chart"><h4>Tipo de capacitação</h4>
+        <div class="hbar"><span>Palestra</span><div class="track"><div class="fill y" style="width:100%"></div></div><b>83</b></div>
+        <div class="hbar"><span>Curso</span><div class="track"><div class="fill" style="width:59%"></div></div><b>49</b></div>
+        <div class="hbar"><span>Oficina</span><div class="track"><div class="fill" style="width:3%"></div></div><b>2</b></div>
+        <div class="hbar"><span>Evento</span><div class="track"><div class="fill" style="width:2%"></div></div><b>1</b></div>
+      </div>
+      <p><strong>Leitura dos resultados:</strong> o funil 38.367 vagas → 24.508 inscritos → 15.658 presentes → 13.561 certificados mostra onde a operação perde: 13.859 vagas ociosas (26,54%) e 8.850 ausentes (36,11% dos inscritos) são os vazamentos; quem participa vai bem, com 94,36% de aprovação (11.831 x 707) e certificados ≈86,6% dos participantes. Palestra domina o formato (83 de 135, 61,5%), o on-line predomina nos valores exibidos de modalidade (334 x 95 presenciais) e o público é majoritariamente externo nos valores exibidos (384 Ext. Público Geral x 23 Interno e 22 Int. Prefeitura).</p>
+      <p><strong>Bagagem:</strong> modelagem de dados para BI, definição e validação de KPIs, medidas DAX respondendo a filtros de período/tipo/modalidade/público/coordenação, validação cruzada de totais (presentes + ausentes = inscritos; tipos somam capacitações) e tradução de operação de capacitação em decisão de oferta.</p>
+      <p class="result">De vaga ofertada a certificado emitido em uma tela: a gestão passa a decidir a próxima oferta enxergando ociosidade, ausência e certificação — não no achismo.</p>
+      <div class="links"><a href="https://github.com/tsmarcio/ivisa-bi-siscursos-capacitacoes" target="_blank" rel="noopener">Vitrine completa no GitHub →</a></div>
 </div>
     </article>
 
@@ -395,9 +424,9 @@ article[id^="projeto-"]{scroll-margin-top:96px}.cases-grid{display:grid;grid-tem
         <p>Ponto focal técnico em 4+ sistemas críticos de operação urbana: SENTRY e HxGN dC3/VMS (manipulação, implementação e configuração), storage, rede, monitoramento Zabbix/Grafana, indicadores Power BI/KPIs, acompanhamento organizacional no Miro e dimensionamento DC3/VMS. Interface entre cliente, fornecedores, suporte e desenvolvimento, com melhorias associadas a ~95% de redução no tempo de indisponibilidade operacional reportado.</p><details><summary>Ver mais</summary><p>Análise de posicionamento de câmeras, máquina de IA com leitura de placas LPR/OCR, reconhecimento facial e analítico de vídeo, planejamento e instalação por bairro, documentação operacional para NOC, POPs, checklist, necessidades do projeto e certificação HxGN dC3. Expansão citada de 1.500 para 2.000 câmeras.</p></details>
       </article>
       <article class="job">
-        <h3>Rio Saúde / IVISA-Rio — SISVISA, apoio aos sistemas SigPROC e SisCursos, — Analista de Sistemas · SISVISA</h3>
+        <h3>Rio Saúde / IVISA-Rio — SISVISA, SigPROC e BI SisCursos de capacitações — Analista de Sistemas · SISVISA</h3>
         <span class="when">jul/2023 – fev/2025</span>
-        <p>Desenvolvimento full stack em C#, ASP.NET Core/.NET 6/7, APIs REST e SQL Server no sistema de Vigilância Sanitária: requisitos com o negócio, backlog, incidentes, correções em produção e dashboards Power BI por região. Atuação direta nos BI Executivo (licenciamento/multas/arrecadação), de Tickets ATI DEV (bugs e criação) e de Rastreio de Multas/AR.</p><details><summary>Ver mais</summary><p>Alterações e manipulação em SQL Server, projeto de implementação SISVISA 4.0, apoio aos sistemas SigPROC e SisCursos, modelagem de dados, ETL, qualidade e governança, indicadores por região, licenciamento, multas, arrecadação, tickets com SLA e rastreio postal de notificações.</p></details>
+        <p>Desenvolvimento full stack em C#, ASP.NET Core/.NET 6/7, APIs REST e SQL Server no sistema de Vigilância Sanitária: requisitos com o negócio, backlog, incidentes, correções em produção e dashboards Power BI por região. Atuação direta nos BI Executivo (licenciamento/multas/arrecadação), de Tickets ATI DEV (bugs e criação), de Rastreio de Multas/AR e na criação do BI SisCursos de capacitações, participação e certificação.</p><details><summary>Ver mais</summary><p>Alterações e manipulação em SQL Server, projeto de implementação SISVISA 4.0, apoio aos sistemas SigPROC e SisCursos, modelagem de dados, ETL, qualidade e governança, indicadores por região, licenciamento, multas, arrecadação, tickets com SLA e rastreio postal de notificações.</p></details>
       </article>
       <article class="job">
         <h3>Vivo Rio — Analista de TI / Suporte a Sistemas</h3>

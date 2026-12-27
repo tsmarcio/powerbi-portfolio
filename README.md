@@ -59,7 +59,7 @@ Infraestrutura completa, do equipamento ao monitoramento: **montagem** sob medid
 
 > Começa pela **MTS INFO**, meu projeto independente desde 2009. Nos BI do IVISA, os prints são tratados, com dados sigilosos ocultos, a partir dos indicadores dos indicadores agregados reais: as telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa. Gráficos completos: https://tsmarcio.github.io/powerbi-portfolio/#cases
 
-**👉 Escolha o projeto (link individual de cada um):** [MTS INFO](https://tsmarcio.github.io/powerbi-portfolio/#projeto-mts) · [BI Executivo IVISA](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-executivo) · [BI Tickets ATI DEV](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-tickets) · [BI Rastreio de Multas](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-rastreio) · [CIVITAS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-civitas) · [SmartLuz](https://tsmarcio.github.io/powerbi-portfolio/#projeto-smartluz) · [E-commerce de TI](https://tsmarcio.github.io/powerbi-portfolio/#projeto-ecommerce-ti) · [APPJUS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-appjus)
+**👉 Escolha o projeto (link individual de cada um):** [MTS INFO](https://tsmarcio.github.io/powerbi-portfolio/#projeto-mts) · [BI Executivo IVISA](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-executivo) · [BI Tickets ATI DEV](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-tickets) · [BI Rastreio de Multas](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-rastreio) · [BI SisCursos (Capacitações)](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-siscursos) · [CIVITAS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-civitas) · [SmartLuz](https://tsmarcio.github.io/powerbi-portfolio/#projeto-smartluz) · [E-commerce de TI](https://tsmarcio.github.io/powerbi-portfolio/#projeto-ecommerce-ti) · [APPJUS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-appjus)
 
 ### 1. MTS INFO — MTS Informática e Consultoria, operação completa de TI desde 2009
 ![Visual MTS INFO](assets/cases/print-mts-sem-valores.png)
@@ -78,21 +78,26 @@ Projeto independente atendendo **milhares de clientes pelo Rio de Janeiro e pelo
 ![Visual BI Rastreio de Multas](assets/cases/print-bi-rastreio-real.jpg)
 **Para que serve:** consultar envio e entrega postal das notificações de multas/autos, status dos Correios, vencimento e receita, com busca por auto, inscrição, documento, ano e destinatário. **Bagagem:** rastreabilidade ponta a ponta e suporte à cobrança/fiscalização com dado confiável linha a linha.
 
-### 5. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana (Prefeitura do Rio)
+### 5. BI SisCursos — Capacitações, Participação e Certificação (IVISA-Rio)
+![Dashboard BI SisCursos IVISA-Rio](assets/cases/print-bi-siscursos-ivisa.jpg)
+**Para que serve:** visão gerencial das capacitações ofertadas pelo IVISA-Rio (cursos, eventos, palestras e oficinas do SisCursos) em uma tela: ações, turmas, inscritos, participantes, certificados, vagas ociosas, ausência e aprovação, com filtros de período, tipo, modalidade, público e coordenação responsável. **Fiz esse BI e a análise de dados** durante minha atuação na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025); a tela mostra o recorte de 09/01/2023 a 30/11/2023, somente agregados. **Bagagem:** modelagem de dados, definição/validação de KPIs, medidas DAX, validação cruzada de totais e leitura gerencial do funil vaga → inscrição → presença → aprovação → certificado. **Prova:** 135 capacitações, 342 turmas/atividades, 24.508 inscritos, 15.658 participantes, 13.561 certificados; 26,54% de vagas ociosas, 36,11% de ausência e 94,36% de aprovação de quem participa.
+➡️ [Vitrine completa no GitHub](https://github.com/tsmarcio/ivisa-bi-siscursos-capacitacoes) · [Documentação do case](documentacao/cases/17-BI-SISCursos-CAPACITACOES-IVISA.md)
+
+### 6. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana (Prefeitura do Rio)
 ![Visual CIVITAS](assets/cases/civitas-planejamento.jpg)
 Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (manipulação, implementação e configuração), storage, rede, monitoramento Zabbix/Grafana, KPIs em Power BI, planejamento no Miro e dimensionamento DC3/VMS (materiais internos, acesso restrito). **Resultado:** ~95% de redução na indisponibilidade operacional reportada.
 ➡️ [Case CIVITAS completo](projetos/civitas-operacao-urbana.md) · [Case SISVISA/IVISA completo](projetos/sisvisa-vigilancia-sanitaria.md)
 
-### 6. SmartLuz — evolução do site institucional e governança digital
+### 7. SmartLuz — evolução do site institucional e governança digital
 ![Rio iluminado — SmartLuz](assets/cases/smartluz-rio-1.jpg)
 Estruturação da aba Institucional (segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, ética e conduta, penalidades, padrões comportamentais, missão/visão/valores) e sequência de fotos do Rio iluminado na tela inicial. **Bagagem:** arquitetura de informação e governança digital corporativa.
 
-### 7. E-commerce de TI — auxílio e confecção de loja virtual de informática
+### 8. E-commerce de TI — auxílio e confecção de loja virtual de informática
 ![Print tratado E-commerce de TI](assets/cases/print-ecommerce-ti-real.jpg)
 Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): catálogo por categoria, filtros por marca, promoções e páginas de produto. **Bagagem:** jornada de compra completa de PC sob medida.
 ➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
 
-### 8. APPJUS — produto digital vendido online
+### 9. APPJUS — produto digital vendido online
 ![Visual APPJUS](assets/cases/print-appjus-quadrado.png)
 Caixa, empréstimos e CRM para pessoa física, pagamento e liberação automática, segurança auditada, painel administrativo, manual e treinamento. **Bagagem:** produto inteiro, da regra financeira à venda e divulgação.
 ➡️ [Conhecer o APPJUS](https://mtsappjus.mtsappjus.workers.dev)
@@ -108,7 +113,7 @@ Projeto independente, milhares de clientes no Rio e no Brasil: infraestrutura co
 Ponto focal em 4+ sistemas críticos de operação urbana, SENTRY, HxGN dC3/VMS, storage, Zabbix/Grafana, Power BI/KPIs e Miro, com ~95% de redução de indisponibilidade reportada.
 
 ### 3. Rio Saúde / IVISA-Rio — Analista de Sistemas · SISVISA (jul/2023 – fev/2025)
-Full stack C#/.NET, APIs REST, SQL Server, backlog, incidentes e os BI Executivo, Tickets ATI DEV e Rastreio de Multas/AR da Vigilância Sanitária.
+Full stack C#/.NET, APIs REST, SQL Server, backlog, incidentes, os BI Executivo, Tickets ATI DEV e Rastreio de Multas/AR da Vigilância Sanitária e a criação do BI SisCursos de capacitações, participação e certificação.
 
 ### 4. Vivo Rio — Analista de TI / Suporte a Sistemas (jan/2023 – nov/2023)
 Suporte N2/N3, hardware/software/redes e apoio ao sistema COLIBRI (Python) e seus indicadores.
@@ -176,6 +181,7 @@ Cada sistema tem seu documento completo, que se sustenta sozinho:
 - 08. [BI Executivo IVISA (PDF)](documentacao/cases/08-BI-Executivo-IVISA.pdf)
 - 09. [BI de Tickets ATI DEV IVISA (PDF)](documentacao/cases/09-BI-Tickets-ATI-DEV-IVISA.pdf)
 - 10. [BI Rastreio de Multas e AR (PDF)](documentacao/cases/10-BI-Rastreio-Multas-AR-IVISA.pdf)
+- 17. [BI SisCursos — Capacitações IVISA (documentação do case)](documentacao/cases/17-BI-SISCursos-CAPACITACOES-IVISA.md)
 - 11. [CIVITAS — SENTRY, DC3/VMS e Miro (PDF)](documentacao/cases/11-CIVITAS-SENTRY-DC3-VMS-Miro.pdf)
 - 12. [SmartLuz — Site Institucional (PDF)](documentacao/cases/12-SmartLuz-Site-Institucional.pdf)
 
@@ -192,4 +198,4 @@ Se a sua operação tem dado espalhado, relatório manual ou sistema crítico se
 
 <sub>Portfólio público sem dados pessoais de terceiros: os cases descrevem contexto, atuação e resultado em nível agregado. Detalhes de projetos internos são apresentados em conversa, respeitando o sigilo de cada cliente.</sub>
 
-> Nomes oficiais dos projetos: MTSINFORJ - Site, Loja e Painel; IVISA - BI Executivo; IVISA - BI Ticket(SLA) ATI/DEV; IVISA - BI Rastreio de Multas; PREFEITURA RJ - Projeto CIVITAS; SMARTLUZ - Site Institucional; E-COMMERCE DE TI - Loja Virtual; MTSINFORJ - Sistema APPJUS; MÁRCIO TELES - Projetos Realizados; VIVORIO - Sistemas COLIBRI e OMIE.
+> Nomes oficiais dos projetos: MTSINFORJ - Site, Loja e Painel; IVISA - BI Executivo; IVISA - BI Ticket(SLA) ATI/DEV; IVISA - BI Rastreio de Multas; IVISA - BI SisCursos (Capacitações); PREFEITURA RJ - Projeto CIVITAS; SMARTLUZ - Site Institucional; E-COMMERCE DE TI - Loja Virtual; MTSINFORJ - Sistema APPJUS; MÁRCIO TELES - Projetos Realizados; VIVORIO - Sistemas COLIBRI e OMIE.
