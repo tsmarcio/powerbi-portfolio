@@ -12,7 +12,7 @@
 <meta property="og:description" content="Transformo dados operacionais em decisão — e sustento o sistema por trás deles. 17+ anos, cases CIVITAS e SISVISA, consultoria MTS desde 2009.">
 <meta property="og:locale" content="pt_BR">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Márcio Teles da Silva","jobTitle":"Analista de Sistemas Sênior","description":"Power BI, dados, C#/.NET, sustentação de aplicações críticas e infraestrutura.","email":"mailto:marcio@mtsinforj.com.br","address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressCountry":"BR"},"sameAs":["https://www.linkedin.com/in/marcio-teles-63191387/","https://github.com/tsmarcio","https://www.mtsinforj.com.br/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Márcio Teles da Silva","jobTitle":"Analista de Sistemas Sênior","description":"Power BI, dados, C#/.NET, sustentação de aplicações críticas e infraestrutura.","email":["mailto:marcio@mtsinforj.com.br","mailto:tsmarcio@hotmail.com"],"address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressCountry":"BR"},"sameAs":["https://www.linkedin.com/in/m%C3%A1rcio-teles-63191387/","https://github.com/tsmarcio","https://www.mtsinforj.com.br/"]}
 </script>
 <style>
 :root{
@@ -86,6 +86,28 @@ h2{font-size:clamp(1.5rem,3.4vw,2rem);color:var(--navy);margin:0 0 8px}
 footer{background:#071c33;color:#b9cbdd;padding:26px 0;font-size:.92rem}
 footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 footer a{color:#fff}
+
+.case-wide{margin-bottom:18px}
+.chart{background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:16px;margin:14px 0}
+.chart h4{margin:0 0 12px;color:var(--navy);font-size:.98rem}
+.hbar{display:grid;grid-template-columns:170px 1fr 92px;gap:10px;align-items:center;margin:7px 0;font-size:.88rem}
+.hbar .track{background:#e6edf3;border-radius:999px;height:16px;overflow:hidden}
+.hbar .fill{height:100%;background:linear-gradient(90deg,var(--navy2),#2b7bbb);border-radius:999px}
+.hbar .fill.y{background:linear-gradient(90deg,#d9ae00,var(--yellow))}
+.hbar b{text-align:right;color:var(--navy)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+.kpi{background:var(--navy);color:#fff;border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:1.35rem;color:var(--yellow);line-height:1.15}
+.kpi span{font-size:.85rem;color:#dbe7f3}
+.flow{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;margin:14px 0}
+.flow div{flex:1;min-width:130px;background:#e9f1f8;border:1px solid #c9dcee;border-radius:12px;padding:12px;font-size:.9rem}
+.flow b{display:block;color:var(--navy)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.gallery img{width:100%;height:190px;object-fit:cover;border-radius:12px;display:block}
+.note{font-size:.9rem;color:var(--muted)}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.links a{font-weight:800;text-decoration:none;background:#e9f1f8;border-radius:999px;padding:7px 13px}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr}.hbar{grid-template-columns:110px 1fr 76px}}
 @media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr;margin-top:18px}.hero{padding:44px 0 40px}nav{gap:12px}.contact{padding:26px 20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
@@ -116,7 +138,7 @@ footer a{color:#fff}
     <div class="cta">
       <a class="btn btn-yellow" href="mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI">Falar comigo</a>
       <a class="btn btn-ghost" href="#cases">Ver os cases</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/marcio-teles-63191387/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/m%C3%A1rcio-teles-63191387/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </div>
 </div>
@@ -126,7 +148,7 @@ footer a{color:#fff}
     <div class="stat"><b>17+ anos</b><span>em TI, dados, sistemas e infraestrutura</span></div>
     <div class="stat"><b>4+ sistemas</b><span>críticos integrados como ponto focal no CIVITAS</span></div>
     <div class="stat"><b>~95%</b><span>de redução na indisponibilidade operacional reportada no projeto</span></div>
-    <div class="stat"><b>Desde 2009</b><span>consultoria própria pela MTS Informática</span></div>
+    <div class="stat"><b>Milhares</b><span>de clientes atendidos pela MTS no Rio e no Brasil</span></div>
   </div>
 
   <section id="entrega">
@@ -157,32 +179,118 @@ footer a{color:#fff}
   </section>
 
   <section id="cases">
-    <h2>Cases</h2>
-    <p class="sub">Contexto, atuação e resultado — sem exposição de dados de terceiros. Detalhes de projetos internos são apresentados em conversa, respeitando o sigilo de cada cliente.</p>
-    <div class="grid3">
+    <h2>Cases, gráficos e entregas</h2>
+    <p class="sub">Cada case com nome profissional, onde foi feito, para que serve, o que eu fiz e a prova visual. Nos BI do IVISA, os gráficos abaixo são recriações fiéis dos indicadores agregados: as telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa.</p>
+
+    <article class="card case case-wide">
+      <span class="kicker">IVISA-Rio · Rio Saúde · Vigilância Sanitária · Power BI</span>
+      <h3>BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência</h3>
+      <p><strong>Para que serve:</strong> dar à gestão a visão do licenciamento sanitário do Rio: quem se licenciou, quem foi multado, quem não renovou, divergências entre as bases SINAE e SISVISA e quanto a arrecadação evoluiu. É o painel de decisão da presidência, com 4 páginas de análise.</p>
+      <p><strong>O que eu fiz:</strong> atuação no SISVISA em C#/.NET e SQL Server, análise das regras e dos dados que alimentam os indicadores, correções e evolução do sistema por trás do BI.</p>
+      <div class="kpis">
+        <div class="kpi"><b>100.498</b><span>licenciados em 2024</span></div>
+        <div class="kpi"><b>32.539</b><span>multados em 2023 sem licença em 2024</span></div>
+        <div class="kpi"><b>393.889</b><span>IM ativa sem licença em 2024</span></div>
+        <div class="kpi"><b>R$ 61,3 mi</b><span>arrecadação LSF em 2024</span></div>
+      </div>
+      <div class="chart"><h4>Total de licenciados por ano</h4>
+        <div class="hbar"><span>2016</span><div class="track"><div class="fill" style="width:3%"></div></div><b>2.891</b></div>
+        <div class="hbar"><span>2024</span><div class="track"><div class="fill y" style="width:100%"></div></div><b>100.498</b></div>
+      </div>
+      <div class="chart"><h4>Arrecadação LSF por ano</h4>
+        <div class="hbar"><span>2019</span><div class="track"><div class="fill" style="width:51%"></div></div><b>R$ 31,1 mi</b></div>
+        <div class="hbar"><span>2024</span><div class="track"><div class="fill y" style="width:100%"></div></div><b>R$ 61,3 mi</b></div>
+        <div class="hbar"><span>Multados 2020</span><div class="track"><div class="fill" style="width:73%"></div></div><b>27.611</b></div>
+        <div class="hbar"><span>Multados 2023</span><div class="track"><div class="fill" style="width:100%"></div></div><b>37.788</b></div>
+      </div>
+      <p class="result">De 2.891 licenciados em 2016 para 100.498 em 2024: o BI mostra a escala da regularização sanitária e onde a fiscalização precisa agir.</p>
+      <div class="links"><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/sisvisa-vigilancia-sanitaria.md">Case SISVISA completo →</a></div>
+    </article>
+
+    <article class="card case case-wide">
+      <span class="kicker">IVISA-Rio · ATI/DEV · Power BI · Correção de bugs</span>
+      <h3>BI de Gestão de Tickets e Requerimentos — ATI DEV IVISA</h3>
+      <p><strong>Para que serve:</strong> acompanhar os casos atendidos pela equipe de tecnologia do IVISA — divergências de complexidade/risco, cadastro, CEP e fluxo de licenciamento — mostrando volume por tipo de requerimento, status de resolução e onde a fila trava.</p>
+      <p><strong>O que eu fiz:</strong> trabalhei diretamente nos <strong>bugs</strong> e na <strong>criação deste BI</strong>, transformando a fila de incidentes em indicador para priorizar correções.</p>
+      <div class="kpis">
+        <div class="kpi"><b>146</b><span>total de tickets</span></div>
+        <div class="kpi"><b>98,9%</b><span>resolvidos</span></div>
+        <div class="kpi"><b>63,7%</b><span>autodeclaração</span></div>
+        <div class="kpi"><b>21,9%</b><span>outorga</span></div>
+      </div>
+      <div class="chart"><h4>Quantidade por tipo de requerimento</h4>
+        <div class="hbar"><span>Autodeclaração</span><div class="track"><div class="fill y" style="width:100%"></div></div><b>93</b></div>
+        <div class="hbar"><span>Outorga</span><div class="track"><div class="fill" style="width:34%"></div></div><b>32</b></div>
+        <div class="hbar"><span>Início de fabricação</span><div class="track"><div class="fill" style="width:9%"></div></div><b>8</b></div>
+        <div class="hbar"><span>Demais tipos</span><div class="track"><div class="fill" style="width:14%"></div></div><b>13</b></div>
+      </div>
+      <div class="chart"><h4>Quantidade por status</h4>
+        <div class="hbar"><span>Resolvido</span><div class="track"><div class="fill y" style="width:100%"></div></div><b>133</b></div>
+        <div class="hbar"><span>Resolvido/observação</span><div class="track"><div class="fill" style="width:6%"></div></div><b>7</b></div>
+        <div class="hbar"><span>Em análise</span><div class="track"><div class="fill" style="width:5%"></div></div><b>6</b></div>
+      </div>
+    </article>
+
+    <article class="card case case-wide">
+      <span class="kicker">IVISA-Rio · Power BI · Operação e cobrança</span>
+      <h3>BI de Rastreio Postal de Multas e Autos de Infração — AR Digital</h3>
+      <p><strong>Para que serve:</strong> consultar o envio e a entrega postal das notificações de multas/autos, acompanhando status de entrega, vencimento e valor da receita de cada registro, com busca por número do auto, inscrição, documento, ano e destinatário.</p>
+      <p><strong>O que eu fiz:</strong> atuação no ecossistema SISVISA/IVISA que gera e sustenta esses dados, com análise de regra, correções e suporte à operação.</p>
+      <div class="flow">
+        <div><b>1 · Auto emitido</b>Notificação gerada no fluxo sanitário</div>
+        <div><b>2 · AR digital</b>Envio postal rastreável</div>
+        <div><b>3 · Status Correios</b>Entregue, ausente, mudou-se, desconhecido</div>
+        <div><b>4 · Gestão</b>Vencimento e receita acompanhados no BI</div>
+      </div>
+      <p class="note">Este BI é uma tela operacional de consulta linha a linha, sem gráficos agregados na abertura — por isso a prova visual aqui é o fluxo, e não print da tabela de destinatários.</p>
+    </article>
+
+    <article class="card case case-wide">
+      <span class="kicker">Prefeitura do Rio · CIVITAS · Operação urbana crítica</span>
+      <h3>CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana</h3>
+      <p><strong>Onde:</strong> ENPRODES / CIVITAS, Prefeitura do Rio. Ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento em 4+ sistemas críticos.</p>
+      <div class="flow">
+        <div><b>SENTRY</b>Manipulação, implementação e configuração</div>
+        <div><b>HxGN dC3 / VMS</b>Vídeo-monitoramento: manipulação, implementação e configuração</div>
+        <div><b>Storage e rede</b>Capacidade, retenção e disponibilidade</div>
+        <div><b>Power BI / KPIs</b>Indicadores de operação e indisponibilidade</div>
+        <div><b>Miro</b>Acompanhamento organizacional e planejamento</div>
+      </div>
+      <p>Quadros de acompanhamento organizacional e planejamento no Miro e planilhas de dimensionamento do DC3/VMS são materiais internos de trabalho, com acesso restrito — apresento a organização e os resultados em conversa, sem expor a operação da cidade.</p>
+      <p class="result">~95% de redução no tempo de indisponibilidade operacional reportado no projeto.</p>
+      <div class="links"><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/civitas-operacao-urbana.md">Case CIVITAS completo →</a><a href="https://portal.octavesecurity.com/apps/hxgn-dc3-video-calculator/" target="_blank" rel="noopener">Calculadora HxGN dC3 →</a></div>
+    </article>
+
+    <div class="grid">
       <article class="card case">
-        <span class="kicker">Prefeitura do Rio · Operação urbana</span>
-        <h3>CIVITAS</h3>
-        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <p>Ponto focal entre cliente, fornecedores, suporte e desenvolvimento em 4+ sistemas críticos (HxGN dC3/VMS, SENTRY e correlatos), com dashboards e KPIs em Power BI para acompanhamento operacional.</p>
-        <p class="result">~95% de redução no tempo de indisponibilidade operacional reportado no projeto.</p>
-        <a class="more" href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/civitas-operacao-urbana.md">Ler o case completo →</a>
+        <span class="kicker">Projeto independente · Desde 2009 · Rio e Brasil</span>
+        <h3>MTS Informática e Consultoria — operação completa de TI</h3>
+        <p>Projeto independente que atende <strong>milhares de clientes pelo Rio de Janeiro e pelo Brasil</strong>, além de clientes de expressão e consultoria sob consulta para todo o país. Site e loja próprios, painel de gestão, cupons/orçamentos, conteúdo e o produto APPJUS.</p>
+        <p>Serviços: manutenção e montagem sob medida, redes e Wi-Fi, CFTV, automação e controle de acesso, recuperação de dados, servidores/virtualização, segurança/backup, sites e sistemas.</p>
+        <p class="result">48 clientes de expressão exibidos, 25 depoimentos LinkedIn/Google e venda online com pagamento e frete para todo o Brasil.</p>
+        <div class="links"><a href="https://www.mtsinforj.com.br/" target="_blank" rel="noopener">Acessar o site da MTS →</a><a href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/mts-sistemas-e-infraestrutura.md">Case MTS →</a></div>
       </article>
       <article class="card case">
-        <span class="kicker">IVISA-Rio · Saúde pública</span>
-        <h3>SISVISA</h3>
-        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <p>Desenvolvimento e evolução do sistema em C#, ASP.NET Core e APIs REST, análise em SQL Server e dashboards Power BI com indicadores de Vigilância Sanitária por região.</p>
-        <p class="result">Fila de erros e pendências transformada em informação para priorizar correções.</p>
-        <a class="more" href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/sisvisa-vigilancia-sanitaria.md">Ler o case completo →</a>
+        <span class="kicker">SmartLuz · Site institucional · Governança digital</span>
+        <h3>SmartLuz — evolução do site institucional</h3>
+        <p>Apoio à estruturação do site: nova aba <strong>Institucional</strong> com segurança da informação e privacidade, política de TI, segurança e meio ambiente, custos e investimentos, código de ética e conduta, penalidades, padrões comportamentais e missão, visão e valores — com sequência de fotos do Rio iluminado na tela inicial.</p>
+        <div class="gallery">
+          <img src="assets/cases/smartluz-rio-1.jpg" alt="Rio de Janeiro iluminado à noite, vista aérea de avenida" loading="lazy">
+          <img src="assets/cases/smartluz-rio-2.jpg" alt="Orla de Copacabana iluminada à noite, vista aérea" loading="lazy">
+          <img src="assets/cases/smartluz-rio-3.jpg" alt="Arcos da Lapa com iluminação colorida à noite" loading="lazy">
+        </div>
       </article>
       <article class="card case">
-        <span class="kicker">Consultoria própria · Desde 2009</span>
-        <h3>MTS Informática</h3>
-        <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <p>Consultoria de ponta a ponta para PMEs e clientes corporativos: requisitos, infraestrutura, sistemas, sites e e-commerce — com visão de dono do problema inteiro.</p>
-        <p class="result">Quem vende é quem entrega, sustenta e responde pelo resultado.</p>
-        <a class="more" href="https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/mts-sistemas-e-infraestrutura.md">Ler o case completo →</a>
+        <span class="kicker">BB Info RJ · E-commerce · WordPress/WooCommerce</span>
+        <h3>BB Info RJ — auxílio e confecção de e-commerce de informática</h3>
+        <p>Loja de PCs gamer e home office sob medida no Centro do Rio, com catálogo por categoria, filtros por marca, promoções e páginas de produto. Auxílio e confecção do site/loja virtual.</p>
+        <div class="links"><a href="https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/" target="_blank" rel="noopener">Ver a loja — PC Gamer Padrão →</a></div>
+      </article>
+      <article class="card case">
+        <span class="kicker">Produto digital · Vendido online</span>
+        <h3>APPJUS — caixa, empréstimos e CRM para pessoa física</h3>
+        <p>Sistema vendido por R$ 99 vitalício, com pagamento online, liberação automática, segurança reforçada, manual e divulgação própria. Construído e evoluído com apoio de IA, com regra de cálculo e segurança sob meu controle.</p>
+        <div class="links"><a href="https://mtsappjus.mtsappjus.workers.dev" target="_blank" rel="noopener">Conhecer o APPJUS →</a></div>
       </article>
     </div>
   </section>
@@ -193,7 +301,7 @@ footer a{color:#fff}
     <div class="grid3">
       <article class="card">
         <h3>🎓 Estudos</h3>
-        <p><strong>PUC-Rio</strong> — Ciência de Dados e Analytics, com disciplinas aprovadas em Machine Learning, Analytics preditivo, Data Warehouse/Data Lake e Governança de Dados. Especialização em Ciência de Dados e Big Data (FAAL) e inscrição na pós em <strong>IA Aplicada a Dados Corporativos do IFRJ</strong>.</p>
+        <p><strong>PUC-Rio</strong> — Ciência de Dados e Analytics, com disciplinas aprovadas em Machine Learning, Analytics preditivo, Data Warehouse/Data Lake e Governança de Dados. Especialização em Ciência de Dados e Big Data (FAAL) e <strong>inscrição realizada</strong> na pós em <strong>IA Aplicada a Dados Corporativos do IFRJ</strong> (inscrito, ainda não cursando).</p>
       </article>
       <article class="card">
         <h3>👁️ Visão computacional</h3>
@@ -255,7 +363,7 @@ footer a{color:#fff}
       <p><b>Desenvolvimento:</b> C# · .NET 6/7 · ASP.NET Core · Web API · APIs REST · Python · JavaScript · PHP · HTML/CSS · Bootstrap · Git/GitHub/GitLab · Docker</p>
       <p><b>Infraestrutura:</b> Windows Server · Active Directory · DNS · DHCP · redes LAN · VMware · storage · Zabbix · Grafana · HxGN dC3/VMS · SENTRY · CFTV · backup · N2/N3</p>
       <p><b>Cloud e gestão:</b> Azure · AWS · CI/CD · DevOps · requisitos · backlog · incidentes · Scrum · Kanban · ITIL · PMBOK</p>
-      <p><b>Formação:</b> Estudos de pós-graduação em Ciência de Dados e Analytics (PUC-Rio — Machine Learning, Analytics preditivo, Data Warehouse/Data Lake) · Inscrição na pós em IA Aplicada a Dados Corporativos (IFRJ) · Especialização em Ciência de Dados e Big Data (FAAL) · Análise e Desenvolvimento de Sistemas (Estácio/UNESA)</p>
+      <p><b>Formação:</b> Estudos de pós-graduação em Ciência de Dados e Analytics (PUC-Rio — Machine Learning, Analytics preditivo, Data Warehouse/Data Lake) · Inscrição realizada na pós em IA Aplicada a Dados Corporativos (IFRJ) — inscrito, ainda não cursando · Especialização em Ciência de Dados e Big Data (FAAL) · Análise e Desenvolvimento de Sistemas (Estácio/UNESA)</p>
       <p style="margin:0"><b>Certificações:</b> HxGN dC3 Video System Administrator · Scrum Master Professional Certificate (CertiProf) · Gestão de Projetos / fundamentos PMP (VEDUCA/USP) · AWS Planning a Generative AI Project</p>
     </div>
   </section>
@@ -299,7 +407,8 @@ footer a{color:#fff}
     <p>Se a sua operação tem dado espalhado, relatório manual ou sistema crítico sem indicador confiável, eu posso ajudar — como analista sênior, consultor ou parceiro de entrega.</p>
     <div class="cta">
       <a class="btn btn-yellow" href="mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI">marcio@mtsinforj.com.br</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/marcio-teles-63191387/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost" href="mailto:tsmarcio@hotmail.com?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI">tsmarcio@hotmail.com</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/m%C3%A1rcio-teles-63191387/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn btn-ghost" href="https://www.mtsinforj.com.br/" target="_blank" rel="noopener">MTS Informática</a>
       <a class="btn btn-ghost" href="https://github.com/tsmarcio" target="_blank" rel="noopener">GitHub</a>
     </div>

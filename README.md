@@ -4,7 +4,7 @@
 
 **Analista de Sistemas Sênior** com **17+ anos de experiência** conectando negócio e tecnologia: **Power BI, SQL Server, C#/.NET, sustentação de aplicações críticas e infraestrutura**. Rio de Janeiro, Brasil.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Márcio_Teles-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcio-teles-63191387/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Márcio_Teles-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m%C3%A1rcio-teles-63191387/)
 [![GitHub](https://img.shields.io/badge/GitHub-tsmarcio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tsmarcio)
 [![MTS](https://img.shields.io/badge/MTS-mtsinforj.com.br-F2C811?style=for-the-badge&logoColor=black)](https://www.mtsinforj.com.br/)
 [![E-mail](https://img.shields.io/badge/E--mail-marcio@mtsinforj.com.br-0B2A4A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI)
@@ -41,28 +41,47 @@ Incidentes N2/N3, monitoramento com Zabbix e Grafana, Windows Server, Active Dir
 
 ---
 
-## Cases
+## Cases, gráficos e entregas
 
-### 1. CIVITAS — operação urbana da Prefeitura do Rio
-Ponto focal entre cliente, fornecedores, suporte e desenvolvimento em **4+ sistemas críticos** (HxGN dC3/VMS, SENTRY e soluções correlatas). Reorganização de VMS, SENTRY e storage associada a **redução aproximada de 95% na indisponibilidade operacional**, com relatórios, dashboards e KPIs em Power BI para acompanhamento e decisão técnica.
+> Nos BI do IVISA, os números abaixo são os indicadores agregados reais dos painéis. As telas originais têm tabelas com registros individuais de terceiros, por isso não publico print nem link direto dessas tabelas — apresento o material completo em conversa. A página do portfólio traz os gráficos recriados: https://tsmarcio.github.io/powerbi-portfolio/#cases
 
-➡️ [Ler o case completo](projetos/civitas-operacao-urbana.md)
+### 1. BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência (IVISA-Rio)
+**Para que serve:** visão gerencial do licenciamento sanitário do Rio — licenciados, multados, não renovados, divergências SINAE × SISVISA e arrecadação. **Prova:** 100.498 licenciados em 2024 (eram 2.891 em 2016), 32.539 multados em 2023 sem licença em 2024, 393.889 IMs ativas sem licença em 2024 e R$ 61,3 milhões de arrecadação LSF em 2024. Minha atuação: SISVISA em C#/.NET, SQL Server, regras e dados por trás dos indicadores.
 
-### 2. SISVISA — Vigilância Sanitária (IVISA-Rio)
-Desenvolvimento e evolução do SISVISA em **C#, ASP.NET Core, .NET 6/7 e APIs REST**, análise em SQL Server e construção de relatórios e dashboards Power BI com **indicadores por região**. Também atuei na análise de erros e problemas pendentes do sistema, transformando fila de incidentes em informação para priorizar correções.
+### 2. BI de Gestão de Tickets e Requerimentos — ATI DEV IVISA
+**Para que serve:** acompanhar casos da equipe de tecnologia do IVISA por tipo e status. **Trabalhei diretamente nos bugs e na criação deste BI.** **Prova:** 146 tickets, 98,9% resolvidos; autodeclaração 93 (63,7%), outorga 32 (21,9%); resolvidos 133, em análise 6.
 
-➡️ [Ler o case completo](projetos/sisvisa-vigilancia-sanitaria.md)
+### 3. BI de Rastreio Postal de Multas e Autos de Infração — AR Digital (IVISA-Rio)
+**Para que serve:** consultar envio/entrega postal das notificações de multas/autos, status dos Correios, vencimento e receita, com busca por auto, inscrição, documento, ano e destinatário.
 
-### 3. MTS Informática e Consultoria — desde 2009
-Consultoria de ponta a ponta para PMEs e clientes corporativos: requisitos, escopo, implementação e sustentação de redes e servidores, além de sistemas, sites e e-commerce. É a visão de dono do problema inteiro: vender, entregar, sustentar e responder pelo resultado.
+### 4. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana (Prefeitura do Rio)
+Ponto focal técnico em 4+ sistemas críticos: **SENTRY** e **HxGN dC3/VMS** (manipulação, implementação e configuração), storage, KPIs em Power BI e acompanhamento organizacional/planejamento no Miro (material interno, acesso restrito). **Resultado:** ~95% de redução na indisponibilidade operacional reportada.
 
-➡️ [Ler o case completo](projetos/mts-sistemas-e-infraestrutura.md) · [Conhecer a MTS](https://www.mtsinforj.com.br/)
+➡️ [Case CIVITAS completo](projetos/civitas-operacao-urbana.md) · [Case SISVISA/IVISA completo](projetos/sisvisa-vigilancia-sanitaria.md)
+
+### 5. MTS Informática e Consultoria — projeto independente desde 2009
+Atende **milhares de clientes pelo Rio de Janeiro e pelo Brasil**: serviços de TI, site e loja próprios, painel de gestão, cupons/orçamentos, 48 clientes de expressão exibidos, 25 depoimentos e o produto APPJUS.
+
+➡️ [Acessar o site da MTS](https://www.mtsinforj.com.br/) · [Case MTS](projetos/mts-sistemas-e-infraestrutura.md)
+
+### 6. SmartLuz — evolução do site institucional e governança digital
+Estruturação da aba Institucional (segurança da informação, política de TI, ética e conduta, missão/visão/valores) e sequência de fotos do Rio iluminado na tela inicial.
+
+### 7. BB Info RJ — auxílio e confecção de e-commerce de informática
+Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce), catálogo por categoria e filtros por marca.
+
+➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
+
+### 8. APPJUS — produto digital vendido online
+Caixa, empréstimos e CRM para pessoa física, R$ 99 vitalício, pagamento e liberação automática.
+
+➡️ [Conhecer o APPJUS](https://mtsappjus.mtsappjus.workers.dev)
 
 ---
 
 ## 🤖 IA — estudos e implementações
 
-Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analytics preditivo, Data Warehouse/Data Lake, Governança de Dados), especialização em Ciência de Dados e Big Data (FAAL), inscrição na pós em **IA Aplicada a Dados Corporativos do IFRJ** e implementações reais: visão computacional com APIs de IA em Python, o produto digital **APPJUS** e a operação digital automatizada da **MTS**.
+Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analytics preditivo, Data Warehouse/Data Lake, Governança de Dados), especialização em Ciência de Dados e Big Data (FAAL), **inscrição realizada** na pós em **IA Aplicada a Dados Corporativos do IFRJ** (inscrito, ainda não cursando) e implementações reais: visão computacional com APIs de IA em Python, o produto digital **APPJUS** e a operação digital automatizada da **MTS**.
 
 ➡️ [Estudos, cases e implementações com IA](projetos/ia-estudos-e-implementacao.md)
 
@@ -88,7 +107,7 @@ Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analyti
 ## Formação e certificações
 
 - Estudos de pós-graduação em **Ciência de Dados e Analytics** — PUC-Rio (disciplinas aprovadas em Machine Learning, Analytics preditivo, Data Warehouse/Data Lake e Governança de Dados)
-- Inscrição realizada na pós-graduação em **Inteligência Artificial Aplicada a Dados Corporativos** — Instituto Federal (IFRJ), processo 33/2026
+- Inscrição realizada na pós-graduação em **Inteligência Artificial Aplicada a Dados Corporativos** — Instituto Federal (IFRJ), processo 33/2026 (inscrito, ainda não cursando)
 - Especialização em **Ciência de Dados e Big Data** — FAAL
 - Tecnólogo em **Análise e Desenvolvimento de Sistemas** — Estácio/UNESA
 - **HxGN dC3 Video System Administrator** · **Scrum Master Professional Certificate** (CertiProf) · Gestão de Projetos / fundamentos PMP (VEDUCA/USP) · AWS Planning a Generative AI Project
@@ -123,8 +142,8 @@ Cada sistema tem seu documento completo, que se sustenta sozinho:
 
 Se a sua operação tem dado espalhado, relatório manual ou sistema crítico sem indicador confiável, eu posso ajudar — como analista sênior, consultor ou parceiro de entrega.
 
-- 📧 **E-mail:** [marcio@mtsinforj.com.br](mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI)
-- 💼 **LinkedIn:** [linkedin.com/in/marcio-teles-63191387](https://www.linkedin.com/in/marcio-teles-63191387/)
+- 📧 **E-mails:** [marcio@mtsinforj.com.br](mailto:marcio@mtsinforj.com.br?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI) · [tsmarcio@hotmail.com](mailto:tsmarcio@hotmail.com?subject=Contato%20pelo%20portf%C3%B3lio%20Power%20BI)
+- 💼 **LinkedIn:** [linkedin.com/in/márcio-teles-63191387](https://www.linkedin.com/in/m%C3%A1rcio-teles-63191387/)
 - 🌐 **MTS Informática e Consultoria:** [mtsinforj.com.br](https://www.mtsinforj.com.br/)
 - 💻 **GitHub:** [github.com/tsmarcio](https://github.com/tsmarcio)
 
