@@ -77,7 +77,7 @@ Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): cat�
 ➡️ [Ver a loja](https://bbinforj.com.br/categoria/computadores/pc-gamer-padrao/)
 
 ### 4. 🤝 MÁRCIO TELES - Projetos Realizados no meu trabalho desde 2007
-**48 clientes de expressão e milhares de pessoas atendidas no Rio e no Brasil** — infraestrutura, redes, servidores, CFTV e suporte N1/N2/N3.
+**49 clientes de expressão e milhares de pessoas atendidas no Rio e no Brasil** — infraestrutura, redes, servidores, CFTV e suporte N1/N2/N3.
 
 Atendimento pessoal a cada cliente — presencial, a domicílio e remoto: manutenção, redes, sistemas, sites e suporte contínuo, sem inflar a relação: quando o atendimento foi a um profissional, está escrito “Profissional da...”.
 
@@ -318,10 +318,14 @@ Cada sistema tem seu documento completo, que se sustenta sozinho:
 - 08. [BI Executivo IVISA (PDF)](documentacao/cases/08-BI-Executivo-IVISA.pdf)
 - 09. [BI de Tickets ATI DEV IVISA (PDF)](documentacao/cases/09-BI-Tickets-ATI-DEV-IVISA.pdf)
 - 10. [BI Rastreio de Multas e AR (PDF)](documentacao/cases/10-BI-Rastreio-Multas-AR-IVISA.pdf)
-- 17. [BI SisCursos — Capacitações IVISA (documentação do case)](documentacao/cases/17-BI-SISCursos-CAPACITACOES-IVISA.md)
-- 18. [SISVISA 3.5 — Kanban e Correção de Bugs IVISA (documentação do case)](documentacao/cases/18-SISVISA-3-5-KANBAN-CORRECAO-DE-BUGS.md)
 - 11. [CIVITAS — SENTRY, DC3/VMS e Miro (PDF)](documentacao/cases/11-CIVITAS-SENTRY-DC3-VMS-Miro.pdf)
 - 12. [SmartLuz — Site Institucional (PDF)](documentacao/cases/12-SmartLuz-Site-Institucional.pdf)
+- 13. [E-commerce de TI — Loja Virtual (PDF)](documentacao/cases/13-Ecommerce-de-TI.pdf)
+- 14. [Márcio Teles — Projetos Realizados (PDF)](documentacao/cases/14-Marcio-Teles-Projetos-Realizados.pdf)
+- 15. [VivoRIO — Sistemas COLIBRI e OMIE (PDF)](documentacao/cases/15-VivoRIO-COLIBRI-OMIE.pdf)
+- 16. [MTSINFORJ — Anúncios em Marketplaces (PDF)](documentacao/cases/16-MTSINFORJ-Anuncios.pdf)
+- 17. [BI SisCursos — Capacitações IVISA (documentação do case)](documentacao/cases/17-BI-SISCursos-CAPACITACOES-IVISA.md)
+- 18. [SISVISA 3.5 — Kanban e Correção de Bugs IVISA (documentação do case)](documentacao/cases/18-SISVISA-3-5-KANBAN-CORRECAO-DE-BUGS.md)
 
 ---
 
