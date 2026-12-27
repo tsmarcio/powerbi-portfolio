@@ -1,4 +1,4 @@
-# TOP — Márcio Teles · Dados, Sistemas e Infraestrutura de TI
+# Márcio Teles · Dados, Sistemas e Infraestrutura de TI
 
 ### Transformo dados operacionais em decisão — e sustento o sistema por trás deles.
 
