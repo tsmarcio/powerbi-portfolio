@@ -245,7 +245,7 @@ O **Vivo Rio é uma casa de espetáculos no Aterro do Flamengo**, anexa ao MAM �
 
 ## Trajetória
 
-### 1. MTS INFO — MTS Informática e Consultoria · Fundador e consultor (jun/2009 – atual)
+### 1. MTS INFO — MTS Informática e Consultoria · Fundador, Profissional Autônomo de TI (jun/2009 – atual)
 Projeto independente, milhares de clientes no Rio e no Brasil: infraestrutura completa, montagem, manutenção, escalabilidade, supervisão, atendimento N1/N2/N3, redes, CFTV, servidores, segurança, sistemas, sites, e-commerce e produto digital próprio.
 
 ### 2. ENPRODES — Analista de Sistemas Sênior · CIVITAS / Prefeitura do Rio (out/2025 – mar/2026)
