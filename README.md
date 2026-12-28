@@ -262,7 +262,7 @@ Casa de espetáculos no Aterro do Flamengo: suporte N2/N3 ao COLIBRI (caixa, ven
 
 ## 🤖 IA — estudos e implementações
 
-Estudos na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, Analytics preditivo, Data Warehouse/Data Lake, Governança de Dados), especialização em Ciência de Dados e Big Data (FAAL), **Pós-graduação em IA Aplicada a Dados Corporativos — IFRJ** e implementações reais: visão computacional com APIs de IA em Python, o produto digital **APPJUS** e a operação digital automatizada da **MTS**.
+Fundamento na **PUC-Rio** (Ciência de Dados e Analytics: Machine Learning, analytics descritivo/preditivo, Advanced Analytics, Data Warehouse/Data Lake, engenharia e governança de dados), especialização em Ciência de Dados e Big Data (FAAL) e **pós-graduação em IA Aplicada a Dados Corporativos — IFRJ**. Na prática, uso **modelos e APIs de IA** (visão computacional em Python), **IA generativa supervisionada** para código, testes, auditoria, automação, conteúdo e documentação, e arquitetura própria em produção — **GitHub, Cloudflare Pages/Workers/D1, Supabase, Mercado Pago e Resend**. Sistemas e sites criados ou evoluídos assim: **site/loja e painel da MTS, cupons/orçamentos, anúncios em marketplaces, APPJUS, DRIVAH, e-commerce de TI, SmartLuz, portfólio/Linktree e a documentação técnica completa**, sempre com regra, segurança e palavra final minhas e conferência em produção antes de publicar.
 
 ➡️ [Estudos, cases e implementações com IA](projetos/ia-estudos-e-implementacao.md)
 

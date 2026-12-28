@@ -2,11 +2,11 @@
 
 ## Princípio de qualidade
 
-Qualidade, aqui, é estado conferido, não adjetivo. Aprovado, pendente, inscrito, testado em simulação, publicado e validado no mundo real são estados diferentes, e nenhum documento deste projeto mistura um com outro. A mesma regra vale para estudo e para código.
+Qualidade, aqui, é estado conferido, não adjetivo. Aprovado, pendente, em andamento, testado em simulação, publicado e validado no mundo real são estados diferentes, e nenhum documento deste projeto mistura um com outro. A mesma regra vale para estudo e para código.
 
 ## Qualidade do registro de estudos
 
-O teste do registro é a conferência contra a fonte. Na PUC-Rio, Ciência de Dados e Analytics, só entra como aprovada a disciplina efetivamente aprovada; pendente ou matriculada continua pendente, e a pós-graduação não é descrita como concluída em nenhum material. No IFRJ, IA Aplicada a Dados Corporativos permanece registrada como inscrição realizada, ainda não cursando, até que um fato novo e comprovável mude esse estado. ADS pela UNESA e especialização pela FAAL são conferidas como formação de base, sem acréscimo. Documento de estudo não é publicado para provar ponto em vitrine; comprovação é apresentada sob demanda legítima.
+O teste do registro é a conferência contra a fonte. Na PUC-Rio, Ciência de Dados e Analytics, só entra como aprovada a disciplina efetivamente aprovada; pendente ou matriculada continua pendente, e a pós-graduação não é descrita como concluída em nenhum material. No IFRJ: pós-graduação em IA Aplicada a Dados Corporativos em andamento. ADS pela UNESA e especialização pela FAAL são conferidas como formação de base, sem acréscimo. Documento de estudo não é publicado para provar ponto em vitrine; comprovação é apresentada sob demanda legítima.
 
 ## Testes das implementações
 

@@ -6,7 +6,7 @@ A operação é contínua e supervisionada pelo dono. Estudos avançam no ritmo 
 
 ## Rotina dos estudos
 
-A cada mudança de estado, o registro é atualizado no grau exato do fato. Disciplina aprovada na PUC-Rio entra na lista de aprovadas; disciplina pendente continua pendente até ser aprovada, e a pós-graduação em Ciência de Dados e Analytics só será descrita como concluída quando estiver concluída. O processo do IFRJ para IA Aplicada a Dados Corporativos é acompanhado como inscrição realizada, ainda não cursando, até existir fato novo comprovável. ADS pela UNESA e especialização pela FAAL permanecem como base registrada, sem necessidade de republicar documento pessoal.
+A cada mudança de estado, o registro é atualizado no grau exato do fato. Disciplina aprovada na PUC-Rio entra na lista de aprovadas; disciplina pendente continua pendente até ser aprovada, e a pós-graduação em Ciência de Dados e Analytics só será descrita como concluída quando estiver concluída. O processo do IFRJ: pós-graduação em IA Aplicada a Dados Corporativos em andamento. ADS pela UNESA e especialização pela FAAL permanecem como base registrada, sem necessidade de republicar documento pessoal.
 
 ## Rotina das implementações
 

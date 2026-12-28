@@ -12,8 +12,12 @@ A quarta camada é a execução supervisionada: assistente de IA para pesquisa, 
 
 ## Base que sustenta as camadas
 
-Por baixo das camadas de IA fica a engenharia de sistemas da trajetória: C#/.NET e ASP.NET Core, TypeScript e JavaScript, Python e PHP; bancos relacionais e serviços gerenciados; publicação em nuvem com segredos fora do código; pagamento online e e-mail transacional integrados. A IA entra sobre essa base, não no lugar dela. A formação acompanha a arquitetura: ADS na UNESA sustenta o desenvolvimento, a especialização da FAAL sustenta dados e Big Data, a PUC-Rio aprofunda Machine Learning e engenharia de dados com disciplinas aprovadas e outras pendentes, e o IFRJ, hoje inscrição realizada e ainda não cursando, aponta para a IA aplicada a dados corporativos.
+Por baixo das camadas de IA fica a engenharia de sistemas da trajetória: C#/.NET e ASP.NET Core, TypeScript e JavaScript, Python e PHP; bancos relacionais e serviços gerenciados; publicação em nuvem com segredos fora do código; pagamento online e e-mail transacional integrados. A IA entra sobre essa base, não no lugar dela. A formação acompanha a arquitetura: ADS na UNESA sustenta o desenvolvimento, a especialização da FAAL sustenta dados e Big Data, a PUC-Rio aprofunda Machine Learning e engenharia de dados com disciplinas aprovadas e outras pendentes, e o IFRJ, com a pós-graduação em IA aplicada a dados corporativos em andamento, aprofunda o uso corporativo de IA.
 
 ## Fluxo típico de uma implementação
 
 Inventário do estado atual, regra registrada em linguagem simples, construção em repositório próprio com ponto de retorno, teste de ponta a ponta, publicação com conferência em produção, validação no mundo real e documentação do estado. No desafio de visão computacional, o fluxo é extrair a imagem, enviar ao modelo, receber a análise e submeter a resposta.
+
+## Infraestrutura de produção
+
+Os sistemas criados ou evoluídos com IA rodam em infraestrutura sob controle do dono: repositórios próprios no GitHub (privado para produto, público para portfólio e vitrines), Cloudflare Pages/Workers com banco D1, Supabase (Postgres) com isolamento por usuário, GitHub Pages, Mercado Pago Checkout Pro e Resend. Segredos fora do código, conferência em produção em desktop e celular e rollback como parte do fluxo de publicação.
