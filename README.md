@@ -163,7 +163,7 @@ Atendimento pessoal a cada cliente — presencial, a domicílio e remoto: manute
 
 ### 6. IVISA-Rio — SISVISA 3.5: chamados que eu atendia, corrigia e media no BI
 ![Visual BI Tickets ATI DEV](assets/cases/print-bi-tickets-real.jpg)
-Na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025), eu sustentei o **SISVISA 3.5**, o sistema de licenciamento sanitário do Rio: o suporte abria o chamado, ele virava um card no Trello e eu pegava daí — lia o relato, conferia no banco de dados o que tinha acontecido, corrigia e só mandava para produção depois de testar em homologação. Ao mesmo tempo, trabalhei nos **bugs** e na **criação do BI de Gestão de Tickets e Requerimentos da ATI/DEV**, que media a fila de tickets e requerimentos por tipo e status, mostrando onde ela travava para a equipe decidir onde atacar primeiro.
+Na Rio Saúde / IVISA-Rio (dez/2023 a dez/2024), eu sustentei o **SISVISA 3.5**, o sistema de licenciamento sanitário do Rio: o suporte abria o chamado, ele virava um card no Trello e eu pegava daí — lia o relato, conferia no banco de dados o que tinha acontecido, corrigia e só mandava para produção depois de testar em homologação. Ao mesmo tempo, trabalhei nos **bugs** e na **criação do BI de Gestão de Tickets e Requerimentos da ATI/DEV**, que media a fila de tickets e requerimentos por tipo e status, mostrando onde ela travava para a equipe decidir onde atacar primeiro.
 
 **O que chegava para mim:** requerentes e fiscais travados no licenciamento — erro ao outorgar inscrição, licença paga que não liberava, botão de novo requerimento que não aparecia, erro 500 ao imprimir ou validar a licença, cancelamento travado, cadastro divergente e divergências de complexidade/risco e de CEP. Cada relato podia ser caso isolado ou sintoma de erro em lote; só a investigação separava uma coisa da outra.
 
@@ -209,7 +209,7 @@ Na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025), eu sustentei o **SISVISA 3.5**,
 
 ### 8. BI SisCursos — Capacitações, Participação e Certificação
 ![Dashboard BI SisCursos IVISA-Rio](assets/cases/print-bi-siscursos-ivisa.jpg)
-**Para que serve:** visão gerencial das capacitações ofertadas pelo IVISA-Rio (cursos, eventos, palestras e oficinas do SisCursos) em uma tela: ações, turmas, inscritos, participantes, certificados, vagas ociosas, ausência e aprovação, com filtros de período, tipo, modalidade, público e coordenação responsável. **Fiz esse BI e a análise de dados** durante minha atuação na Rio Saúde / IVISA-Rio (jul/2023 a fev/2025); a tela mostra o recorte de 09/01/2023 a 30/11/2023, somente agregados. **Bagagem:** modelagem de dados, definição/validação de KPIs, medidas DAX, validação cruzada de totais e leitura gerencial do funil vaga → inscrição → presença → aprovação → certificado. **Prova:** 135 capacitações, 342 turmas/atividades, 24.508 inscritos, 15.658 participantes, 13.561 certificados; 26,54% de vagas ociosas, 36,11% de ausência e 94,36% de aprovação de quem participa.
+**Para que serve:** visão gerencial das capacitações ofertadas pelo IVISA-Rio (cursos, eventos, palestras e oficinas do SisCursos) em uma tela: ações, turmas, inscritos, participantes, certificados, vagas ociosas, ausência e aprovação, com filtros de período, tipo, modalidade, público e coordenação responsável. **Fiz esse BI e a análise de dados** durante minha atuação na Rio Saúde / IVISA-Rio (dez/2023 a dez/2024); a tela mostra o recorte de 09/01/2023 a 30/11/2023, somente agregados. **Bagagem:** modelagem de dados, definição/validação de KPIs, medidas DAX, validação cruzada de totais e leitura gerencial do funil vaga → inscrição → presença → aprovação → certificado. **Prova:** 135 capacitações, 342 turmas/atividades, 24.508 inscritos, 15.658 participantes, 13.561 certificados; 26,54% de vagas ociosas, 36,11% de ausência e 94,36% de aprovação de quem participa.
 ➡️ [Documentação do case](documentacao/cases/17-BI-SISCursos-CAPACITACOES-IVISA.md)
 
 ### 9. CIVITAS — Sustentação e Integração de Sistemas de Operação Urbana
@@ -248,13 +248,13 @@ O **Vivo Rio é uma casa de espetáculos no Aterro do Flamengo**, anexa ao MAM �
 ### 1. MTS INFO — MTS Informática e Consultoria · Fundador e consultor (jun/2009 – atual)
 Projeto independente, milhares de clientes no Rio e no Brasil: infraestrutura completa, montagem, manutenção, escalabilidade, supervisão, atendimento N1/N2/N3, redes, CFTV, servidores, segurança, sistemas, sites, e-commerce e produto digital próprio.
 
-### 2. ENPRODES — Analista de Sistemas Sênior · CIVITAS / Prefeitura do Rio (set/2025 – fev/2026)
+### 2. ENPRODES — Analista de Sistemas Sênior · CIVITAS / Prefeitura do Rio (out/2025 – mar/2026)
 Ponto focal em 4+ sistemas críticos de operação urbana, SENTRY, HxGN dC3/VMS, storage, Zabbix/Grafana, Power BI/KPIs e Miro, com ~95% de redução de indisponibilidade reportada.
 
-### 3. Rio Saúde / IVISA-Rio — Analista de Sistemas · SISVISA (jul/2023 – fev/2025)
+### 3. Rio Saúde / IVISA-Rio — Analista de Sistemas · SISVISA (dez/2023 – dez/2024)
 Full stack C#/.NET, APIs REST, SQL Server, backlog, incidentes, os BI Executivo, Tickets ATI DEV e Rastreio de Multas/AR da Vigilância Sanitária e a criação do BI SisCursos de capacitações, participação e certificação.
 
-### 4. Vivo Rio — Analista de TI / Suporte a Sistemas (jan/2023 – nov/2023)
+### 4. Vivo Rio — Analista de TI / Suporte a Sistemas (mar/2023 – jun/2023)
 Casa de espetáculos no Aterro do Flamengo: suporte N2/N3 ao COLIBRI (caixa, vendas, fechamento e relatórios) e ao OMIE (financeiro e fluxo de caixa), com diagnóstico de hardware, software e redes.
 
 ---
