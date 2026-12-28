@@ -8,6 +8,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-tsmarcio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tsmarcio)
 [![MTS](https://img.shields.io/badge/MTS-mtsinforj.com.br-F2C811?style=for-the-badge&logoColor=black)](https://www.mtsinforj.com.br/)
 [![E-mail](https://img.shields.io/badge/E--mail-tsmarcio@hotmail.com-0B2A4A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tsmarcio@hotmail.com?subject=Contato%20pelo%20portf%C3%B3lio)
+[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-PDF-123A5C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://tsmarcio.github.io/powerbi-portfolio/Curriculo-Marcio-Teles.pdf)
 
 > **Quer um dashboard que a gestão realmente use?** Eu não entrego só gráfico bonito: levanto a regra do negócio, modelo os dados, construo os indicadores e deixo a operação acompanhável no dia a dia.
 
