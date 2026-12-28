@@ -815,23 +815,64 @@ pre,table{max-width:100%;overflow-x:auto}
 <script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
 <script>document.querySelectorAll('.gal').forEach(g=>{let i=0;const im=[...g.querySelectorAll('img')];const go=d=>{im[i].classList.remove('on');i=(i+d+im.length)%im.length;im[i].classList.add('on')};g.querySelector('.prev').onclick=()=>go(-1);g.querySelector('.next').onclick=()=>go(1)});</script><div id="lightbox" role="dialog" aria-label="Imagem ampliada"><button aria-label="Fechar">×</button><img alt="Imagem do projeto ampliada"></div><script>const lb=document.getElementById("lightbox");document.querySelectorAll(".case-img").forEach(i=>i.onclick=()=>{lb.querySelector("img").src=i.src;lb.classList.add("on")});lb.onclick=()=>lb.classList.remove("on");</script><!-- enquadramento topo v3 --><script>(function(){var g=document.querySelector('#projeto-ia .gal');if(!g)return;var cap=g.querySelector('figcaption');var im=[].slice.call(g.querySelectorAll('img'));function upd(){var i=im.findIndex(function(x){return x.classList.contains('on')});if(i<0)i=0;cap.textContent=im[i].dataset.legenda+' ('+(i+1)+' de '+im.length+' — use as setinhas)'}g.querySelector('.prev').addEventListener('click',function(){setTimeout(upd,0)});g.querySelector('.next').addEventListener('click',function(){setTimeout(upd,0)});upd()})();</script><style>#projeto-ia figcaption{display:block;-webkit-line-clamp:unset!important;max-height:none!important;overflow:visible!important}</style><style>section>h2{margin:0 0 10px;line-height:1.25}section>.sub{margin:0 0 24px;line-height:1.65;font-size:1.02rem;max-width:860px;color:var(--muted)}@media(max-width:640px){section>.sub{font-size:.97rem;line-height:1.6;margin-bottom:18px}}</style><style>section{scroll-margin-top:96px}#ia,#trajetoria{max-width:1360px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px;box-sizing:border-box}</style><style>section{max-width:1360px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px;box-sizing:border-box}.wrap>section{padding-left:0;padding-right:0}section>h2{margin:0 0 12px}section>.sub{margin:0 0 26px;line-height:1.65}</style><style>
 @media(max-width:1024px){
- .cases-grid{grid-template-columns:repeat(3,1fr)!important;gap:12px!important}
+ html,body{overflow-x:hidden!important}
+ section{padding:20px 12px 2px!important;box-sizing:border-box!important}
+ h2{font-size:1.35rem!important;margin:0 0 6px!important}
+ section>.sub{font-size:.9rem!important;margin:0 0 14px!important;line-height:1.5!important}
+ .stats{grid-template-columns:repeat(5,1fr)!important;gap:8px!important;width:100%!important;margin-left:0!important;transform:none!important}
+ .stat{min-height:0!important;padding:8px!important}
+ .stat b{font-size:.9rem!important}.stat span{font-size:.72rem!important;line-height:1.35!important}
+ .grid,.grid3{grid-template-columns:repeat(3,1fr)!important;gap:10px!important;align-items:stretch!important}
+ .card{padding:10px!important;height:100%!important;box-sizing:border-box!important}
+ .card h3{font-size:.9rem!important;line-height:1.3!important}
+ .card p{font-size:.82rem!important;line-height:1.45!important}
+ #entrega .card{height:100%!important;overflow:hidden!important}
+ .cases-grid{grid-template-columns:repeat(3,1fr)!important;gap:10px!important}
  .cases-grid .case{padding:10px!important}
- .cases-grid .case-img{height:110px!important}
- .cases-grid h3{font-size:.92rem!important}
- .cases-grid .case>p{font-size:.85rem!important}
+ .cases-grid .case-img{height:100px!important}
+ .cases-grid h3{font-size:.9rem!important}
+ .cases-grid .case>p{font-size:.82rem!important;display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden!important}
+ .cases-grid .case.open>p{display:block!important;overflow:visible!important}
  .project-menu{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:8px!important;width:100%!important;box-sizing:border-box!important}
  .project-menu strong{grid-column:1/-1!important}
- .project-menu a{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;min-height:44px!important;padding:8px 6px!important;font-size:.85rem!important;box-sizing:border-box!important;min-width:0!important;overflow-wrap:anywhere!important}
+ .project-menu a{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;min-height:42px!important;padding:7px 5px!important;font-size:.82rem!important;box-sizing:border-box!important;min-width:0!important;overflow-wrap:anywhere!important}
+ .steps{grid-template-columns:repeat(3,1fr)!important;gap:10px!important}
+ .step{padding:10px!important}.step h3{font-size:.9rem!important}.step p{font-size:.82rem!important}
+ .job{padding:10px!important}.job h3{font-size:.92rem!important}.job p{font-size:.82rem!important}
+ .stack .card p{font-size:.82rem!important}
+ .hero{padding:34px 0 30px!important}
+ h1{font-size:1.9rem!important}
+ .hero p{font-size:.95rem!important}
 }
 @media(max-width:640px){
- .cases-grid{grid-template-columns:repeat(2,1fr)!important;gap:10px!important}
- .cases-grid .case-img{height:84px!important}
- .cases-grid h3{font-size:.84rem!important}
+ section{padding:16px 10px 2px!important}
+ h2{font-size:1.2rem!important}
+ section>.sub{font-size:.86rem!important}
+ .stats{grid-template-columns:repeat(2,1fr)!important;gap:8px!important}
+ .grid,.grid3{grid-template-columns:repeat(2,1fr)!important;gap:8px!important}
+ .card{padding:8px!important}
+ .card h3{font-size:.82rem!important}
+ .card p{font-size:.76rem!important;line-height:1.4!important}
+ .cases-grid{grid-template-columns:repeat(2,1fr)!important;gap:8px!important}
+ .cases-grid .case{padding:8px!important}
+ .cases-grid .case-img{height:76px!important}
+ .cases-grid h3{font-size:.82rem!important}
+ .cases-grid .kicker{font-size:.6rem!important}
  .cases-grid .case>p{display:none!important}
- .cases-grid .case.open>p{display:block!important}
- .project-menu{grid-template-columns:repeat(2,1fr)!important}
- .project-menu a{font-size:.8rem!important;min-height:42px!important}
+ .cases-grid .case.open>p{display:block!important;font-size:.82rem!important}
+ .cases-grid .mais-btn{padding:6px 12px!important;font-size:.8rem!important}
+ .cases-grid .doc-link{font-size:.74rem!important;display:block!important;margin:5px 0 0!important}
+ .project-menu{grid-template-columns:repeat(2,1fr)!important;gap:7px!important}
+ .project-menu a{font-size:.78rem!important;min-height:40px!important}
+ .steps{grid-template-columns:repeat(2,1fr)!important;gap:8px!important}
+ .step{padding:8px!important}.step h3{font-size:.82rem!important}.step p{font-size:.76rem!important}
+ .job{padding:8px!important}.job h3{font-size:.85rem!important}.job p{font-size:.76rem!important}
+ .stack .card p{font-size:.76rem!important}
+ .hero{padding:26px 0 22px!important}
+ h1{font-size:1.55rem!important}
+ .hero p{font-size:.9rem!important}
+ .tags span,.tag{font-size:.68rem!important;padding:3px 7px!important}
+ #entrega .tags span:nth-child(n+5){display:none!important}
 }
 </style></body>
 </html>
