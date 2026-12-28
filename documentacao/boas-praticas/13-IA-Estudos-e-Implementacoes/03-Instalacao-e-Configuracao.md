@@ -18,4 +18,4 @@ Na atuação com SENTRY, configurar bem começa antes do software: avaliar posic
 
 ## Estudos: configuração do registro
 
-A parte de estudos se configura como registro honesto. PUC-Rio, Ciência de Dados e Analytics: disciplinas aprovadas listadas como aprovadas, pendentes como pendentes, pós não concluída. IFRJ, IA Aplicada a Dados Corporativos: inscrição realizada, ainda não cursando, acompanhada até o resultado do processo seletivo. ADS pela UNESA e especialização pela FAAL constam como formação de base. Documento comprobatório fica guardado fora da vitrine.
+A parte de estudos se configura como registro honesto. PUC-Rio, Ciência de Dados e Analytics: disciplinas aprovadas listadas como aprovadas, pendentes como pendentes, pós não concluída. IFRJ: pós-graduação em IA Aplicada a Dados Corporativos em andamento. ADS pela UNESA e especialização pela FAAL constam como formação de base. Documento comprobatório fica guardado fora da vitrine.

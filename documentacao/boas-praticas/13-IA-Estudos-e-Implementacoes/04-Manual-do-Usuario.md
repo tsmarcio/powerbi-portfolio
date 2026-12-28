@@ -6,7 +6,7 @@ Este manual serve a três leitores. O recrutador quer saber o que foi estudado, 
 
 ## Como interpretar os estudos
 
-Na PUC-Rio, Ciência de Dados e Analytics, as disciplinas listadas como aprovadas foram cursadas e aprovadas, incluindo Machine Learning, analytics descritivo e preditivo, Advanced Analytics, Banco de Dados, Data Warehouse e Data Lake, governança de dados e projetos/MVP. Há outras disciplinas pendentes, e a pós-graduação não está concluída; se algum texto parecer dizer o contrário, vale este registro. No IFRJ, IA Aplicada a Dados Corporativos consta como inscrição realizada em processo seletivo: ainda não é curso em andamento. A graduação em Análise e Desenvolvimento de Sistemas pela UNESA e a especialização em Ciência de Dados e Big Data pela FAAL completam a formação de base.
+Na PUC-Rio, Ciência de Dados e Analytics, as disciplinas listadas como aprovadas foram cursadas e aprovadas, incluindo Machine Learning, analytics descritivo e preditivo, Advanced Analytics, Banco de Dados, Data Warehouse e Data Lake, governança de dados e projetos/MVP. Há outras disciplinas pendentes, e a pós-graduação não está concluída; se algum texto parecer dizer o contrário, vale este registro. No IFRJ: pós-graduação em IA Aplicada a Dados Corporativos em andamento. A graduação em Análise e Desenvolvimento de Sistemas pela UNESA e a especialização em Ciência de Dados e Big Data pela FAAL completam a formação de base.
 
 ## Como conferir as implementações
 

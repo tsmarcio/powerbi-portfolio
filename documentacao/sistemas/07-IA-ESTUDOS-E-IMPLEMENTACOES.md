@@ -6,7 +6,7 @@
 
 Rio de Janeiro, Brasil · Dezembro de 2026
 
-Portfólio: [tsmarcio.github.io/powerbi-portfolio/#ia](https://tsmarcio.github.io/powerbi-portfolio/#ia) · GitHub: [github.com/tsmarcio](https://github.com/tsmarcio) · LinkedIn: [linkedin.com/in/marcio-teles-63191387](https://www.linkedin.com/in/marcio-teles-63191387/) · Site MTS: [www.mtsinforj.com.br](https://www.mtsinforj.com.br/) · E-mail: marcio@mtsinforj.com.br
+Portfólio: [tsmarcio.github.io/powerbi-portfolio/#ia](https://tsmarcio.github.io/powerbi-portfolio/#ia) · GitHub: [github.com/tsmarcio](https://github.com/tsmarcio) · LinkedIn: [linkedin.com/in/márcio-teles-63191387](https://www.linkedin.com/in/márcio-teles-63191387/) · Site MTS: [www.mtsinforj.com.br](https://www.mtsinforj.com.br/) · E-mail: marcio@mtsinforj.com.br
 
 ## Sumário
 
@@ -18,7 +18,7 @@ Portfólio: [tsmarcio.github.io/powerbi-portfolio/#ia](https://tsmarcio.github.i
 
 Este documento reúne, de forma completa e independente, **a base formal de estudos em Ciência de Dados e IA** e **as implementações reais construídas com apoio de IA** por Marcio Teles da Silva, Analista de Sistemas Sênior com mais de 17 anos em C#/.NET, sustentação crítica, infraestrutura e Power BI.
 
-Para o **recrutador**, ele mostra com exatidão o que foi estudado, aprovado, o que está pendente e o que ainda é apenas inscrição — sem inflar título nenhum. Para o **cliente ou parceiro**, mostra o que já foi entregue: um desafio público de visão computacional, um produto digital vendido online, uma operação comercial completa construída com IA supervisionada e a base de dados corporativa que torna projetos de IA viáveis.
+Para o **recrutador**, ele mostra com exatidão o que foi estudado, aprovado, o que está pendente e o que está em andamento — sem inflar título nenhum. Para o **cliente ou parceiro**, mostra o que já foi entregue: um desafio público de visão computacional, um produto digital vendido online, uma operação comercial completa construída com IA supervisionada e a base de dados corporativa que torna projetos de IA viáveis.
 
 A tese é simples: IA, aqui, não é enfeite de currículo nem substituto do julgamento profissional. É **ferramenta de execução supervisionada** — Marcio define problema, regra de negócio, padrão visual e palavra final; a IA pesquisa, escreve código, produz conteúdo, testa e publica dentro desses limites. O estudo dá o fundamento; a implementação prova a entrega.
 
@@ -28,9 +28,9 @@ Quem contrata um profissional de dados e IA enfrenta dois riscos: quem só estud
 
 Este documento resolve esse problema de avaliação apresentando as provas juntas e separadas com clareza:
 
-- **Fundamento** — disciplinas aprovadas em pós-graduação de Ciência de Dados e Analytics, formação em Ciência de Dados e Big Data, curso de planejamento de projeto de IA generativa e inscrição em pós de IA aplicada a dados corporativos.
+- **Fundamento** — disciplinas aprovadas em pós-graduação de Ciência de Dados e Analytics, formação em Ciência de Dados e Big Data, curso de planejamento de projeto de IA generativa e pós de IA aplicada a dados corporativos em andamento.
 - **Entrega** — sistemas no ar, vendidos e operando, construídos e evoluídos com apoio de IA sob regras de Marcio, com conferência em produção e rollback quando o resultado não agradou.
-- **Honestidade** — cada item carrega seu estado real: aprovado, inscrito, pendente, testado, publicado ou aguardando validação. Nada é apresentado como concluído sem estar.
+- **Honestidade** — cada item carrega seu estado real: aprovado, em andamento, pendente, testado, publicado ou aguardando validação. Nada é apresentado como concluído sem estar.
 
 Para uma empresa, significa contratar quem liga dado operacional, indicador, sistema e automação com IA.
 
@@ -56,9 +56,7 @@ Estudos de **pós-graduação lato sensu em Ciência de Dados e Analytics, 360 h
 
 ### 3.2 IFRJ — IA Aplicada a Dados Corporativos
 
-**Inscrição realizada** no processo seletivo **33/2026** do Instituto Federal do Rio de Janeiro (IFRJ) para a pós-graduação lato sensu em **Inteligência Artificial Aplicada a Dados Corporativos**.
-
-**Registro de honestidade:** é **inscrição em processo seletivo** — não é matrícula, não é curso iniciado e não é título obtido. O registro mostra a direção da especialização, o uso corporativo da IA, e o andamento do processo é pendência acompanhada na seção 12.
+Pós-graduação lato sensu em **Inteligência Artificial Aplicada a Dados Corporativos**, no Instituto Federal do Rio de Janeiro (IFRJ), **em andamento** — especialização voltada ao uso corporativo de IA sobre dados de negócio, na sequência dos estudos de Ciência de Dados e Analytics da PUC-Rio.
 
 ### 3.3 Formação complementar, conforme o currículo
 
@@ -82,7 +80,7 @@ O repositório público [tsmarcio/axur_desafio_scraping](https://github.com/tsma
 
 ### 4.2 APPJUS — produto digital evoluído com apoio de IA, sob regras de Marcio
 
-O **APPJUS** organiza caixa, empréstimos e CRM para pessoa física e é vendido online por **R$ 99,00 uma única vez, uso vitalício**, na própria tela e na loja da MTS. Foi desenvolvido e é evoluído com apoio de IA, com regra de negócio, cálculo e segurança sob controle direto de Marcio.
+O **APPJUS** organiza caixa, empréstimos e CRM para pessoa física e é vendido online, na própria tela e na loja da MTS. Foi desenvolvido e é evoluído com apoio de IA, com regra de negócio, cálculo e segurança sob controle direto de Marcio.
 
 Regras decididas por ele e aplicadas como decididas: atraso com juros proporcional ao dia (juros mensal dividido por 30); contrato pausado congelando o juros, sem vencimento nem atraso na pausa; relatório com os mesmos números e nomes do painel; calculadora comum (200 + 10% = 220); reabertura voltando ao status anterior, sem cobrar o tempo fechado.
 
@@ -92,8 +90,8 @@ Tem pagamento online com liberação automática — exceção do boleto, libera
 
 A **MTS Informática e Consultoria**, empresa de Marcio desde 2009, teve a operação digital construída e mantida com apoio de IA, sem plataforma fechada: tudo em repositórios e contas sob controle dele.
 
-- **Site e loja** ([www.mtsinforj.com.br](https://www.mtsinforj.com.br/)): catálogo com 20 produtos, estoque visível travando a compra no limite, busca com sugestões, carrinho interligado, endereço pelo CEP, frete fixo por região com prazo, parcelamento com taxas embutidas para o valor recebido ser integral, depoimentos conferíveis do LinkedIn e do Google e 48 clientes expressivos com honestidade de redação.
-- **Painel de administração** sob medida, com oito guias — Produtos, Novo, Pedidos, Carrosséis, Clientes, Avisos, Relatórios e Cupons —, 12 itens por página, edição de fotos com enquadramento e nitidez e relatórios separando pessoas de robôs.
+- **Site e loja** ([www.mtsinforj.com.br](https://www.mtsinforj.com.br/)): catálogo com 22 produtos, estoque visível travando a compra no limite, busca com sugestões, carrinho interligado, endereço pelo CEP, frete fixo por região com prazo, parcelamento com taxas embutidas para o valor recebido ser integral, depoimentos conferíveis do LinkedIn e do Google e 49 clientes expressivos com honestidade de redação.
+- **Painel de administração** sob medida, com guias de Produtos, Novo, Pedidos, Carrosséis, Clientes, Avisos, Relatórios, Cupons, Anúncios e Status —, 12 itens por página, edição de fotos com enquadramento e nitidez e relatórios separando pessoas de robôs.
 - **Cupons integrados ao painel**: orçamento, nota de serviço e comprovante de venda com numeração automática, histórico com busca, envio por WhatsApp e e-mail, imprimir/PDF, link seguro ao cliente e baixa de estoque precisa — só o comprovante emitido baixa, uma única vez, com devolução ao cancelar e bloqueio sem estoque suficiente.
 - **Automações e conteúdo**: aviso de venda por e-mail, “avise-me quando voltar” com aviso automático na reposição, baixa por venda aprovada, sitemap a partir do banco e dezenas de posts e stories para MTS e APPJUS, conferidos contra preços reais antes de publicar.
 
@@ -109,6 +107,10 @@ Modelagem, ETL, governança, indicadores e Power BI são a fundação de qualque
 
 O portfólio e esta documentação são implementações do método. Em dezembro de 2026, o portfólio foi **auditado com apoio de IA** contra o currículo (avaliação estimada em 32%: genérico, sem provas e com links que expunham dados de terceiros) e **reconstruído no mesmo dia**, com posicionamento sênior e cases de CIVITAS, SISVISA, MTS e IA; os links problemáticos foram removidos no ato. Gerar com IA, conferir contra as fontes e publicar só o provado é o princípio.
 
+### 4.6 Card de projetos de IA no portfólio
+
+O portfólio traz, ao lado do case Vivo Rio, um card dedicado aos **projetos de IA**, com as telas de cada projeto (site/loja MTS, painel de gestão, guia de anúncios em marketplaces e APPJUS) e o detalhamento do que foi feito em cada um — incluindo DRIVAH, visão computacional, portfólio/Linktree e documentação —, o que é usado de IA, a base de estudos da PUC-Rio e a arquitetura/infraestrutura de produção.
+
 ## 5. Método de trabalho com IA
 
 1. **Direção e regras de Marcio.** Problema, preço, cálculo, padrão visual e palavra final são dele; a IA formula, confronta cenários, executa e documenta. A decisão não é delegada.
@@ -116,7 +118,7 @@ O portfólio e esta documentação são implementações do método. Em dezembro
 3. **Conferir em produção, na tela real.** Publicar não basta: ver no ar, no computador, no celular e em monitor grande, antes de dizer “pronto”. O print de quem usa é evidência.
 4. **Rollback imediato.** Cada publicação tem ponto de retorno. Se não agradou ou quebrou, volta-se atrás e corrige-se — inclusive excluindo recurso que atrapalha, como já ocorreu com funcionalidades criadas, testadas e removidas por decisão de Marcio no mesmo dia.
 5. **Sigilo por padrão.** Código de produto privado, segredo fora do chat e do código, dado de cliente fora de material público, atendimento a profissional descrito como “Profissional da...”.
-6. **Honestidade de apresentação.** Aprovado é aprovado; pendente é pendente; inscrição não é matrícula; teste simulado não é compra real.
+6. **Honestidade de apresentação.** Aprovado é aprovado; pendente é pendente; em andamento não é concluído; teste simulado não é compra real.
 7. **Linguagem simples**, um passo de cada vez, pedindo ação do outro lado só quando indispensável.
 
 ## 6. Arquitetura e stack de IA em alto nível
@@ -165,7 +167,7 @@ No desafio de visão computacional: extrair a imagem, enviar ao modelo, receber 
 ## 10. Segurança e privacidade
 
 - **Nenhum dado pessoal em documento público:** sem senhas, chaves, documentos pessoais, telefone pessoal ou dados de clientes.
-- **Documentos de estudo não publicados:** histórico e contrato da PUC-Rio e registro da inscrição no IFRJ são comprovações privadas, apresentadas só sob demanda legítima; nenhum identificador deles aparece aqui.
+- **Documentos de estudo não publicados:** histórico e contrato da PUC-Rio e registro do IFRJ são comprovações privadas, apresentadas só sob demanda legítima; nenhum identificador deles aparece aqui.
 - **Código de produto privado** e segredos no ambiente de publicação, fora do código e de conversa.
 - **Isolamento de dados** entre usuários do APPJUS, senha forte, captcha em telas sensíveis, confirmação e recuperação de e-mail e segundo fator disponível.
 - **Dado de terceiro fora do ar:** links antigos do portfólio que expunham dados identificáveis foram removidos na auditoria; restringir a fonte é ação pendente registrada.
@@ -177,17 +179,17 @@ No desafio de visão computacional: extrair a imagem, enviar ao modelo, receber 
 |---|---|
 | Visão computacional em Python com APIs de IA, código aberto | [github.com/tsmarcio/axur_desafio_scraping](https://github.com/tsmarcio/axur_desafio_scraping) |
 | Seção de IA do portfólio | [tsmarcio.github.io/powerbi-portfolio/#ia](https://tsmarcio.github.io/powerbi-portfolio/#ia) |
-| APPJUS no ar, R$ 99 vitalício | [mtsappjus.mtsappjus.workers.dev](https://mtsappjus.mtsappjus.workers.dev/) |
+| APPJUS no ar, vendido online | [mtsappjus.mtsappjus.workers.dev](https://mtsappjus.mtsappjus.workers.dev/) |
 | Loja vendendo, compra real concluída | [www.mtsinforj.com.br](https://www.mtsinforj.com.br/) |
 | Cases CIVITAS, SISVISA, MTS e IA | [Portfólio](https://tsmarcio.github.io/powerbi-portfolio/) |
-| Código público e trajetória | [GitHub](https://github.com/tsmarcio) · [LinkedIn](https://www.linkedin.com/in/marcio-teles-63191387/) |
+| Código público e trajetória | [GitHub](https://github.com/tsmarcio) · [LinkedIn](https://www.linkedin.com/in/márcio-teles-63191387/) |
 | Conteúdo publicado | @mtsinforj e @mts.appjus no Instagram |
 
 Em síntese: base aprovada em Machine Learning, analytics e engenharia de dados; visão computacional pública; produto auditado e vendido; operação completa com automações; dados críticos sustentando IA corporativa.
 
 ## 12. Pendências e próximos passos
 
-- **Estudos:** concluir as disciplinas pendentes ou matriculadas da PUC-Rio, sem apresentar a pós como concluída antes disso; acompanhar o processo 33/2026 do IFRJ, cujo estado hoje é inscrição realizada.
+- **Estudos:** concluir as disciplinas pendentes ou matriculadas da PUC-Rio, sem apresentar a pós como concluída antes disso; concluir a pós-graduação do IFRJ, hoje em andamento.
 - **Portfólio:** publicar dashboard com dados fictícios ou anonimizados, substituindo os links removidos, e restringir o compartilhamento das fontes antigas na origem.
 - **Produto e operação:** confirmar a liberação automática do APPJUS na primeira compra real (o teste foi com aprovação simulada); conferir visualmente o fluxo logado de cupons e o e-mail real do documento; testar o envio real do “avise-me quando voltar” de ponta a ponta.
 - **Decisão em aberto:** ligar ou não IA de imagem de verdade nos carrosséis do site — hoje a descrição automática vem do nome do arquivo e do item.
@@ -201,7 +203,7 @@ Em síntese: base aprovada em Machine Learning, analytics e engenharia de dados;
 - Desafio de visão computacional: [https://github.com/tsmarcio/axur_desafio_scraping](https://github.com/tsmarcio/axur_desafio_scraping)
 - Site e loja MTS: [https://www.mtsinforj.com.br/](https://www.mtsinforj.com.br/)
 - APPJUS: [https://mtsappjus.mtsappjus.workers.dev/](https://mtsappjus.mtsappjus.workers.dev/)
-- LinkedIn: [https://www.linkedin.com/in/marcio-teles-63191387/](https://www.linkedin.com/in/marcio-teles-63191387/)
+- LinkedIn: [https://www.linkedin.com/in/márcio-teles-63191387/](https://www.linkedin.com/in/márcio-teles-63191387/)
 - Linktree: [https://linktr.ee/marcioteles01](https://linktr.ee/marcioteles01)
 
 ---
