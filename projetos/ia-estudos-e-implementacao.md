@@ -61,3 +61,6 @@ Código em repositórios próprios no **GitHub** (privado para produto, público
 ---
 
 [⬅ Voltar ao portfólio](../README.md) · [Falar comigo](mailto:marcio@mtsinforj.com.br?subject=IA%20-%20estudos%20e%20implementa%C3%A7%C3%B5es)
+
+
+**Todos os projetos públicos do GitHub no card de IA do portfólio** (uma tela de cada um, com título e o que foi feito com IA): site/loja e painel MTS, anúncios em marketplaces, APPJUS, DRIVAH, visão computacional Axur, Cadastro de Clientes, Gerenciador de Projetos, SGC Flow, SISVISA 3.5 Kanban, Grid Clash Neon Duel, OpenAPI e o próprio portfólio. O trabalho é **Engenharia de IA aplicada** (AI Engineering): desenvolvimento assistido por IA generativa com humano no comando (*human-in-the-loop*), engenharia de prompts e de contexto, orquestração de agentes e automação inteligente; com modelo no produto, **integração de modelos e APIs de IA** e operação em **MLOps/LLMOps**.
