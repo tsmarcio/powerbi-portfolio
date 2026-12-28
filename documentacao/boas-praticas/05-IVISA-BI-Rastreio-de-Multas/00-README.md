@@ -14,4 +14,4 @@ Os status contemplados são entregue, ausente, mudou-se, desconhecido, não proc
 
 ## Limites e sigilo
 
-A atuação documentada, de julho de 2023 a fevereiro de 2025, foi no ecossistema SISVISA, com regras, correções, dados e suporte à operação, sem reivindicar autoria exclusiva de todos os componentes. Não há aqui link, captura, exportação, nome, documento, inscrição, endereço, número real de auto ou valor. Não há métricas próprias do BI nas fontes, e nenhuma é inventada.
+A atuação documentada, de dezembro de 2023 a dezembro de 2024, foi no ecossistema SISVISA, com regras, correções, dados e suporte à operação, sem reivindicar autoria exclusiva de todos os componentes. Não há aqui link, captura, exportação, nome, documento, inscrição, endereço, número real de auto ou valor. Não há métricas próprias do BI nas fontes, e nenhuma é inventada.

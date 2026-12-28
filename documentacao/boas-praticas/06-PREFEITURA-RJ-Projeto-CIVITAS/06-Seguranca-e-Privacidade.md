@@ -2,7 +2,7 @@
 
 ## Princípio geral
 
-Segurança e privacidade fazem parte do trabalho, e não são um anexo: no contexto de sustentação e integração de sistemas críticos de operação urbana no CIVITAS, ligado à Prefeitura do Rio, com atuação de Marcio Teles como Analista de Sistemas Sênior e ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento, de setembro de 2025 a fevereiro de 2026, em mais de quatro sistemas críticos, proteger informação e acesso é condição para o serviço ser confiável.
+Segurança e privacidade fazem parte do trabalho, e não são um anexo: no contexto de sustentação e integração de sistemas críticos de operação urbana no CIVITAS, ligado à Prefeitura do Rio, com atuação de Marcio Teles como Analista de Sistemas Sênior e ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento, de outubro de 2025 a março de 2026, em mais de quatro sistemas críticos, proteger informação e acesso é condição para o serviço ser confiável.
 
 ## Cuidados aplicados
 

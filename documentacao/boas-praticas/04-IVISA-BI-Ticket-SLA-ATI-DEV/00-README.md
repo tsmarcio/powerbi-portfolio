@@ -2,7 +2,7 @@
 
 ## Visão geral
 
-Este projeto documenta um painel em Power BI para acompanhar a fila de tickets e requerimentos da equipe ATI/DEV do IVISA-Rio, no contexto da Rio Saúde e do sistema SISVISA. Diferente de um painel executivo para a presidência, ele é ferramenta interna de quem corrige e evolui o sistema: mostra volume de casos, tipo de requerimento, status de resolução e concentração da fila, para decidir onde a correção rende mais. A atuação documentada, entre julho de 2023 e fevereiro de 2025, foi dupla: trabalho direto nos bugs que geravam ou travavam casos e criação deste BI.
+Este projeto documenta um painel em Power BI para acompanhar a fila de tickets e requerimentos da equipe ATI/DEV do IVISA-Rio, no contexto da Rio Saúde e do sistema SISVISA. Diferente de um painel executivo para a presidência, ele é ferramenta interna de quem corrige e evolui o sistema: mostra volume de casos, tipo de requerimento, status de resolução e concentração da fila, para decidir onde a correção rende mais. A atuação documentada, entre dezembro de 2023 e dezembro de 2024, foi dupla: trabalho direto nos bugs que geravam ou travavam casos e criação deste BI.
 
 ## Números agregados do recorte verificado
 

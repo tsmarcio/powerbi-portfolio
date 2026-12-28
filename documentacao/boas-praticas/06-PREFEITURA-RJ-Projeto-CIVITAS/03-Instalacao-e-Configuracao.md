@@ -2,7 +2,7 @@
 
 ## Ponto de partida
 
-Este documento trata da implantação e da configuração relacionadas a sustentação e integração de sistemas críticos de operação urbana no CIVITAS, ligado à Prefeitura do Rio, com atuação de Marcio Teles como Analista de Sistemas Sênior e ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento, de setembro de 2025 a fevereiro de 2026, em mais de quatro sistemas críticos. Nem todo projeto é um produto instalável: quando o ambiente já existe ou pertence a uma organização, o texto diz isso com clareza.
+Este documento trata da implantação e da configuração relacionadas a sustentação e integração de sistemas críticos de operação urbana no CIVITAS, ligado à Prefeitura do Rio, com atuação de Marcio Teles como Analista de Sistemas Sênior e ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento, de outubro de 2025 a março de 2026, em mais de quatro sistemas críticos. Nem todo projeto é um produto instalável: quando o ambiente já existe ou pertence a uma organização, o texto diz isso com clareza.
 
 ## Orientações
 

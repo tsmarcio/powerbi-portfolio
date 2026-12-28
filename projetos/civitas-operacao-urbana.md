@@ -2,7 +2,7 @@
 
 **Contexto:** projeto CIVITAS, ligado à Prefeitura do Rio, com sistemas críticos de operação urbana.
 **Minha atuação:** Analista de Sistemas Sênior e ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento.
-**Período:** set/2025 – fev/2026 (ENPRODES).
+**Período:** out/2025 – mar/2026 (ENPRODES).
 
 ## O problema
 

@@ -4,7 +4,7 @@
 
 **Autor do case:** Marcio Teles da Silva
 **Atuação:** Analista de Sistemas na Rio Saúde / IVISA-Rio — sustentação, análise de incidentes e correção de bugs do SISVISA 3.5
-**Período de atuação no IVISA-Rio:** julho de 2023 a fevereiro de 2025
+**Período de atuação no IVISA-Rio:** dezembro de 2023 a dezembro de 2024
 **Contexto institucional:** Rio Saúde / IVISA-Rio — Vigilância Sanitária do município do Rio de Janeiro
 **Tipo de entrega:** sustentação de sistema regulado em produção, com quadro Kanban de manutenção
 **Vitrine pública anonimizada:** https://github.com/tsmarcio/ivisa-sisvisa-3-5-kanban-correcao-bugs
@@ -17,7 +17,7 @@
 
 ## 1. Onde foi feito e para quem
 
-Durante minha atuação na **Rio Saúde / IVISA-Rio (jul/2023 a fev/2025)**, sustentei o **SISVISA 3.5**, sistema de licenciamento sanitário usado pela Vigilância Sanitária do Rio. Meu papel não foi desenvolver o sistema inteiro: foi manter um sistema regulado, crítico e em produção funcionando — lendo relatos reais do suporte, investigando a causa no banco de dados e nas regras de negócio, corrigindo dados e fluxos com script validado, apoiando a homologação e acompanhando a entrada em produção sem travar quem precisava da licença sanitária.
+Durante minha atuação na **Rio Saúde / IVISA-Rio (dez/2023 a dez/2024)**, sustentei o **SISVISA 3.5**, sistema de licenciamento sanitário usado pela Vigilância Sanitária do Rio. Meu papel não foi desenvolver o sistema inteiro: foi manter um sistema regulado, crítico e em produção funcionando — lendo relatos reais do suporte, investigando a causa no banco de dados e nas regras de negócio, corrigindo dados e fluxos com script validado, apoiando a homologação e acompanhando a entrada em produção sem travar quem precisava da licença sanitária.
 
 ## 2. A demanda
 

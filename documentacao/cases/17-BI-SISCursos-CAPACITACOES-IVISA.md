@@ -4,7 +4,7 @@
 
 **Autor do case:** Marcio Teles da Silva
 **Atuação:** Analista de Sistemas na Rio Saúde / IVISA-Rio — criação do BI e análise de dados das capacitações
-**Período de atuação no IVISA-Rio:** julho de 2023 a fevereiro de 2025
+**Período de atuação no IVISA-Rio:** dezembro de 2023 a dezembro de 2024
 **Recorte exibido na tela:** 09/01/2023 a 30/11/2023
 **Contexto institucional:** Rio Saúde / IVISA-Rio — Vigilância Sanitária do município do Rio de Janeiro
 **Tipo de entrega:** dashboard Power BI gerencial em uma tela, somente indicadores agregados
@@ -18,7 +18,7 @@
 
 ## 1. Onde foi feito e para quem
 
-Durante minha atuação na **Rio Saúde / IVISA-Rio (jul/2023 a fev/2025)**, no ecossistema do SISVISA e com apoio aos sistemas SigPROC e **SisCursos**, com Power BI e SQL Server no trabalho de dados. Fiz esse BI e a análise de dados dos cursos e demais capacitações disponibilizados pelo IVISA-RJ. A tela mostra o recorte de **janeiro a novembro de 2023**; não afirmo data exata de construção além desse contexto.
+Durante minha atuação na **Rio Saúde / IVISA-Rio (dez/2023 a dez/2024)**, no ecossistema do SISVISA e com apoio aos sistemas SigPROC e **SisCursos**, com Power BI e SQL Server no trabalho de dados. Fiz esse BI e a análise de dados dos cursos e demais capacitações disponibilizados pelo IVISA-RJ. A tela mostra o recorte de **janeiro a novembro de 2023**; não afirmo data exata de construção além desse contexto.
 
 O público do painel é a gestão e as coordenações responsáveis pelas capacitações: quem planeja a oferta seguinte, presta contas do alcance da formação e decide onde ajustar vagas, divulgação, formato e público.
 

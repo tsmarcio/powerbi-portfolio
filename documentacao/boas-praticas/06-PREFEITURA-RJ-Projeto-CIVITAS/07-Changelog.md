@@ -2,15 +2,15 @@
 
 ## Sobre este registro
 
-Este changelog registra os marcos públicos e sustentados de sustentação e integração de sistemas críticos de operação urbana no CIVITAS, ligado à Prefeitura do Rio, com atuação de Marcio Teles como Analista de Sistemas Sênior e ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento, de setembro de 2025 a fevereiro de 2026, em mais de quatro sistemas críticos. Ele não é um histórico interno de versões: onde a fonte não traz data ou versão, o marco é descrito sem cronologia inventada.
+Este changelog registra os marcos públicos e sustentados de sustentação e integração de sistemas críticos de operação urbana no CIVITAS, ligado à Prefeitura do Rio, com atuação de Marcio Teles como Analista de Sistemas Sênior e ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento, de outubro de 2025 a março de 2026, em mais de quatro sistemas críticos. Ele não é um histórico interno de versões: onde a fonte não traz data ou versão, o marco é descrito sem cronologia inventada.
 
 ## Marcos registrados
 
-- Setembro de 2025: início da atuação de Marcio Teles na ENPRODES/CIVITAS, Prefeitura do Rio, como Analista de Sistemas Sênior e ponto focal técnico em mais de quatro sistemas críticos.
+- Outubro de 2025: início da atuação de Marcio Teles na ENPRODES/CIVITAS, Prefeitura do Rio, como Analista de Sistemas Sênior e ponto focal técnico em mais de quatro sistemas críticos.
 - Período do projeto: manipulação, implementação e configuração de SENTRY e HxGN dC3/VMS, com participação na reorganização de VMS, SENTRY e storage.
 - Período do projeto: acompanhamento da operação com monitoramento em Zabbix e Grafana e produção de KPIs, relatórios e dashboards em Power BI com DAX e Power Query.
 - Período do projeto: acompanhamento organizacional e planejamento no Miro e dimensionamento de capacidade do dC3/VMS em planilhas internas, mantidos como materiais restritos.
-- Fevereiro de 2026: encerramento do período de atuação registrado, com redução aproximada de 95% no tempo de indisponibilidade operacional reportado no projeto.
+- Março de 2026: encerramento do período de atuação registrado, com redução aproximada de 95% no tempo de indisponibilidade operacional reportado no projeto.
 - Esta documentação registra apenas marcos públicos e agregados; mudanças internas de configuração, versões de plataforma e datas de intervenções específicas pertencem ao âmbito restrito da operação e não são listadas.
 
 ## Limites

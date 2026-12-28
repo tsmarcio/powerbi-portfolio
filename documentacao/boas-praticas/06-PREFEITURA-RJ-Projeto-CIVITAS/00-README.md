@@ -2,7 +2,7 @@
 
 ## O que é
 
-Este documento apresenta sustentação e integração de sistemas críticos de operação urbana no CIVITAS, ligado à Prefeitura do Rio, com atuação de Marcio Teles como Analista de Sistemas Sênior e ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento, de setembro de 2025 a fevereiro de 2026, em mais de quatro sistemas críticos. O objetivo é manter a operação urbana disponível e visível: plataformas SENTRY e HxGN dC3/VMS manipuladas, implementadas e configuradas; storage e rede tratados como parte do sistema; monitoramento com Zabbix e Grafana; e KPIs, relatórios e dashboards em Power BI para decidir pela evidência, e não pelo relato isolado.
+Este documento apresenta sustentação e integração de sistemas críticos de operação urbana no CIVITAS, ligado à Prefeitura do Rio, com atuação de Marcio Teles como Analista de Sistemas Sênior e ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento, de outubro de 2025 a março de 2026, em mais de quatro sistemas críticos. O objetivo é manter a operação urbana disponível e visível: plataformas SENTRY e HxGN dC3/VMS manipuladas, implementadas e configuradas; storage e rede tratados como parte do sistema; monitoramento com Zabbix e Grafana; e KPIs, relatórios e dashboards em Power BI para decidir pela evidência, e não pelo relato isolado.
 
 ## Para quem
 

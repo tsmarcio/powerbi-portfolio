@@ -9,7 +9,7 @@ Analista de Sistemas Sênior — sustentação, integração, dados e infraestru
 |---|---|
 | **Projeto** | CIVITAS — sistemas de operação urbana |
 | **Organização** | ENPRODES / CIVITAS, Prefeitura do Rio |
-| **Período** | Setembro de 2025 a fevereiro de 2026 |
+| **Período** | Outubro de 2025 a março de 2026 |
 | **Função exercida** | Analista de Sistemas Sênior e ponto focal técnico |
 | **Escopo** | 4+ sistemas críticos integrados |
 | **Frentes principais** | SENTRY; HxGN dC3/VMS; storage e rede; monitoramento; KPIs e dashboards em Power BI; acompanhamento organizacional e planejamento no Miro |
@@ -23,7 +23,7 @@ Analista de Sistemas Sênior — sustentação, integração, dados e infraestru
 
 ## 1. Onde foi feito e para quem
 
-O trabalho foi realizado no **CIVITAS**, projeto ligado à **Prefeitura do Rio**, no período de **setembro de 2025 a fevereiro de 2026**, por meio da **ENPRODES**.
+O trabalho foi realizado no **CIVITAS**, projeto ligado à **Prefeitura do Rio**, no período de **outubro de 2025 a março de 2026**, por meio da **ENPRODES**.
 
 A atuação foi direcionada a uma operação urbana sustentada por sistemas críticos e interdependentes. Nesse ambiente, o “cliente” do trabalho técnico não é uma pessoa isolada: são, ao mesmo tempo, a gestão que precisa decidir, as equipes que operam os sistemas no dia a dia, o suporte que recebe e trata ocorrências, os fornecedores responsáveis por produtos e customizações e o desenvolvimento que corrige e evolui as soluções.
 
@@ -227,7 +227,7 @@ A tabela abaixo reúne **somente os indicadores sustentados pelas fontes do case
 |---|---|---|
 | Sistemas críticos sob atuação como ponto focal | **4+ sistemas** | Escopo de sustentação e integração conduzido entre cliente, fornecedores, suporte e desenvolvimento |
 | Tempo de indisponibilidade operacional | **Redução aproximada de 95%** no período do projeto, conforme reportado nos registros do projeto | Resultado central do case, associado às melhorias em VMS, SENTRY e storage e ao acompanhamento por indicadores |
-| Período de atuação | **Set/2025 – fev/2026** | Janela em que o trabalho foi exercido na ENPRODES/CIVITAS, Prefeitura do Rio |
+| Período de atuação | **Out/2025 – mar/2026** | Janela em que o trabalho foi exercido na ENPRODES/CIVITAS, Prefeitura do Rio |
 | Acompanhamento operacional | KPIs, relatórios e dashboards em **Power BI** (DAX e Power Query) | Instrumento de leitura de disponibilidade e de apoio a decisões técnicas; valores internos não expostos |
 | Monitoramento da operação | **Zabbix e Grafana** (contexto de currículo e de sustentação) | Detecção e histórico para investigação de incidentes; telas e parâmetros internos não expostos |
 | Planejamento e dimensionamento | Quadros no **Miro** e planilhas de dimensionamento **dC3/VMS** | Materiais internos de acesso restrito; conteúdo e valores não expostos |
@@ -320,11 +320,11 @@ As pendências abaixo dizem respeito à **apresentação pública do case**, e n
 
 ### 13.1 Versão de 30 segundos
 
-> “No CIVITAS, da Prefeitura do Rio, entre setembro de 2025 e fevereiro de 2026, atuei como ponto focal técnico em mais de quatro sistemas críticos de operação urbana, entre cliente, fornecedores, suporte e desenvolvimento. Trabalhei com manipulação, implementação e configuração de SENTRY e HxGN dC3/VMS, reorganização de storage, monitoramento e KPIs em Power BI, com planejamento no Miro. O resultado reportado no projeto foi uma redução aproximada de 95% no tempo de indisponibilidade operacional.”
+> “No CIVITAS, da Prefeitura do Rio, entre outubro de 2025 e março de 2026, atuei como ponto focal técnico em mais de quatro sistemas críticos de operação urbana, entre cliente, fornecedores, suporte e desenvolvimento. Trabalhei com manipulação, implementação e configuração de SENTRY e HxGN dC3/VMS, reorganização de storage, monitoramento e KPIs em Power BI, com planejamento no Miro. O resultado reportado no projeto foi uma redução aproximada de 95% no tempo de indisponibilidade operacional.”
 
 ### 13.2 Ordem sugerida de apresentação
 
-1. **Contexto:** operação urbana crítica, ENPRODES/CIVITAS, Prefeitura do Rio, set/2025–fev/2026.
+1. **Contexto:** operação urbana crítica, ENPRODES/CIVITAS, Prefeitura do Rio, out/2025–mar/2026.
 2. **Problema:** indisponibilidade com impacto direto, múltiplos sistemas e partes, necessidade de enxergar a operação.
 3. **Papel:** ponto focal técnico em 4+ sistemas críticos.
 4. **Frentes:** SENTRY e HxGN dC3/VMS; storage e rede; monitoramento Zabbix/Grafana; Power BI/KPIs; Miro e dimensionamento.
@@ -358,7 +358,7 @@ As pendências abaixo dizem respeito à **apresentação pública do case**, e n
 
 ## Fontes deste documento
 
-- Currículo e registros profissionais de Marcio Teles da Silva, conforme consolidados em sua memória de trabalho (`~/MEMORY.md`): ENPRODES/CIVITAS, Prefeitura do Rio, set/2025–fev/2026; ponto focal técnico em 4+ sistemas críticos; redução aproximada de 95% no tempo de indisponibilidade operacional reportada no projeto; boards do Miro e planilhas de dimensionamento DC3/VMS como materiais privados/internos.
+- Currículo e registros profissionais de Marcio Teles da Silva, conforme consolidados em sua memória de trabalho (`~/MEMORY.md`): ENPRODES/CIVITAS, Prefeitura do Rio, out/2025–mar/2026; ponto focal técnico em 4+ sistemas críticos; redução aproximada de 95% no tempo de indisponibilidade operacional reportada no projeto; boards do Miro e planilhas de dimensionamento DC3/VMS como materiais privados/internos.
 - Portfólio local de Marcio (`~/workspace/powerbi-portfolio/powerbi-portfolio/`), incluindo `README.md`, `index.html` e `projetos/civitas-operacao-urbana.md`: SENTRY e HxGN dC3/VMS com manipulação, implementação e configuração; storage e rede (capacidade, retenção e disponibilidade); monitoramento com Zabbix e Grafana; relatórios, dashboards e KPIs em Power BI com DAX e Power Query; Miro para acompanhamento organizacional e planejamento, com acesso restrito; certificação HxGN dC3 Video System Administrator.
 
 ---

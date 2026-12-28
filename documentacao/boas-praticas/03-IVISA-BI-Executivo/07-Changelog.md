@@ -2,7 +2,7 @@
 
 ## Como ler este histórico
 
-Este changelog registra apenas marcos sustentados pelas fontes do case, sem inventar versão, data de publicação do painel ou sequência de releases. O período de atuação documentado no SISVISA vai de julho de 2023 a fevereiro de 2025; os agregados verificados do painel alcançam 2024. Datas de indicadores são períodos de referência dos dados, não datas de lançamento de funcionalidade.
+Este changelog registra apenas marcos sustentados pelas fontes do case, sem inventar versão, data de publicação do painel ou sequência de releases. O período de atuação documentado no SISVISA vai de dezembro de 2023 a dezembro de 2024; os agregados verificados do painel alcançam 2024. Datas de indicadores são períodos de referência dos dados, não datas de lançamento de funcionalidade.
 
 ## Marcos conhecidos
 

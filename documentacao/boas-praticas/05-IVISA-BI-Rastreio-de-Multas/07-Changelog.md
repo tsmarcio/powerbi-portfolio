@@ -2,7 +2,7 @@
 
 ## Critério deste histórico
 
-Este changelog registra apenas marcos sustentados pelas fontes, sem inventar versão, data de lançamento, volume, taxa de entrega ou sequência de releases. O período de atuação documentado no ecossistema SISVISA do IVISA-Rio vai de julho de 2023 a fevereiro de 2025. Status, buscas e colunas citados descrevem o desenho conhecido da consulta, não uma data de entrega de cada item.
+Este changelog registra apenas marcos sustentados pelas fontes, sem inventar versão, data de lançamento, volume, taxa de entrega ou sequência de releases. O período de atuação documentado no ecossistema SISVISA do IVISA-Rio vai de dezembro de 2023 a dezembro de 2024. Status, buscas e colunas citados descrevem o desenho conhecido da consulta, não uma data de entrega de cada item.
 
 ## Marcos conhecidos
 

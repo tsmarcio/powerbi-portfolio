@@ -7,7 +7,7 @@
 **Área:** Power BI, dados, sustentação de sistemas e correção de bugs
 **Contexto:** IVISA-Rio · Rio Saúde · Vigilância Sanitária · equipe ATI/DEV
 **Sistema de contexto:** SISVISA
-**Período de atuação no IVISA-Rio:** julho de 2023 a fevereiro de 2025
+**Período de atuação no IVISA-Rio:** dezembro de 2023 a dezembro de 2024
 **Documento gerado em:** 27 de dezembro de 2026
 
 > **Resumo em uma frase:** Marcio trabalhou diretamente nos bugs e na criação de um BI em Power BI que transformou a fila de tickets e requerimentos da equipe ATI/DEV do IVISA em indicadores de volume, tipo, status e resolução, permitindo enxergar onde os casos se concentram, onde a fila trava e quais correções devem ser priorizadas.
@@ -37,7 +37,7 @@
 
 ## 1. Onde foi feito e para quem
 
-Este case foi desenvolvido no contexto do **IVISA-Rio** (Instituto de Vigilância Sanitária do Rio de Janeiro), dentro da estrutura da **Rio Saúde**, durante a atuação de Marcio como Analista de Sistemas no **SISVISA**, o sistema que sustenta processos de Vigilância Sanitária do município, entre **julho de 2023 e fevereiro de 2025**.
+Este case foi desenvolvido no contexto do **IVISA-Rio** (Instituto de Vigilância Sanitária do Rio de Janeiro), dentro da estrutura da **Rio Saúde**, durante a atuação de Marcio como Analista de Sistemas no **SISVISA**, o sistema que sustenta processos de Vigilância Sanitária do município, entre **dezembro de 2023 e dezembro de 2024**.
 
 O público direto do BI é a **equipe ATI/DEV** — a equipe de tecnologia e desenvolvimento que recebe, analisa e resolve os casos gerados pelo uso do sistema e pelos fluxos de licenciamento sanitário. É uma ferramenta de trabalho interno, feita para quem corrige e evolui o sistema, e não um painel público para o cidadão ou para o contribuinte.
 

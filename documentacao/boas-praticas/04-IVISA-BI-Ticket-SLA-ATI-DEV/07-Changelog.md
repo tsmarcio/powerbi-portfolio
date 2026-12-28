@@ -2,7 +2,7 @@
 
 ## Critério deste histórico
 
-Este changelog registra somente marcos sustentados pelas fontes, sem inventar versão, data de lançamento, sprint ou sequência de entregas. O período de atuação documentado no IVISA-Rio vai de julho de 2023 a fevereiro de 2025. Os números citados pertencem ao recorte agregado verificado do painel e não devem ser lidos como data de publicação de funcionalidade.
+Este changelog registra somente marcos sustentados pelas fontes, sem inventar versão, data de lançamento, sprint ou sequência de entregas. O período de atuação documentado no IVISA-Rio vai de dezembro de 2023 a dezembro de 2024. Os números citados pertencem ao recorte agregado verificado do painel e não devem ser lidos como data de publicação de funcionalidade.
 
 ## Marcos conhecidos
 

@@ -2,7 +2,7 @@
 
 **Contexto:** SISVISA, sistema da Vigilância Sanitária do Rio (IVISA-Rio / Rio Saúde).
 **Minha atuação:** Analista de Sistemas e Desenvolvedor Full Stack.
-**Período:** jul/2023 – fev/2025.
+**Período:** dez/2023 – dez/2024.
 
 ## O problema
 

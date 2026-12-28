@@ -11,7 +11,7 @@ Contato profissional: marcio@mtsinforj.com.br
 | **Case** | BI Executivo de Licenciamento Sanitário, Multas e Arrecadação — Painel Presidência |
 | **Contexto** | IVISA-Rio / Rio Saúde — Vigilância Sanitária do Rio de Janeiro |
 | **Sistema de origem** | SISVISA, com cruzamento e divergências em relação à base SINAE |
-| **Período de atuação de Marcio** | Julho de 2023 a fevereiro de 2025 |
+| **Período de atuação de Marcio** | Dezembro de 2023 a dezembro de 2024 |
 | **Atuação** | SISVISA em C#/.NET, SQL Server, regras de negócio e dados por trás dos indicadores |
 | **Formato do painel** | Power BI, com 4 páginas de análise |
 | **Temas do painel** | Licenciamento sanitário, multas, arrecadação LSF e divergências SINAE × SISVISA |
@@ -44,7 +44,7 @@ Contato profissional: marcio@mtsinforj.com.br
 
 O Painel Presidência é um BI executivo do **IVISA-Rio**, no contexto da **Rio Saúde**, voltado à gestão da **Vigilância Sanitária do município do Rio de Janeiro**. Como o próprio nome indica, o público principal é a **presidência e a alta gestão**: quem precisa enxergar, em poucos minutos, o tamanho da regularização sanitária da cidade, onde a fiscalização precisa agir e como a arrecadação está evoluindo.
 
-Por trás do painel está o **SISVISA**, o sistema que sustenta a operação de vigilância sanitária — licenciamento, multas e os dados que alimentam os indicadores. Foi nesse sistema, e nas regras e dados que ele produz, que Marcio atuou entre **julho de 2023 e fevereiro de 2025**, como Analista de Sistemas na Rio Saúde / IVISA-Rio.
+Por trás do painel está o **SISVISA**, o sistema que sustenta a operação de vigilância sanitária — licenciamento, multas e os dados que alimentam os indicadores. Foi nesse sistema, e nas regras e dados que ele produz, que Marcio atuou entre **dezembro de 2023 e dezembro de 2024**, como Analista de Sistemas na Rio Saúde / IVISA-Rio.
 
 Em resumo, são três camadas de público e de uso:
 
@@ -84,7 +84,7 @@ A vigilância sanitária de uma cidade do porte do Rio lida com **centenas de mi
 
 ## 4. Atuação de Marcio Teles da Silva
 
-Marcio atuou na **Rio Saúde / IVISA-Rio de julho de 2023 a fevereiro de 2025**, no **SISVISA**, com desenvolvimento em **C#/.NET** e **SQL Server**. No contexto deste case, a atuação dele se concentra em três frentes que sustentam o painel:
+Marcio atuou na **Rio Saúde / IVISA-Rio de dezembro de 2023 a dezembro de 2024**, no **SISVISA**, com desenvolvimento em **C#/.NET** e **SQL Server**. No contexto deste case, a atuação dele se concentra em três frentes que sustentam o painel:
 
 ### 4.1. O sistema por trás do BI
 
@@ -395,7 +395,7 @@ Essa frase não é uma limitação da apresentação — é uma demonstração p
 
 Documentação construída somente a partir das fontes abaixo e dos agregados verificados nelas registrados. Nenhuma fonte com dado identificável foi reproduzida.
 
-- Portfólio público de Marcio Teles da Silva — página principal (`index.html`) e `README.md` do repositório do portfólio: descrição do case, atuação no SISVISA em C#/.NET e SQL Server, período na Rio Saúde / IVISA-Rio (jul/2023–fev/2025), indicadores agregados em destaque e a política de publicar somente agregados, sem print nem link das tabelas de detalhe.
+- Portfólio público de Marcio Teles da Silva — página principal (`index.html`) e `README.md` do repositório do portfólio: descrição do case, atuação no SISVISA em C#/.NET e SQL Server, período na Rio Saúde / IVISA-Rio (dez/2023–dez/2024), indicadores agregados em destaque e a política de publicar somente agregados, sem print nem link das tabelas de detalhe.
 - Memória de trabalho do portfólio (`MEMORY.md`): registro de que os BI do IVISA contêm tabelas com registros identificáveis de terceiros, de que os gráficos públicos são recriados só com agregados, da remoção dos links antigos que expunham esses dados e da pendência de restringir o compartilhamento das fontes originais.
 
 ---

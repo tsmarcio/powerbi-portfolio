@@ -2,7 +2,7 @@
 
 ## Critério de qualidade
 
-Qualidade, aqui, é o trabalho funcionar no uso real de gestão do projeto, equipes de operação, suporte, fornecedores e desenvolvimento, e não apenas parecer pronto. Os pontos abaixo descrevem as conferências ligadas a sustentação e integração de sistemas críticos de operação urbana no CIVITAS, ligado à Prefeitura do Rio, com atuação de Marcio Teles como Analista de Sistemas Sênior e ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento, de setembro de 2025 a fevereiro de 2026, em mais de quatro sistemas críticos.
+Qualidade, aqui, é o trabalho funcionar no uso real de gestão do projeto, equipes de operação, suporte, fornecedores e desenvolvimento, e não apenas parecer pronto. Os pontos abaixo descrevem as conferências ligadas a sustentação e integração de sistemas críticos de operação urbana no CIVITAS, ligado à Prefeitura do Rio, com atuação de Marcio Teles como Analista de Sistemas Sênior e ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento, de outubro de 2025 a março de 2026, em mais de quatro sistemas críticos.
 
 ## Conferências e validações
 

@@ -4,7 +4,7 @@
 
 **Autor do case:** Marcio Teles da Silva  
 **Atuação:** Analista de Sistemas e Desenvolvedor Full Stack no ecossistema SISVISA/IVISA  
-**Período de atuação no IVISA-Rio:** julho de 2023 a fevereiro de 2025  
+**Período de atuação no IVISA-Rio:** dezembro de 2023 a dezembro de 2024  
 **Contexto institucional:** Rio Saúde / IVISA-Rio — Vigilância Sanitária do município do Rio de Janeiro  
 **Tipo de entrega:** tela operacional de consulta em Power BI, linha a linha  
 **Contato profissional:** marcio@mtsinforj.com.br
@@ -42,7 +42,7 @@
 
 ## 1. Onde foi feito e para quem
 
-Este case pertence ao período em que atuei no **IVISA-Rio**, por meio da **Rio Saúde**, no ecossistema do **SISVISA** — o sistema que apoia os processos da Vigilância Sanitária do Rio de Janeiro. Minha atuação nesse ambiente ocorreu de **julho de 2023 a fevereiro de 2025**, como Analista de Sistemas e Desenvolvedor Full Stack.
+Este case pertence ao período em que atuei no **IVISA-Rio**, por meio da **Rio Saúde**, no ecossistema do **SISVISA** — o sistema que apoia os processos da Vigilância Sanitária do Rio de Janeiro. Minha atuação nesse ambiente ocorreu de **dezembro de 2023 a dezembro de 2024**, como Analista de Sistemas e Desenvolvedor Full Stack.
 
 O BI de Rastreio Postal atende, conceitualmente, às equipes que precisam responder perguntas operacionais sobre notificações de **multas e autos de infração**, como:
 
@@ -125,7 +125,7 @@ Para não transformar documentação em chute técnico, esta seção separa o qu
 | Camada | Tecnologia / elemento | Base da afirmação |
 |---|---|---|
 | Consulta operacional | **Power BI** | O case é apresentado no portfólio como BI de Rastreio Postal de Multas e Autos de Infração — AR Digital. |
-| Sistema de origem / ecossistema | **SISVISA / IVISA-Rio** | Atuação registrada no sistema da Vigilância Sanitária do Rio, no período de jul/2023 a fev/2025. |
+| Sistema de origem / ecossistema | **SISVISA / IVISA-Rio** | Atuação registrada no sistema da Vigilância Sanitária do Rio, no período de dez/2023 a dez/2024. |
 | Desenvolvimento do ecossistema | **C#, ASP.NET Core, .NET 6/7 e APIs REST** | Stack registrada no case SISVISA do portfólio local. |
 | Dados do ecossistema | **SQL Server** | Banco utilizado para análise de erros, validação de regras e apoio aos indicadores no ambiente SISVISA. |
 | Processo externo refletido na consulta | **Envio postal com AR digital e status dos Correios** | Finalidade e fluxo descritos no portfólio: auto emitido → AR digital → status Correios → gestão. |
@@ -452,7 +452,7 @@ Esses limites não enfraquecem o case. Eles delimitam o que pode ser dito com re
 
 Use a fórmula curta:
 
-> **BI de Rastreio Postal de Multas e Autos de Infração — AR Digital (IVISA-Rio).** Consulta operacional linha a linha para acompanhar envio/entrega postal de notificações, status dos Correios, vencimento e receita, com busca por número do auto, inscrição estadual/municipal, documento, ano e destinatário. Atuação no ecossistema SISVISA/IVISA, com análise de regras, correções e suporte à operação (jul/2023–fev/2025). Por conter registros individuais de terceiros, não publico link nem print da tabela; apresento o fluxo e o funcionamento em conversa.
+> **BI de Rastreio Postal de Multas e Autos de Infração — AR Digital (IVISA-Rio).** Consulta operacional linha a linha para acompanhar envio/entrega postal de notificações, status dos Correios, vencimento e receita, com busca por número do auto, inscrição estadual/municipal, documento, ano e destinatário. Atuação no ecossistema SISVISA/IVISA, com análise de regras, correções e suporte à operação (dez/2023–dez/2024). Por conter registros individuais de terceiros, não publico link nem print da tabela; apresento o fluxo e o funcionamento em conversa.
 
 Acompanhe com o fluxo visual:
 
@@ -497,7 +497,7 @@ Roteiro sugerido, sem abrir a tela real:
 |---|---|
 | **Nome** | BI de Rastreio Postal de Multas e Autos de Infração — AR Digital |
 | **Onde** | IVISA-Rio / Rio Saúde, ecossistema SISVISA |
-| **Período de atuação** | Julho de 2023 a fevereiro de 2025 |
+| **Período de atuação** | Dezembro de 2023 a dezembro de 2024 |
 | **Usuário principal** | Operação que consulta notificação, entrega, prazo e receita de casos individuais |
 | **Finalidade** | Acompanhar envio/entrega postal de multas e autos, status Correios, vencimento e receita |
 | **Buscas** | Número do auto, inscrição estadual, inscrição municipal, documento, ano e destinatário |
