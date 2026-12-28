@@ -254,7 +254,7 @@ Ponto focal em 4+ sistemas críticos de operação urbana, SENTRY, HxGN dC3/VMS,
 ### 3. Rio Saúde / IVISA-Rio — Analista de Sistemas · SISVISA (dez/2023 – dez/2024)
 Full stack C#/.NET, APIs REST, SQL Server, backlog, incidentes, os BI Executivo, Tickets ATI DEV e Rastreio de Multas/AR da Vigilância Sanitária e a criação do BI SisCursos de capacitações, participação e certificação.
 
-### 4. Vivo Rio — Analista de TI / Suporte a Sistemas (mar/2023 – jun/2023)
+### 4. Vivo Rio — Analista de TI / Suporte a Sistemas (mar/2023 – dez/2023)
 Casa de espetáculos no Aterro do Flamengo: suporte N2/N3 ao COLIBRI (caixa, vendas, fechamento e relatórios) e ao OMIE (financeiro e fluxo de caixa), com diagnóstico de hardware, software e redes.
 
 ---
