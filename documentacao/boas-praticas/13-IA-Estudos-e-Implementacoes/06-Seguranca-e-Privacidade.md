@@ -6,7 +6,7 @@ Nenhum dado pessoal, credencial ou dado de cliente aparece em documento público
 
 ## Estudos sem exposição
 
-Histórico, contrato e registros acadêmicos são comprovações privadas. Na PUC-Rio, Ciência de Dados e Analytics, o que se afirma publicamente é o estado: disciplinas aprovadas nomeadas, outras pendentes e pós-graduação não concluída. No IFRJ: pós-graduação em IA Aplicada a Dados Corporativos em andamento. ADS pela UNESA e especialização pela FAAL são citadas como formação, sem documento pessoal em vitrine. Quem precisar comprovar, pede em processo legítimo e recebe a comprovação diretamente.
+Histórico, contrato e registro de inscrição são comprovações privadas. Na PUC-Rio, Ciência de Dados e Analytics, o que se afirma publicamente é o estado: disciplinas aprovadas nomeadas, outras pendentes e pós-graduação não concluída. No IFRJ, IA Aplicada a Dados Corporativos é registrada como inscrição realizada, ainda não cursando, sem publicar documento do processo. ADS pela UNESA e especialização pela FAAL são citadas como formação, sem documento pessoal em vitrine. Quem precisar comprovar, pede em processo legítimo e recebe a comprovação diretamente.
 
 ## Implementações sob controle
 

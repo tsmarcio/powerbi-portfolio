@@ -2,7 +2,7 @@
 
 ## Como ler este registro
 
-Este changelog registra marcos conhecidos e o estado atual, sem inventar número de versão nem data onde a fonte não traz data. Estudo e implementação aparecem com o estado exato de cada item, para ninguém ler em andamento como concluído nem pendência como aprovação.
+Este changelog registra marcos conhecidos e o estado atual, sem inventar número de versão nem data onde a fonte não traz data. Estudo e implementação aparecem com o estado exato de cada item, para ninguém ler inscrição como matrícula nem pendência como aprovação.
 
 ## Base de formação
 
@@ -10,7 +10,7 @@ A trajetória de estudos se apoia na graduação em Análise e Desenvolvimento d
 
 ## Estado atual dos estudos
 
-Na PUC-Rio, estão aprovadas disciplinas de Machine Learning, analytics descritivo e preditivo, Advanced Analytics, Banco de Dados, Data Warehouse e Data Lake, Gestão e Governança de Dados e projetos/MVP de Machine Learning, analytics e engenharia de dados. Outras disciplinas seguem pendentes ou matriculadas, e a pós-graduação não está concluída. No IFRJ, a pós-graduação em IA Aplicada a Dados Corporativos está em andamento. Esses dois estados só mudam quando o fato mudar e for conferido na fonte.
+Na PUC-Rio, estão aprovadas disciplinas de Machine Learning, analytics descritivo e preditivo, Advanced Analytics, Banco de Dados, Data Warehouse e Data Lake, Gestão e Governança de Dados e projetos/MVP de Machine Learning, analytics e engenharia de dados. Outras disciplinas seguem pendentes ou matriculadas, e a pós-graduação não está concluída. No IFRJ, IA Aplicada a Dados Corporativos consta como inscrição realizada em processo seletivo, ainda não cursando. Esses dois estados só mudam quando o fato mudar e for conferido na fonte.
 
 ## Marcos de implementação
 
@@ -18,8 +18,4 @@ O desafio público de visão computacional em Python com APIs de IA ficou aberto
 
 ## Pendências registradas
 
-Concluir as disciplinas pendentes da PUC-Rio, concluir a pós-graduação do IFRJ, validar em uso real o que ainda só foi testado em simulação e decidir sobre IA de imagem de verdade nos carrosséis do site seguem como pendências honestas, não como entregas.
-
-## Atualização de dezembro de 2026 — seção de IA do portfólio
-
-A seção de IA do portfólio foi refeita com texto técnico de método, uso de IA e arquitetura/infraestrutura e galeria de telas dos sistemas e sites criados ou evoluídos com IA (MTS, painel, anúncios, APPJUS, e-commerce de TI e SmartLuz), alinhada a este documento, à página de IA do GitHub e à documentação do sistema 07.
+Concluir as disciplinas pendentes da PUC-Rio, acompanhar o processo do IFRJ, validar em uso real o que ainda só foi testado em simulação e decidir sobre IA de imagem de verdade nos carrosséis do site seguem como pendências honestas, não como entregas.

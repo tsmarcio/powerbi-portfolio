@@ -8,7 +8,7 @@ Mostrar, sem inflar nada, fundamento e entrega em dados e inteligência artifici
 
 1. PUC-Rio, Ciência de Dados e Analytics: listar somente as disciplinas aprovadas como aprovadas, entre elas Machine Learning, analytics descritivo e preditivo, Advanced Analytics, Banco de Dados, Data Warehouse e Data Lake, Gestão e Governança de Dados e os projetos/MVP de Machine Learning, analytics e engenharia de dados.
 2. Registrar que há disciplinas pendentes ou matriculadas na PUC-Rio e que a pós-graduação não está concluída. Nenhum texto, bio ou case pode transformar pendência em aprovação.
-3. IFRJ, IA Aplicada a Dados Corporativos: pós-graduação em andamento. Não é título obtido nem curso concluído.
+3. IFRJ, IA Aplicada a Dados Corporativos: registrar internamente como inscrição realizada em processo seletivo, ainda não cursando. Não é matrícula, não é curso iniciado e não é título obtido.
 4. Graduação em Análise e Desenvolvimento de Sistemas pela UNESA como base de desenvolvimento.
 5. Especialização em Ciência de Dados e Big Data pela FAAL como formação complementar.
 6. Cursos e certificações citados apenas no que são: planejamento de projeto de IA generativa, administração de sistema de vídeo, método ágil e fundamentos de gestão de projetos.
@@ -20,4 +20,4 @@ A visão computacional em Python com APIs de IA deve permanecer em código públ
 
 ## Requisito de honestidade permanente
 
-Cada item carrega seu estado real: aprovado, pendente, em andamento, testado, publicado ou aguardando validação. Atualizar o estado quando o fato mudar é parte do requisito, não favor.
+Cada item carrega seu estado real: aprovado, pendente, inscrito, testado, publicado ou aguardando validação. Atualizar o estado quando o fato mudar é parte do requisito, não favor.
