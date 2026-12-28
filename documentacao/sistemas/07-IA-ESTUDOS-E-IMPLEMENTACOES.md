@@ -111,6 +111,9 @@ O portfólio e esta documentação são implementações do método. Em dezembro
 
 O portfólio traz, ao lado do case Vivo Rio, um card dedicado aos **projetos de IA**, com as telas de cada projeto (site/loja MTS, painel de gestão, guia de anúncios em marketplaces e APPJUS) e o detalhamento do que foi feito em cada um — incluindo DRIVAH, visão computacional, portfólio/Linktree e documentação —, o que é usado de IA, a base de estudos da PUC-Rio e a arquitetura/infraestrutura de produção.
 
+### Como esse trabalho se chama na matéria de IA
+**Engenharia de IA aplicada** (AI Engineering): desenvolvimento assistido por IA generativa com humano no comando (*human-in-the-loop*), engenharia de prompts e de contexto, orquestração de agentes e automação inteligente, sobre a base de Machine Learning, analytics e engenharia de dados dos estudos na PUC-Rio. Quando o modelo entra no produto — visão computacional via API — é **integração de modelos e APIs de IA**; a operação disso em produção é o campo de **MLOps/LLMOps**. No card do portfólio, cada projeto tem uma única tela, com título e o que foi feito a mais usando IA na legenda.
+
 ## 5. Método de trabalho com IA
 
 1. **Direção e regras de Marcio.** Problema, preço, cálculo, padrão visual e palavra final são dele; a IA formula, confronta cenários, executa e documenta. A decisão não é delegada.

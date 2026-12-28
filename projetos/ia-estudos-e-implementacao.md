@@ -39,6 +39,9 @@ Dashboards Power BI, modelagem, ETL e indicadores operacionais (cases [CIVITAS](
 ### DRIVAH, anúncios, portfólio e documentação
 Também criados ou evoluídos com IA supervisionada: **DRIVAH** (motorista particular com mapa, verificação do motorista e pagamento online), **guia de anúncios em marketplaces** integrado ao painel da MTS, **cupons/orçamentos** com baixa de estoque controlada, **portfólio e Linktree** para recrutadores e a **documentação técnica completa** de cada sistema e case. As telas de cada projeto estão no card de projetos de IA do portfólio, ao lado do case Vivo Rio.
 
+### Como esse trabalho se chama na matéria de IA
+**Engenharia de IA aplicada** (AI Engineering): desenvolvimento assistido por IA generativa com humano no comando (*human-in-the-loop*), engenharia de prompts e de contexto, orquestração de agentes e automação inteligente, sobre a base de Machine Learning, analytics e engenharia de dados dos estudos na PUC-Rio. Quando o modelo entra no produto — visão computacional via API — é **integração de modelos e APIs de IA**; a operação disso em produção é o campo de **MLOps/LLMOps**. No card do portfólio, cada projeto tem uma única tela, com título e o que foi feito a mais usando IA na legenda.
+
 ### Arquitetura e infraestrutura dos sistemas criados com IA
 Código em repositórios próprios no **GitHub** (privado para produto, público para portfólio e vitrines), publicação em **Cloudflare Pages/Workers** com banco **D1**, **Supabase (Postgres)** com isolamento por usuário, **GitHub Pages**, **Mercado Pago Checkout Pro** e **Resend**. Segredos no ambiente de publicação, fora do código; conferência em produção (desktop e celular) e ponto de rollback em cada entrega.
 
