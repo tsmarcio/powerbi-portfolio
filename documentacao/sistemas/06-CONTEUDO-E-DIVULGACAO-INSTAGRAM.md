@@ -97,7 +97,7 @@ Para a MTS: publicar a leva alternando venda e trabalho, responder comentários 
 O conteúdo é a ponta de um conjunto integrado:
 
 - **Site e loja da MTS** (www.mtsinforj.com.br) — destino dos posts de venda e de serviço; o painel de visitas do site separa a origem "Instagram/bio" das demais, permitindo ver quanta gente chega pelo perfil. O APPJUS também é vendido dentro da loja, no departamento Sistemas, pelo mesmo preço vitalício.
-- **Sistema APPJUS** (mtsappjus.mtsappjus.workers.dev) — destino do link da bio, dos stories e dos convites; quem entra pelo direct com código de teste cai no mesmo fluxo de cadastro e liberação de quem compra.
+- **Sistema APPJUS** (mtsappjus.emiteapps.workers.dev) — destino do link da bio, dos stories e dos convites; quem entra pelo direct com código de teste cai no mesmo fluxo de cadastro e liberação de quem compra.
 - **Linktree pessoal** (linktr.ee/marcioteles01) — cartão único reorganizado em 27/12/2026 (APPJUS, site MTS, portfólio, estudos de IA, os dois Instagrams, LinkedIn, WhatsApp comercial, e-mail, GitHub). Incluir o APPJUS ali foi decisão consciente de Marcio, exceção limitada ao cartão; nos canais do APPJUS, o sigilo continua integral.
 
 ## 8. Como a inteligência artificial foi usada
@@ -145,7 +145,7 @@ Provado, com data: leva de 20 posts e 20 stories da MTS produzida e parcialmente
 - Instagram do APPJUS: **@mts.appjus**
 - Threads do APPJUS: **@mts.appjus**
 - Site e loja da MTS: https://www.mtsinforj.com.br/
-- Sistema APPJUS: https://mtsappjus.mtsappjus.workers.dev/
+- Sistema APPJUS: https://mtsappjus.emiteapps.workers.dev/
 - Cartão de visita (Linktree): https://linktr.ee/marcioteles01
 - LinkedIn: https://www.linkedin.com/in/marcio-teles-63191387/
 

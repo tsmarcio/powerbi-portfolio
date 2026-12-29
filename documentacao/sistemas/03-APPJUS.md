@@ -4,7 +4,7 @@
 
 **Autor:** Marcio Teles da Silva
 **Data:** dezembro de 2026 (estado consolidado em 27 de dezembro de 2026)
-**Endereço público:** https://mtsappjus.mtsappjus.workers.dev/
+**Endereço público:** https://mtsappjus.emiteapps.workers.dev/
 
 > Documento independente: o que o APPJUS é, como funciona, regras do autor, construção, operação, verificações e pendências. Sem senhas, chaves, código de cortesia, dados de clientes ou detalhes internos de segurança.
 
@@ -141,7 +141,7 @@ Proteções vigentes: **senha mínima de 10 caracteres** (maiúsculas, minúscul
 
 | Canal | Endereço |
 |---|---|
-| Sistema APPJUS | https://mtsappjus.mtsappjus.workers.dev/ |
+| Sistema APPJUS | https://mtsappjus.emiteapps.workers.dev/ |
 | Venda na loja da MTS (Sistemas) | https://www.mtsinforj.com.br/ |
 | Instagram e Threads | @mts.appjus |
 | Suporte público | (21) 96983-7032 |

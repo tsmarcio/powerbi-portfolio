@@ -64,9 +64,9 @@ A **seção de IA** tem lugar próprio (estudos, visão computacional, produtos/
 
 Mesma estrutura honesta em todos: contexto, problema, atuação, resultado e tecnologias, em nível agregado, sem dado de terceiro. Detalhe interno só em conversa, respeitando sigilo.
 
-**CIVITAS / ENPRODES (out/2025–mar/2026).** Ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento em 4+ sistemas críticos de operação urbana da Prefeitura do Rio (vídeo/VMS, monitoramento e correlatos): requisitos, backlog, integrações, incidentes, reorganização de vídeo/monitoramento/armazenamento, observabilidade e dashboards/KPIs em Power BI. Resultado associado: ~95% de redução da indisponibilidade operacional reportada. Prova ser o ponto focal entre negócio, fornecedor e técnica sem perder o fio da operação.
+**CIVITAS / ENPRODES (set/2025–fev/2026).** Ponto focal técnico entre cliente, fornecedores, suporte e desenvolvimento em 4+ sistemas críticos de operação urbana da Prefeitura do Rio (vídeo/VMS, monitoramento e correlatos): requisitos, backlog, integrações, incidentes, reorganização de vídeo/monitoramento/armazenamento, observabilidade e dashboards/KPIs em Power BI. Resultado associado: ~95% de redução da indisponibilidade operacional reportada. Prova ser o ponto focal entre negócio, fornecedor e técnica sem perder o fio da operação.
 
-**SISVISA / IVISA-Rio (dez/2023–dez/2024).** Desenvolvimento full stack do sistema de Vigilância Sanitária em C#, ASP.NET Core, .NET 6/7 e APIs REST; análise em SQL Server; dashboards Power BI com indicadores **por região**; fila de erros e pendências transformada em informação para priorizar correções. Prova full stack de verdade: do banco e da API ao dashboard da gestão, com dado sensível tratado com responsabilidade.
+**SISVISA / IVISA-Rio (jul/2023–fev/2025).** Desenvolvimento full stack do sistema de Vigilância Sanitária em C#, ASP.NET Core, .NET 6/7 e APIs REST; análise em SQL Server; dashboards Power BI com indicadores **por região**; fila de erros e pendências transformada em informação para priorizar correções. Prova full stack de verdade: do banco e da API ao dashboard da gestão, com dado sensível tratado com responsabilidade.
 
 **MTS Informática e Consultoria (desde 2009).** Consultoria de ponta a ponta para PMEs e corporativos no Rio e Grande Rio — presencial, domicílio ou remoto com agendamento: infraestrutura, sistemas, sites, e-commerce, dados e indicadores. Prova visão de dono: quem vende entrega, sustenta e responde pelo resultado.
 
@@ -144,7 +144,7 @@ Não verificado ainda: **conferência em celular real** aguarda a olhada de Marc
 - Cases: https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/civitas-operacao-urbana.md · https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/sisvisa-vigilancia-sanitaria.md · https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/mts-sistemas-e-infraestrutura.md · https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/ia-estudos-e-implementacao.md
 - Linktree: https://linktr.ee/marcioteles01
 - Site e loja MTS: https://www.mtsinforj.com.br/
-- APPJUS: https://mtsappjus.mtsappjus.workers.dev/
+- APPJUS: https://mtsappjus.emiteapps.workers.dev/
 - LinkedIn: https://www.linkedin.com/in/marcio-teles-63191387/
 - GitHub: https://github.com/tsmarcio · Visão computacional: https://github.com/tsmarcio/axur_desafio_scraping
 - E-mail: marcio@mtsinforj.com.br · WhatsApp comercial MTS: (21) 96983-7032
