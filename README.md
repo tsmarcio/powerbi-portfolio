@@ -105,7 +105,7 @@ Loja virtual de PCs gamer e home office sob medida (WordPress/WooCommerce): cat�
 ### 10. APPJUS — produto digital vendido online
 ![Visual APPJUS](assets/cases/print-appjus-quadrado.png)
 Caixa, empréstimos e CRM para pessoa física, pagamento e liberação automática, segurança auditada, painel administrativo, manual e treinamento. **Bagagem:** produto inteiro, da regra financeira à venda e divulgação.
-➡️ [Conhecer o APPJUS](https://mtsappjus.emiteapps.workers.dev)
+➡️ [Conhecer o APPJUS](https://mtsappjus.mtsappjus.workers.dev)
 
 ---
 

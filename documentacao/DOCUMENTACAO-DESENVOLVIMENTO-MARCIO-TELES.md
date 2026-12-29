@@ -195,7 +195,7 @@ Uma auditoria estimada em 26/12/2026 apontou o site em 88% e o painel em 92% de 
 
 ## 6. APPJUS — produto digital
 
-**Endereço:** [mtsappjus.emiteapps.workers.dev](https://mtsappjus.emiteapps.workers.dev/) · Também vendido na loja da MTS, departamento Sistemas
+**Endereço:** [mtsappjus.mtsappjus.workers.dev](https://mtsappjus.mtsappjus.workers.dev/) · Também vendido na loja da MTS, departamento Sistemas
 
 ### 6.1 O produto
 
@@ -405,7 +405,7 @@ O que foi construído em seis dias só foi possível por método. Estes são os 
 |---|---|
 | Loja no ar vendendo, com compra real concluída | [mtsinforj.com.br](https://www.mtsinforj.com.br/) |
 | Painel de gestão completo (8 guias, cupons com baixa de estoque) | Acesso restrito; descrito na seção 5 |
-| APPJUS no ar, vendido a R$ 99 vitalício | [mtsappjus.emiteapps.workers.dev](https://mtsappjus.emiteapps.workers.dev/) |
+| APPJUS no ar, vendido a R$ 99 vitalício | [mtsappjus.mtsappjus.workers.dev](https://mtsappjus.mtsappjus.workers.dev/) |
 | 48 clientes expressivos e 25 depoimentos conferíveis | Site da MTS, popups Clientes e Depoimentos |
 | Portfólio reconstruído com cases | [tsmarcio.github.io/powerbi-portfolio](https://tsmarcio.github.io/powerbi-portfolio/) |
 | Conteúdo publicado: MTS e APPJUS | @mtsinforj e @mts.appjus no Instagram |

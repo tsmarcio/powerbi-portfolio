@@ -36,7 +36,7 @@ Cada sistema tem o seu documento próprio, completo e independente: pode ser lid
 ## Links principais
 
 - Site e loja MTS: https://www.mtsinforj.com.br/
-- APPJUS: https://mtsappjus.emiteapps.workers.dev
+- APPJUS: https://mtsappjus.mtsappjus.workers.dev
 - Portfólio: https://tsmarcio.github.io/powerbi-portfolio/
 - Linktree: https://linktr.ee/marcioteles01
 - GitHub: https://github.com/tsmarcio

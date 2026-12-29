@@ -10,7 +10,7 @@
 |---|---|---|---|
 | Site e loja MTS | https://www.mtsinforj.com.br/ | Público | Vitrine, catálogo de 20 produtos, compra online, depoimentos e clientes |
 | Painel de administração MTS | www.mtsinforj.com.br/admin | Privado (senha) | 8 guias: Produtos, Novo, Pedidos, Carrosséis, Clientes, Avisos, Relatórios e Cupons |
-| APPJUS | https://mtsappjus.emiteapps.workers.dev/ | Público (uso com login) | Sistema de caixa, empréstimos e CRM, R$ 99 vitalício |
+| APPJUS | https://mtsappjus.mtsappjus.workers.dev/ | Público (uso com login) | Sistema de caixa, empréstimos e CRM, R$ 99 vitalício |
 | Portfólio Power BI e cases | https://tsmarcio.github.io/powerbi-portfolio/ | Público | Posicionamento sênior, cases CIVITAS/SISVISA/MTS/IA |
 | Linktree | https://linktr.ee/marcioteles01 | Público | Cartão de visita único com todos os links |
 | Instagram MTS | @mtsinforj | Público | Serviços, produtos e bastidores da MTS |

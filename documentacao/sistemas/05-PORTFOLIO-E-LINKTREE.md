@@ -144,7 +144,7 @@ Não verificado ainda: **conferência em celular real** aguarda a olhada de Marc
 - Cases: https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/civitas-operacao-urbana.md · https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/sisvisa-vigilancia-sanitaria.md · https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/mts-sistemas-e-infraestrutura.md · https://github.com/tsmarcio/powerbi-portfolio/blob/main/projetos/ia-estudos-e-implementacao.md
 - Linktree: https://linktr.ee/marcioteles01
 - Site e loja MTS: https://www.mtsinforj.com.br/
-- APPJUS: https://mtsappjus.emiteapps.workers.dev/
+- APPJUS: https://mtsappjus.mtsappjus.workers.dev/
 - LinkedIn: https://www.linkedin.com/in/marcio-teles-63191387/
 - GitHub: https://github.com/tsmarcio · Visão computacional: https://github.com/tsmarcio/axur_desafio_scraping
 - E-mail: marcio@mtsinforj.com.br · WhatsApp comercial MTS: (21) 96983-7032

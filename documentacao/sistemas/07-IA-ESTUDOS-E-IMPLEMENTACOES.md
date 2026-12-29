@@ -177,7 +177,7 @@ No desafio de visão computacional: extrair a imagem, enviar ao modelo, receber 
 |---|---|
 | Visão computacional em Python com APIs de IA, código aberto | [github.com/tsmarcio/axur_desafio_scraping](https://github.com/tsmarcio/axur_desafio_scraping) |
 | Seção de IA do portfólio | [tsmarcio.github.io/powerbi-portfolio/#ia](https://tsmarcio.github.io/powerbi-portfolio/#ia) |
-| APPJUS no ar, R$ 99 vitalício | [mtsappjus.emiteapps.workers.dev](https://mtsappjus.emiteapps.workers.dev/) |
+| APPJUS no ar, R$ 99 vitalício | [mtsappjus.mtsappjus.workers.dev](https://mtsappjus.mtsappjus.workers.dev/) |
 | Loja vendendo, compra real concluída | [www.mtsinforj.com.br](https://www.mtsinforj.com.br/) |
 | Cases CIVITAS, SISVISA, MTS e IA | [Portfólio](https://tsmarcio.github.io/powerbi-portfolio/) |
 | Código público e trajetória | [GitHub](https://github.com/tsmarcio) · [LinkedIn](https://www.linkedin.com/in/marcio-teles-63191387/) |
@@ -200,7 +200,7 @@ Em síntese: base aprovada em Machine Learning, analytics e engenharia de dados;
 - GitHub: [https://github.com/tsmarcio](https://github.com/tsmarcio)
 - Desafio de visão computacional: [https://github.com/tsmarcio/axur_desafio_scraping](https://github.com/tsmarcio/axur_desafio_scraping)
 - Site e loja MTS: [https://www.mtsinforj.com.br/](https://www.mtsinforj.com.br/)
-- APPJUS: [https://mtsappjus.emiteapps.workers.dev/](https://mtsappjus.emiteapps.workers.dev/)
+- APPJUS: [https://mtsappjus.mtsappjus.workers.dev/](https://mtsappjus.mtsappjus.workers.dev/)
 - LinkedIn: [https://www.linkedin.com/in/marcio-teles-63191387/](https://www.linkedin.com/in/marcio-teles-63191387/)
 - Linktree: [https://linktr.ee/marcioteles01](https://linktr.ee/marcioteles01)
 
