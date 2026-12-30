@@ -17,13 +17,14 @@ Cada sistema tem o seu documento próprio, completo e independente: pode ser lid
 | 5 | [Portfólio e Linktree](05-PORTFOLIO-E-LINKTREE.md) | Portfólio profissional no GitHub Pages e cartão de visita no Linktree | 2.543 |
 | 6 | [Conteúdo e Divulgação](06-CONTEUDO-E-DIVULGACAO-INSTAGRAM.md) | Instagram e Threads da MTS e do APPJUS — artes, legendas, stories, estratégia e ritmo de divulgação | 2.540 |
 | 7 | [IA — Estudos e Implementações](07-IA-ESTUDOS-E-IMPLEMENTACOES.md) | Estudos de dados e IA (PUC-Rio, IFRJ, FAAL) e implementações reais com inteligência artificial | 2.700 |
+| 8 | [DRIVAH — Motorista Particular](08-DRIVAH.md) ([PDF](08-DRIVAH.pdf)) | Motorista particular que dirige o carro de quem bebeu até em casa — nove telas, verificação de CNH e leitura facial com LGPD, piloto fechado preferencial, mapa OpenStreetMap/OSRM e pagamento Mercado Pago, sem valores nem percentuais | 3.335 |
 
-**Total:** 7 documentos independentes, 18.826 palavras.
+**Total:** 8 documentos independentes, 22.161 palavras.
 
 ## Como usar
 
 - **Para apresentar um sistema específico** (cliente, recrutador, parceiro): envie só o documento daquele sistema.
-- **Para a visão completa:** leia na ordem 1 a 7, ou use o documento mestre `../DOCUMENTACAO-DESENVOLVIMENTO-MARCIO-TELES.md`, que reúne tudo em um arquivo só.
+- **Para a visão completa:** leia na ordem 1 a 8, ou use o documento mestre `../DOCUMENTACAO-DESENVOLVIMENTO-MARCIO-TELES.md`, que reúne tudo em um arquivo só.
 - **Versões para download:** os PDFs do documento mestre, do resumo executivo e do inventário estão na pasta acima (`../`) e na seção de documentação do portfólio.
 
 ## Regras desta documentação
@@ -37,6 +38,7 @@ Cada sistema tem o seu documento próprio, completo e independente: pode ser lid
 
 - Site e loja MTS: https://www.mtsinforj.com.br/
 - APPJUS: https://mtsappjus.mtsappjus.workers.dev
+- DRIVAH: https://drivah.emiteapps.workers.dev · [documentação](08-DRIVAH.md) · [vitrine](https://github.com/tsmarcio/drivah-vitrine-projeto)
 - Portfólio: https://tsmarcio.github.io/powerbi-portfolio/
 - Linktree: https://linktr.ee/marcioteles01
 - GitHub: https://github.com/tsmarcio

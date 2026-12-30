@@ -1,0 +1,457 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 3377 >>
+stream
+BT /F1 10 Tf 14 TL 48 792 Td
+(DRIVAH \227 Motorista Particular) Tj T*
+() Tj T*
+(Documenta\347\343o completa do produto) Tj T*
+() Tj T*
+(Autor: Marcio Teles da Silva) Tj T*
+(Data: dezembro de 2026 \(estado consolidado em 29 de dezembro de 2026\)) Tj T*
+(Endere\347o p\372blico: https://drivah.emiteapps.workers.dev) Tj T*
+(Vitrine do projeto: https://github.com/tsmarcio/drivah-vitrine-projeto) Tj T*
+() Tj T*
+(> Documento independente: o que o DRIVAH \351, como funciona, regras do autor, constru\347\343o,) Tj T*
+(opera\347\343o, verifica\347\365es e pend\352ncias. Sem senhas, chaves, dados pessoais, c\363digo-fonte ou) Tj T*
+(qualquer valor, percentual ou regra num\351rica comercial \227 esses itens ficam restritos ao) Tj T*
+(reposit\363rio privado do sistema.) Tj T*
+() Tj T*
+(Sum\341rio: 1. O que \351 e para quem \267 2. Problema que resolve \267 3. Arquitetura e tecnologias \267) Tj T*
+(4. As nove telas e as funcionalidades \267 5. Regras do produto \267 6. Verifica\347\343o do motorista e) Tj T*
+(LGPD \267 7. Fluxos passo a passo \267 8. Integra\347\365es \267 9. Uso de IA \267 10. Decis\365es e apresenta\347\343o) Tj T*
+(\267 11. Seguran\347a e privacidade \267 12. Como operar \267 13. Resultados e provas \267 14. Pend\352ncias \267) Tj T*
+(15. Links p\372blicos) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(1. O que \351 o DRIVAH e para quem ele foi feito) Tj T*
+() Tj T*
+(O DRIVAH - Motorista Particular \351 um sistema web de motorista particular sob demanda. O) Tj T*
+(conceito \351 simples e diferente do transporte por aplicativo comum: em vez de a pessoa entrar) Tj T*
+(no carro de um motorista desconhecido e deixar o pr\363prio ve\355culo para tr\341s, o motorista vai) Tj T*
+(at\351 ela e dirige o carro dela at\351 em casa. A frase oficial do produto resume a proposta:) Tj T*
+(\223Seu motorista particular sob demanda. N\363s dirigimos o seu carro.\224) Tj T*
+() Tj T*
+(O posicionamento definido pelo autor \351 o do motorista amigo que salva das enrascadas: a) Tj T*
+(pessoa que bebeu, que est\341 cansada ou que simplesmente n\343o est\341 em condi\347\365es de dirigir) Tj T*
+(chama o DRIVAH, volta para casa em seguran\347a no pr\363prio carro e acorda no dia seguinte com o) Tj T*
+(ve\355culo j\341 na garagem \227 sem precisar buscar o carro no dia seguinte, sem multa, sem risco e) Tj T*
+(sem depender de favor de amigo ou familiar.) Tj T*
+() Tj T*
+(O sistema atende dois p\372blicos ao mesmo tempo. De um lado, o passageiro, dono do ve\355culo,) Tj T*
+(que se cadastra, informa onde est\341 e para onde vai, acompanha a corrida no mapa e paga pelo) Tj T*
+(aplicativo. Do outro, o motorista particular, que se cadastra, passa por verifica\347\343o de) Tj T*
+(identidade e de habilita\347\343o, fica dispon\355vel quando quiser e aceita as corridas que fizerem) Tj T*
+(sentido para ele. H\341 ainda uma \341rea de administra\347\343o e suporte, restrita ao respons\341vel pelo) Tj T*
+(sistema, para aprovar verifica\347\365es e acompanhar a opera\347\343o.) Tj T*
+() Tj T*
+(O DRIVAH \351 um produto independente: n\343o \351 vinculado ao site nem \340 empresa MTS, justamente) Tj T*
+(para poder ser apresentado, licenciado ou vendido como sistema pr\363prio. A apresenta\347\343o) Tj T*
+(p\372blica do projeto fica na vitrine indicada no topo deste documento, sem c\363digo-fonte, sem) Tj T*
+(segredos e sem n\372meros comerciais.) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 3805 >>
+stream
+BT /F1 10 Tf 14 TL 48 792 Td
+(2. O problema que ele resolve) Tj T*
+() Tj T*
+(Quem sai de carro e bebe \227 ou fica exausto, passa mal ou percebe que n\343o deveria dirigir \227) Tj T*
+(enfrenta um dilema conhecido. Dirigir mesmo assim \351 risco para si, para os outros e para a) Tj T*
+(carteira de habilita\347\343o. Pedir um carro de aplicativo resolve a volta, mas cria outro) Tj T*
+(problema: o ve\355culo fica estacionado na rua, no bar ou no evento, exposto, e no dia seguinte) Tj T*
+(\351 preciso voltar para buscar, muitas vezes pagando outra corrida e perdendo tempo. Deixar o) Tj T*
+(carro com um conhecido nem sempre \351 op\347\343o, e nem todo mundo tem quem possa buscar.) Tj T*
+() Tj T*
+(O DRIVAH resolve os dois lados de uma vez: a pessoa volta em seguran\347a e o carro volta) Tj T*
+(junto. Para o motorista, o sistema cria uma forma organizada de oferecer o servi\347o de) Tj T*
+(motorista particular \227 com cadastro verificado, corrida registrada, rota no mapa, pagamento) Tj T*
+(pelo aplicativo e hist\363rico \227 em vez de depender apenas de indica\347\343o solta e combina\347\343o) Tj T*
+(informal por mensagem.) Tj T*
+() Tj T*
+(Tamb\351m resolve um problema de confian\347a, que \351 o cora\347\343o do servi\347o: entregar a chave do) Tj T*
+(pr\363prio carro a outra pessoa exige saber quem \351 esse motorista. Por isso a verifica\347\343o de) Tj T*
+(habilita\347\343o e de identidade, com consentimento e registro, \351 parte central do produto, e n\343o) Tj T*
+(um detalhe \(se\347\343o 6\).) Tj T*
+() Tj T*
+(3. Arquitetura e tecnologias) Tj T*
+() Tj T*
+(Sistema leve, sempre no ar e sob controle total do autor, sem plataforma fechada: c\363digo em) Tj T*
+(reposit\363rio privado, publica\347\343o autom\341tica e vitrine p\372blica separada, s\363 de apresenta\347\343o.) Tj T*
+() Tj T*
+(Camada \227 Tecnologia e papel) Tj T*
+(Interface \227 Aplica\347\343o web responsiva, pensada primeiro para o celular, com identidade visual) Tj T*
+(pr\363pria em preto e amarelo e menu compacto em grade, sem rolagem, com os nomes inteiros nos) Tj T*
+(bot\365es) Tj T*
+(C\363digo-fonte \227 Reposit\363rio privado no GitHub; a vitrine p\372blica \351 um reposit\363rio separado,) Tj T*
+(s\363 com apresenta\347\343o, telas e documenta\347\343o sanitizada) Tj T*
+(Publica\347\343o \227 Cloudflare Workers, com publica\347\343o ligada ao reposit\363rio) Tj T*
+(Banco de dados \227 Cloudflare D1, guardando contas, ve\355culos, corridas, verifica\347\365es, ganhos e) Tj T*
+(chamados de suporte) Tj T*
+(Mapa e rotas \227 Mapa real com OpenStreetMap, busca de endere\347o, c\341lculo de rota e de) Tj T*
+(dist\342ncia autom\341ticos e roteamento OSRM) Tj T*
+(Pagamento \227 Mercado Pago Checkout Pro, com a chave guardada como segredo no servidor, nunca) Tj T*
+(no c\363digo nem em material p\372blico) Tj T*
+(E-mail \227 Resend, para o c\363digo de valida\347\343o de cadastro e de recupera\347\343o de senha) Tj T*
+(Aplicativo \227 Estrutura PWA instal\341vel e base preparada para empacotar como APK) Tj T*
+() Tj T*
+(A separa\347\343o entre sistema real, reposit\363rio privado e vitrine p\372blica \351 uma decis\343o de) Tj T*
+(projeto: o que \351 comercial, interno ou sens\355vel fica no privado; o p\372blico mostra conceito,) Tj T*
+(telas, arquitetura em n\355vel alto e boas pr\341ticas. A documenta\347\343o de boas pr\341ticas do projeto) Tj T*
+(\351 numerada de 00 a 08 \227 vis\343o geral, requisitos, arquitetura, instala\347\343o e configura\347\343o,) Tj T*
+(manual do usu\341rio, testes e qualidade, seguran\347a e privacidade, changelog e opera\347\343o e) Tj T*
+(suporte \227 e acompanha o sistema desde a primeira vers\343o, para qualquer pessoa autorizada) Tj T*
+(conseguir entender, operar e evoluir o produto sem depender da mem\363ria de quem construiu.) Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 3337 >>
+stream
+BT /F1 10 Tf 14 TL 48 792 Td
+() Tj T*
+(4. As nove telas e as funcionalidades detalhadas) Tj T*
+() Tj T*
+(O visual segue fielmente a imagem-modelo de nove telas enviada pelo autor, mantendo tudo o) Tj T*
+(que j\341 existia no sistema e mudando s\363 a apresenta\347\343o: Inicial, Login, Cadastro, Solicitar) Tj T*
+(Motorista, Painel do Cliente, Painel do Motorista, Corrida em Andamento, Pagamento e) Tj T*
+(Suporte.) Tj T*
+() Tj T*
+(Tela inicial. Apresenta o conceito \227 o motorista que dirige o seu carro \227 e os caminhos de) Tj T*
+(entrada para passageiro e para motorista, com acesso aos termos e \340 pol\355tica de privacidade.) Tj T*
+() Tj T*
+(Login e cadastro. Contas separadas de passageiro e de motorista, com senha protegida. O) Tj T*
+(cadastro \351 validado por c\363digo enviado por e-mail, e o mesmo mecanismo serve para recuperar) Tj T*
+(e refazer a senha de quem esqueceu; contas criadas antes dessa valida\347\343o confirmam o e-mail) Tj T*
+(no pr\363ximo acesso. \311 uma prote\347\343o simples e eficaz contra cadastro com e-mail de outra) Tj T*
+(pessoa e contra perda definitiva de acesso.) Tj T*
+() Tj T*
+(Solicitar motorista. O passageiro informa o local de embarque e o destino com busca de) Tj T*
+(endere\347o no mapa, v\352 a rota desenhada e a dist\342ncia calculada automaticamente antes de) Tj T*
+(confirmar o pedido. O ve\355culo do passageiro fica cadastrado na conta, para o motorista saber) Tj T*
+(qual carro vai dirigir.) Tj T*
+() Tj T*
+(Painel do cliente. Re\372ne os dados do passageiro, o ve\355culo, o hist\363rico de corridas e a \341rea) Tj T*
+(de piloto fechado preferencial \(se\347\343o 5\), onde ele chama direto um motorista de confian\347a.) Tj T*
+() Tj T*
+(Painel do motorista. Mostra a situa\347\343o da verifica\347\343o, o bot\343o de ficar dispon\355vel ou) Tj T*
+(indispon\355vel, as corridas oferecidas, o hist\363rico e os ganhos registrados no sistema.) Tj T*
+(Motorista sem verifica\347\343o aprovada n\343o fica dispon\355vel e n\343o aceita corrida.) Tj T*
+() Tj T*
+(Corrida em andamento. Depois do aceite, passageiro e motorista acompanham a mesma corrida,) Tj T*
+(com o mapa, os endere\347os e o estado do atendimento, do deslocamento at\351 a chegada ao) Tj T*
+(destino. O aceite \351 \372nico: uma corrida aceita por um motorista n\343o \351 oferecida a outro.) Tj T*
+() Tj T*
+(Pagamento. O pagamento \351 feito pelo Mercado Pago, no fluxo de checkout do pr\363prio provedor,) Tj T*
+(sem o sistema guardar dados de cart\343o. Como alternativa operacional, existe o acerto direto) Tj T*
+(confirmado pelo motorista dentro do sistema, para a corrida nunca ficar travada por um meio) Tj T*
+(de pagamento.) Tj T*
+() Tj T*
+(Suporte. Canal de chamado dentro do pr\363prio sistema, com registro no banco de dados, para) Tj T*
+(passageiro e motorista falarem com a opera\347\343o sem sair do aplicativo.) Tj T*
+() Tj T*
+(Al\351m das nove telas, o sistema tem p\341gina p\372blica de fiscaliza\347\343o e transpar\352ncia, que) Tj T*
+(explica em linguagem simples como o servi\347o funciona, como o motorista \351 verificado e quais) Tj T*
+(s\343o as pend\352ncias declaradas antes da abertura ampla ao p\372blico, e os textos de Termos de) Tj T*
+(Uso, Privacidade e Consentimento, com aceite registrado.) Tj T*
+() Tj T*
+(5. Regras do produto decididas pelo autor) Tj T*
+() Tj T*
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 4213 >>
+stream
+BT /F1 10 Tf 14 TL 48 792 Td
+(Cada regra foi decidida pelo autor em linguagem simples e s\363 ent\343o codificada. Os n\372meros) Tj T*
+(comerciais dessas regras \227 valores, percentuais e faixas \227 s\343o internos e n\343o constam deste) Tj T*
+(documento nem de qualquer material p\372blico; aqui ficam os conceitos.) Tj T*
+() Tj T*
+(1. Quem dirige \351 o motorista, no carro do passageiro. O servi\347o n\343o \351 transporte no ve\355culo) Tj T*
+(do motorista; \351 condu\347\343o do ve\355culo do pr\363prio cliente at\351 o destino que ele indicar.) Tj T*
+(2. S\363 motorista verificado trabalha. Sem verifica\347\343o aprovada de habilita\347\343o e identidade, o) Tj T*
+(motorista n\343o fica dispon\355vel e n\343o aceita corrida \(se\347\343o 6\).) Tj T*
+(3. Piloto fechado preferencial. O passageiro pode chamar direto um motorista de confian\347a de) Tj T*
+(duas formas: informando o c\363digo do motorista cadastrado ou salvando o motorista depois de) Tj T*
+(uma corrida bem-sucedida. Nesse chamado direto, a corrida aparece primeiro s\363 para esse) Tj T*
+(motorista; se ele recusar, estiver indispon\355vel ou n\343o responder, o pedido abre para os) Tj T*
+(demais motoristas verificados, sem custo extra para o passageiro. O telefone do motorista) Tj T*
+(fica oculto at\351 o aceite. Al\351m disso, existe o cadastro de interesse no piloto fechado, para) Tj T*
+(quem quer entrar na opera\347\343o inicial controlada.) Tj T*
+(4. Motorista longe \351 escolha do passageiro. Quando o motorista dispon\355vel est\341 distante do) Tj T*
+(embarque, o sistema avisa e o passageiro confirma expressamente se quer aquele motorista) Tj T*
+(assim mesmo; se recusar, o pedido reabre sem custo. Ningu\351m \351 surpreendido por espera ou) Tj T*
+(deslocamento que n\343o aceitou.) Tj T*
+(5. Pagamento registrado no sistema. Toda corrida tem o pagamento registrado \227 pelo Mercado) Tj T*
+(Pago ou pelo acerto direto confirmado pelo motorista \227 e o ganho do motorista fica lan\347ado) Tj T*
+(no painel dele. Corrida fora do registro \351 corrida fora do sistema.) Tj T*
+(6. Cadastro validado por e-mail. Passageiro e motorista confirmam o e-mail com c\363digo) Tj T*
+(enviado pelo sistema, e a recupera\347\343o de senha usa o mesmo caminho.) Tj T*
+(7. Transpar\352ncia declarada. O que ainda n\343o est\341 contratado ou conclu\355do para a abertura) Tj T*
+(ampla ao p\372blico \227 como seguro e revis\343o jur\355dica final \227 \351 declarado nos textos do sistema,) Tj T*
+(e n\343o escondido.) Tj T*
+() Tj T*
+(6. Verifica\347\343o do motorista e LGPD) Tj T*
+() Tj T*
+(Entregar o carro a um desconhecido exige confian\347a comprov\341vel. Por isso o autor determinou) Tj T*
+(amarrar a entrada do motorista \340 LGPD e \340 verifica\347\343o real de quem ele \351.) Tj T*
+() Tj T*
+(Para ficar dispon\355vel, o motorista precisa ter a verifica\347\343o aprovada, que re\372ne: dados e) Tj T*
+(foto da CNH \(n\372mero, categoria e validade\), leitura facial pela c\342mera com prova de vida) Tj T*
+(guiada \227 para confirmar que \351 a pr\363pria pessoa, ao vivo, e n\343o uma foto de outra \227 e) Tj T*
+(consentimento biom\351trico expresso, registrado nos termos da LGPD para dado pessoal sens\355vel.) Tj T*
+(Os documentos ficam guardados de forma privada, com registro de integridade e trilha de) Tj T*
+(auditoria de quem aprovou, quando e com base em qu\352. A aprova\347\343o \351 feita na \341rea de) Tj T*
+(administra\347\343o, restrita ao respons\341vel.) Tj T*
+() Tj T*
+(\311 importante registrar com honestidade o est\341gio atual: hoje a confer\352ncia \351 manual e) Tj T*
+(declarada \227 uma pessoa respons\341vel confere os documentos e a leitura facial e aprova ou) Tj T*
+(recusa. Ainda n\343o h\341 provedor oficial de identidade contratado para confirma\347\343o autom\341tica) Tj T*
+(da CNH junto \340s bases oficiais nem para compara\347\343o facial certificada; a camada do sistema) Tj T*
+(j\341 est\341 preparada para ligar um provedor desse tipo quando a opera\347\343o abrir ao p\372blico.) Tj T*
+(Apresentar a verifica\347\343o como autom\341tica ou oficial antes disso seria inflar o produto, e o) Tj T*
+(autor n\343o autoriza esse tipo de exagero em nenhum material.) Tj T*
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 3757 >>
+stream
+BT /F1 10 Tf 14 TL 48 792 Td
+() Tj T*
+(Os textos de Termos, Privacidade e Consentimento explicam, em linguagem simples, quais dados) Tj T*
+(s\343o coletados, para qu\352, e como o titular pode exercer seus direitos. Itens jur\355dicos de) Tj T*
+(abertura ampla \227 como dados formais do controlador, encarregado de dados e revis\343o por) Tj T*
+(advogado \227 est\343o mapeados como pend\352ncia consciente do autor para a fase de abertura ao) Tj T*
+(p\372blico \(se\347\343o 14\), sem travar o piloto fechado.) Tj T*
+() Tj T*
+(7. Fluxos passo a passo) Tj T*
+() Tj T*
+(Passageiro chamando um motorista. 1\) Cria a conta e valida o e-mail com o c\363digo recebido.) Tj T*
+(2\) Cadastra o ve\355culo. 3\) Na tela de solicitar, informa onde est\341 e para onde vai, confere a) Tj T*
+(rota e a dist\342ncia no mapa e confirma. 4\) Um motorista verificado aceita \227 ou o motorista) Tj T*
+(preferencial, no piloto fechado \227 e a corrida passa a ser acompanhada na tela de corrida em) Tj T*
+(andamento. 5\) O motorista chega, dirige o carro do passageiro at\351 o destino e a corrida \351) Tj T*
+(encerrada. 6\) O pagamento \351 feito pelo Mercado Pago ou confirmado no acerto direto, e a) Tj T*
+(corrida fica no hist\363rico dos dois lados. 7\) Se gostou do atendimento, o passageiro salva o) Tj T*
+(motorista para chamar direto na pr\363xima vez.) Tj T*
+() Tj T*
+(Motorista entrando para trabalhar. 1\) Cria a conta de motorista e valida o e-mail. 2\) Envia) Tj T*
+(os dados e a foto da CNH, faz a leitura facial com prova de vida e registra o consentimento) Tj T*
+(biom\351trico. 3\) Aguarda a confer\352ncia e a aprova\347\343o na administra\347\343o. 4\) Aprovado, fica) Tj T*
+(dispon\355vel pelo painel e passa a receber ofertas de corrida. 5\) Ao aceitar, desloca-se at\351 o) Tj T*
+(passageiro, dirige o ve\355culo dele at\351 o destino e confirma a conclus\343o. 6\) O ganho fica) Tj T*
+(registrado no painel, junto do hist\363rico de corridas.) Tj T*
+() Tj T*
+(Recuperar o acesso. 1\) Na tela de entrada, a pessoa pede a recupera\347\343o. 2\) Recebe o c\363digo) Tj T*
+(por e-mail. 3\) Informa o c\363digo e define a nova senha, sem depender de suporte manual.) Tj T*
+() Tj T*
+(8. Integra\347\365es) Tj T*
+() Tj T*
+(OpenStreetMap e OSRM \(mapa real, busca de endere\347o, rota e dist\342ncia autom\341ticas, sem custo) Tj T*
+(de licen\347a de mapa\); Mercado Pago Checkout Pro \(pagamento pelo provedor, com segredo) Tj T*
+(guardado no servidor\); Resend \(envio do c\363digo de valida\347\343o de cadastro e de recupera\347\343o de) Tj T*
+(senha\); Cloudflare Workers e D1 \(hospedagem e banco de dados, com publica\347\343o ligada ao) Tj T*
+(reposit\363rio privado\); GitHub \(c\363digo privado do sistema e vitrine p\372blica separada\); e) Tj T*
+(PWA/Capacitor \(instala\347\343o no celular e caminho preparado para o aplicativo Android\).) Tj T*
+() Tj T*
+(9. Como a intelig\352ncia artificial foi usada na implementa\347\343o) Tj T*
+() Tj T*
+(A IA foi ferramenta supervisionada, n\343o autora das decis\365es: o autor define o conceito, as) Tj T*
+(regras e o visual a partir da imagem-modelo das nove telas; a IA formula, confronta,) Tj T*
+(codifica, publica e confere; o que n\343o agrada volta atr\341s.) Tj T*
+() Tj T*
+(Atuou em cinco frentes: c\363digo \(telas, contas, corridas entre aparelhos, mapa, pagamento e) Tj T*
+(verifica\347\343o\); regras \(piloto fechado preferencial, motorista longe com confirma\347\343o do) Tj T*
+(passageiro e pagamento registrado virando comportamento verific\341vel\); seguran\347a e) Tj T*
+(privacidade \(consentimento biom\351trico, documentos privados, trilha de auditoria e textos de) Tj T*
+(LGPD em linguagem simples\); documenta\347\343o \(as nove boas pr\341ticas numeradas de 00 a 08, a) Tj T*
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 3969 >>
+stream
+BT /F1 10 Tf 14 TL 48 792 Td
+(p\341gina de fiscaliza\347\343o e esta documenta\347\343o\); e apresenta\347\343o \(vitrine p\372blica sanitizada, sem) Tj T*
+(c\363digo, sem segredo e sem n\372mero comercial\). Fronteiras mantidas: c\363digo e n\372meros s\363 no) Tj T*
+(reposit\363rio privado, e nada p\372blico sem decis\343o e revis\343o do autor.) Tj T*
+() Tj T*
+(10. Decis\365es e apresenta\347\343o) Tj T*
+() Tj T*
+(O DRIVAH nasceu como produto independente e assim se apresenta: endere\347o pr\363prio e gen\351rico,) Tj T*
+(sem v\355nculo com o site ou com a empresa MTS, para poder ser vendido ou licenciado como) Tj T*
+(sistema. A identidade visual \351 a da imagem-modelo do autor \227 preto e amarelo, menu compacto) Tj T*
+(em grade sem rolagem em celular e tablet, nomes inteiros nos bot\365es \227 aplicada sobre o) Tj T*
+(sistema que j\341 funcionava, sem remover fun\347\365es existentes. Mudan\347a visual, aqui, \351 camada) Tj T*
+(sobre o que existe, nunca recome\347o.) Tj T*
+() Tj T*
+(A apresenta\347\343o p\372blica segue uma regra r\355gida do autor: vitrine sem valores. Conceito,) Tj T*
+(telas, arquitetura em n\355vel alto, funcionalidades e boas pr\341ticas podem ser mostrados;) Tj T*
+(valores, percentuais, regras num\351ricas comerciais, c\363digo-fonte, chaves e dados pessoais,) Tj T*
+(nunca. \311 o que permite divulgar o projeto para parceiros, investidores ou recrutadores sem) Tj T*
+(entregar o neg\363cio junto.) Tj T*
+() Tj T*
+(O posicionamento de divulga\347\343o tamb\351m \351 decis\343o do autor: o DRIVAH \351 apresentado como a) Tj T*
+(revolu\347\343o dos aplicativos de motorista \227 o motorista amigo que salva das enrascadas e deixa) Tj T*
+(o ve\355culo em casa no dia seguinte \227 e n\343o como \223mais um aplicativo de corrida\224.) Tj T*
+() Tj T*
+(11. Seguran\347a e privacidade) Tj T*
+() Tj T*
+(Contas de passageiro e de motorista t\352m senha protegida e valida\347\343o de e-mail por c\363digo; a) Tj T*
+(recupera\347\343o de senha usa o mesmo mecanismo, sem atalho manual. Documentos de verifica\347\343o e) Tj T*
+(dados biom\351tricos s\343o tratados como o que s\343o \227 dado pessoal sens\355vel \227 com consentimento) Tj T*
+(expresso registrado, guarda privada, registro de integridade e trilha de auditoria das) Tj T*
+(aprova\347\365es. O telefone do motorista fica oculto at\351 o aceite da corrida. Segredos de) Tj T*
+(integra\347\343o, como a chave do meio de pagamento e a do servi\347o de e-mail, vivem apenas como) Tj T*
+(segredos do servidor: nunca no c\363digo, nunca no reposit\363rio p\372blico e nunca em conversa.) Tj T*
+() Tj T*
+(A \341rea de administra\347\343o \351 restrita ao respons\341vel e concentra a aprova\347\343o de verifica\347\365es e) Tj T*
+(o acompanhamento da opera\347\343o. Detalhes internos de seguran\347a n\343o s\343o publicados: sistema que) Tj T*
+(guarda documento e biometria de motorista \351 tratado como cr\355tico, e a confer\352ncia manual) Tj T*
+(atual \351 declarada como manual, sem provedor oficial contratado, at\351 que isso mude de fato.) Tj T*
+() Tj T*
+(12. Como operar no dia a dia) Tj T*
+() Tj T*
+(Passageiro: entrar, solicitar com rota conferida no mapa \227 ou chamar direto o motorista) Tj T*
+(salvo ou pelo c\363digo dele \227 acompanhar a corrida e pagar pelo aplicativo. Motorista: manter) Tj T*
+(a verifica\347\343o em dia, ficar dispon\355vel quando quiser trabalhar, aceitar as corridas que) Tj T*
+(fizerem sentido e acompanhar os ganhos no painel. Respons\341vel pela opera\347\343o: conferir e) Tj T*
+(aprovar verifica\347\365es, acompanhar corridas e chamados de suporte, cuidar dos cadastros de) Tj T*
+(interesse do piloto fechado e s\363 abrir a opera\347\343o ampla depois de fechar as pend\352ncias da) Tj T*
+(se\347\343o 14. Publica\347\343o nova s\363 \351 considerada pronta depois de testar o fluxo completo \227) Tj T*
+(cadastro, valida\347\343o por e-mail, corrida entre aparelhos e pagamento \227 e n\343o apenas a tela) Tj T*
+ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 3337 >>
+stream
+BT /F1 10 Tf 14 TL 48 792 Td
+(inicial.) Tj T*
+() Tj T*
+(13. Resultados e provas) Tj T*
+() Tj T*
+(Verificado at\351 o fechamento deste documento: sistema no ar no endere\347o p\372blico, com as nove) Tj T*
+(telas na identidade visual do autor e menu compacto sem rolagem; fluxo completo testado em) Tj T*
+(produ\347\343o com contas de teste \227 cadastro, solicita\347\343o com mapa e rota reais, aceite \372nico) Tj T*
+(entre aparelhos, corrida acompanhada e pagamento confirmado; pagamento Mercado Pago ativado,) Tj T*
+(com prefer\352ncia real criada em teste, sem compra de verdade; verifica\347\343o de motorista) Tj T*
+(funcionando no modelo manual declarado, com CNH, leitura facial, consentimento biom\351trico e) Tj T*
+(aprova\347\343o na administra\347\343o, e motorista n\343o verificado impedido de ficar dispon\355vel; piloto) Tj T*
+(fechado preferencial por c\363digo do motorista e por motorista salvo, com abertura para os) Tj T*
+(demais quando o preferencial n\343o responde; c\363digo por e-mail validando cadastro e servindo \340) Tj T*
+(recupera\347\343o de senha, com envio ativado; e vitrine p\372blica no GitHub com apresenta\347\343o, telas) Tj T*
+(e boas pr\341ticas sanitizadas, conferida sem valores nem segredos.) Tj T*
+() Tj T*
+(N\343o verificado, e n\343o deve ser lido como resultado: a primeira corrida paga de verdade, que) Tj T*
+(confirma o retorno autom\341tico do meio de pagamento de ponta a ponta, ainda n\343o aconteceu; o) Tj T*
+(teste no aparelho do autor e a palavra visual final dele sobre a camada visual ainda est\343o) Tj T*
+(pendentes; e n\343o h\341 base de usu\341rios nem opera\347\343o aberta ao p\372blico \227 o est\341gio \351 de piloto) Tj T*
+(fechado, n\343o de lan\347amento.) Tj T*
+() Tj T*
+(14. Pend\352ncias honestas) Tj T*
+() Tj T*
+(1. Primeira corrida paga real, confirmando o retorno autom\341tico do Mercado Pago e o registro) Tj T*
+(completo do pagamento.) Tj T*
+(2. Contratar seguro da opera\347\343o antes da abertura ampla ao p\372blico; hoje ele \351 componente) Tj T*
+(previsto do modelo, ainda sem ap\363lice, e isso \351 declarado nos textos do sistema.) Tj T*
+(3. Provedor oficial de identidade, para confirma\347\343o autom\341tica de CNH e compara\347\343o facial) Tj T*
+(certificada, substituindo a confer\352ncia manual declarada.) Tj T*
+(4. Fechamento jur\355dico de abertura: dados formais do controlador, encarregado de dados \(DPO\)) Tj T*
+(e revis\343o dos textos por advogado \227 decis\343o consciente do autor de fazer na fase de) Tj T*
+(abertura, sem travar o piloto.) Tj T*
+(5. Repasse operacional ao motorista e painel administrativo de suporte completos para a) Tj T*
+(opera\347\343o di\341ria.) Tj T*
+(6. Aplicativo Android \(APK\), a partir da estrutura j\341 preparada, e teste final no aparelho) Tj T*
+(com a palavra visual do autor.) Tj T*
+(7. Dom\355nio pr\363prio, avaliado e adiado pelo autor enquanto o endere\347o atual atende ao piloto.) Tj T*
+() Tj T*
+(15. Links p\372blicos) Tj T*
+() Tj T*
+(Canal \227 Endere\347o) Tj T*
+(Sistema DRIVAH \227 https://drivah.emiteapps.workers.dev) Tj T*
+(Vitrine do projeto no GitHub \227 https://github.com/tsmarcio/drivah-vitrine-projeto) Tj T*
+(Portf\363lio do autor \227 https://tsmarcio.github.io/powerbi-portfolio/) Tj T*
+(GitHub do autor \227 https://github.com/tsmarcio) Tj T*
+() Tj T*
+() Tj T*
+ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 342 >>
+stream
+BT /F1 10 Tf 14 TL 48 792 Td
+() Tj T*
+(Dezembro de 2026, a partir do estado consolidado, registros de publica\347\343o e teste e decis\365es) Tj T*
+(do autor. Itens sem confer\352ncia ao vivo est\343o identificados e reunidos na se\347\343o 14. Nenhum) Tj T*
+(valor, percentual ou regra num\351rica comercial consta deste documento.) Tj T*
+ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 18 0 R >>
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000162 00000 n 
+0000000259 00000 n 
+0000003688 00000 n 
+0000003814 00000 n 
+0000007671 00000 n 
+0000007797 00000 n 
+0000011186 00000 n 
+0000011312 00000 n 
+0000015578 00000 n 
+0000015706 00000 n 
+0000019516 00000 n 
+0000019644 00000 n 
+0000023666 00000 n 
+0000023794 00000 n 
+0000027184 00000 n 
+0000027312 00000 n 
+0000027706 00000 n 
+trailer
+<< /Size 20 /Root 1 0 R >>
+startxref
+27834
+%%EOF

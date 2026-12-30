@@ -180,6 +180,7 @@ Cada sistema tem seu documento completo, que se sustenta sozinho:
 - 05. [Portfólio e Linktree (PDF)](documentacao/sistemas/05-Portfolio-e-Linktree.pdf)
 - 06. [Conteúdo e Divulgação no Instagram (PDF)](documentacao/sistemas/06-Conteudo-e-Divulgacao-Instagram.pdf)
 - 07. [IA — Estudos e Implementações (PDF)](documentacao/sistemas/07-IA-Estudos-e-Implementacoes.pdf)
+- 08. [DRIVAH — Motorista Particular (PDF)](documentacao/sistemas/08-DRIVAH.pdf) · [versão em Markdown](documentacao/sistemas/08-DRIVAH.md) · [sistema](https://drivah.emiteapps.workers.dev) · [vitrine](https://github.com/tsmarcio/drivah-vitrine-projeto)
 
 ### Documentação por case
 
