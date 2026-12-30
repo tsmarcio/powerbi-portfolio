@@ -1,0 +1,20 @@
+name: Rollback versao
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Restaurar index
+        run: |
+          git config user.name "tsmarcio"
+          git config user.email "tsmarcio@users.noreply.github.com"
+          git checkout 0909495 -- index.html
+          rm .github/workflows/rollback-versao.yml
+          git add index.html .github/workflows/rollback-versao.yml
+          git commit -m "Rollback versão_terça_dez26_00h01"
+          git push
