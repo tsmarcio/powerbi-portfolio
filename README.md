@@ -61,7 +61,7 @@ Infraestrutura completa, do equipamento ao monitoramento: **montagem** sob medid
 
 **👉 Escolha o projeto (link individual de cada um):** [MTS INFO](https://tsmarcio.github.io/powerbi-portfolio/#projeto-mts) · [APPJUS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-appjus) · [E-commerce de TI](https://tsmarcio.github.io/powerbi-portfolio/#projeto-ecommerce-ti) · [BI Executivo IVISA](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-executivo) · [BI Tickets ATI DEV](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-tickets) · [BI Rastreio de Multas](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-rastreio) · [BI SisCursos (Capacitações)](https://tsmarcio.github.io/powerbi-portfolio/#projeto-bi-siscursos) · [SISVISA 3.5 — Kanban e Correção de Bugs](https://tsmarcio.github.io/powerbi-portfolio/#projeto-sisvisa-kanban) · [CIVITAS](https://tsmarcio.github.io/powerbi-portfolio/#projeto-civitas) · [SmartLuz](https://tsmarcio.github.io/powerbi-portfolio/#projeto-smartluz)
 
-### 1. MTS INFO — MTS Informática e Consultoria, operação completa de TI desde 2009
+### 1. MTS INFO - Consultoria e operação completa de TI desde 2009
 ![Visual MTS INFO](assets/cases/print-mts-sem-valores.png)
 Projeto independente atendendo **milhares de clientes pelo Rio de Janeiro e pelo Brasil**. Bagagem completa: montagem e manutenção sob medida, escalabilidade de infraestrutura, supervisão e atendimento N1/N2/N3 presencial, a domicílio e remoto, redes cabeadas/Wi-Fi, CFTV, automação, controle de acesso, recuperação de dados, servidores Windows, Active Directory/DNS/DHCP, virtualização, storage, backup, segurança, suporte 24h agendado, site e loja próprios, painel de gestão, cupons/orçamentos, conteúdo digital e o produto APPJUS. **Prova:** 48 clientes de expressão, 25 depoimentos LinkedIn/Google, venda online para todo o Brasil.
 ➡️ [Acessar o site da MTS](https://www.mtsinforj.com.br/) · [Case MTS](projetos/mts-sistemas-e-infraestrutura.md)
@@ -111,7 +111,7 @@ Caixa, empréstimos e CRM para pessoa física, pagamento e liberação automáti
 
 ## Trajetória
 
-### 1. MTS INFO — MTS Informática e Consultoria · Fundador e consultor (jun/2009 – atual)
+### 1. MTS INFO — MTS Informática e Consultoria · Fundador e profissional autônomo e consultor (jun/2009 – atual)
 Projeto independente, milhares de clientes no Rio e no Brasil: infraestrutura completa, montagem, manutenção, escalabilidade, supervisão, atendimento N1/N2/N3, redes, CFTV, servidores, segurança, sistemas, sites, e-commerce e produto digital próprio.
 
 ### 2. ENPRODES — Analista de Sistemas Sênior · CIVITAS / Prefeitura do Rio (set/2025 – fev/2026)
@@ -180,7 +180,6 @@ Cada sistema tem seu documento completo, que se sustenta sozinho:
 - 05. [Portfólio e Linktree (PDF)](documentacao/sistemas/05-Portfolio-e-Linktree.pdf)
 - 06. [Conteúdo e Divulgação no Instagram (PDF)](documentacao/sistemas/06-Conteudo-e-Divulgacao-Instagram.pdf)
 - 07. [IA — Estudos e Implementações (PDF)](documentacao/sistemas/07-IA-Estudos-e-Implementacoes.pdf)
-- 08. [DRIVAH — Motorista Particular (PDF)](documentacao/sistemas/08-DRIVAH.pdf) · [versão em Markdown](documentacao/sistemas/08-DRIVAH.md) · [sistema](https://drivah.emiteapps.workers.dev) · [vitrine](https://github.com/tsmarcio/drivah-vitrine-projeto)
 
 ### Documentação por case
 
@@ -206,3 +205,9 @@ Se a sua operação tem dado espalhado, relatório manual ou sistema crítico se
 <sub>Portfólio público sem dados pessoais de terceiros: os cases descrevem contexto, atuação e resultado em nível agregado. Detalhes de projetos internos são apresentados em conversa, respeitando o sigilo de cada cliente.</sub>
 
 > Nomes oficiais dos projetos: MTSINFORJ - Site, Loja e Painel; MTSINFORJ - Sistema APPJUS; E-COMMERCE DE TI - Loja Virtual; MÁRCIO TELES - Projetos Realizados; IVISA - BI Executivo; IVISA - BI Ticket(SLA) ATI/DEV; IVISA - BI Rastreio de Multas; IVISA - BI SisCursos (Capacitações); IVISA - SISVISA 3.5 Kanban e Correção de Bugs; PREFEITURA RJ - Projeto CIVITAS; SMARTLUZ - Site Institucional; VIVORIO - Sistemas COLIBRI e OMIE.
+
+
+Atualização 2026-12-29: portfólio centralizado, card de IA por último à direita, IVISA RIO 3.5 em um card só com todos os prints, negrito só nas faculdades.
+
+
+Atualizado 2026-12-29: card IA último com DRIVAH APK principal, IVISA RIO 3.5 um card só, documentação case com boas práticas em todos, certificações completas SIG sem AZ-900/AI-900, negrito só instituições.
