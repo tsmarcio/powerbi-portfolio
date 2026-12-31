@@ -52,6 +52,10 @@ A separação entre sistema real, repositório privado e vitrine pública é uma
 
 O visual segue fielmente a imagem-modelo de **nove telas** enviada pelo autor, mantendo tudo o que já existia no sistema e mudando só a apresentação: **Inicial, Login, Cadastro, Solicitar Motorista, Painel do Cliente, Painel do Motorista, Corrida em Andamento, Pagamento e Suporte**.
 
+As telas atuais da apresentação pública ficam na vitrine do projeto, na pasta `imagens/` — montagem das nove telas (`00-montagem-9-telas.svg`) e uma imagem por tela (`01-tela-inicial.svg` a `09-suporte.svg`), exibidas alinhadas no README da vitrine: https://github.com/tsmarcio/drivah-vitrine-projeto/tree/main/imagens
+
+![Montagem com as 9 telas do DRIVAH](https://raw.githubusercontent.com/tsmarcio/drivah-vitrine-projeto/main/imagens/00-montagem-9-telas.svg)
+
 **Tela inicial.** Apresenta o conceito — o motorista que dirige o seu carro — e os caminhos de entrada para passageiro e para motorista, com acesso aos termos e à política de privacidade.
 
 **Login e cadastro.** Contas separadas de passageiro e de motorista, com senha protegida. O cadastro é validado por **código enviado por e-mail**, e o mesmo mecanismo serve para **recuperar e refazer a senha** de quem esqueceu; contas criadas antes dessa validação confirmam o e-mail no próximo acesso. É uma proteção simples e eficaz contra cadastro com e-mail de outra pessoa e contra perda definitiva de acesso.
