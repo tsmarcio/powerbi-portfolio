@@ -9,10 +9,6 @@
 
 > Documento independente: o que o DRIVAH é, como funciona, regras do autor, construção, operação, verificações e pendências. Sem senhas, chaves, dados pessoais, código-fonte ou qualquer valor, percentual ou regra numérica comercial — esses itens ficam restritos ao repositório privado do sistema.
 
-## Seja bem-vindo(a)
-
-Se você está conhecendo o DRIVAH agora — cliente, motorista parceiro ou recrutador/empresa avaliando o trabalho do autor —, seja muito bem-vindo(a). Este documento é a base de informação do sistema feito pelo autor: o problema (bebeu, não dirija — e o carro não fica na rua), como funciona passo a passo para o passageiro e para o motorista, as nove telas, a segurança (CNH, leitura facial e LGPD), o motorista preferencial por código ou salvo, o piloto fechado, a tecnologia e a arquitetura, e o estado atual em testes/piloto, sem abrir o sistema em produção de cara. A explicação detalhada de boas-vindas também está no topo da vitrine pública do projeto, e este documento aprofunda cada tema nas seções seguintes. Interessados no piloto e recrutadores encontram os canais do autor no portfólio indicado nos links públicos.
-
 **Sumário:** 1. O que é e para quem · 2. Problema que resolve · 3. Arquitetura e tecnologias · 4. As nove telas e as funcionalidades · 5. Regras do produto · 6. Verificação do motorista e LGPD · 7. Fluxos passo a passo · 8. Integrações · 9. Uso de IA · 10. Decisões e apresentação · 11. Segurança e privacidade · 12. Como operar · 13. Resultados e provas · 14. Pendências · 15. Links públicos
 
 ---
@@ -55,6 +51,20 @@ A separação entre sistema real, repositório privado e vitrine pública é uma
 ## 4. As nove telas e as funcionalidades detalhadas
 
 O visual segue fielmente a imagem-modelo de **nove telas** enviada pelo autor, mantendo tudo o que já existia no sistema e mudando só a apresentação: **Inicial, Login, Cadastro, Solicitar Motorista, Painel do Cliente, Painel do Motorista, Corrida em Andamento, Pagamento e Suporte**.
+
+As telas atuais da apresentação pública ficam na vitrine do projeto, na pasta `imagens/` — uma imagem por tela (`01-tela-inicial.svg` a `09-suporte.svg`), exibidas alinhadas em grade no README da vitrine: https://github.com/tsmarcio/drivah-vitrine-projeto/tree/main/imagens
+
+| Tela inicial | Tela de login | Tela de cadastro |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/tsmarcio/drivah-vitrine-projeto/main/imagens/01-tela-inicial.svg" width="260" alt="Tela inicial do DRIVAH"> | <img src="https://raw.githubusercontent.com/tsmarcio/drivah-vitrine-projeto/main/imagens/02-tela-de-login.svg" width="260" alt="Tela de login do DRIVAH"> | <img src="https://raw.githubusercontent.com/tsmarcio/drivah-vitrine-projeto/main/imagens/03-tela-de-cadastro.svg" width="260" alt="Tela de cadastro do DRIVAH"> |
+
+| Solicitar motorista | Painel do cliente | Painel do motorista |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/tsmarcio/drivah-vitrine-projeto/main/imagens/04-solicitar-motorista.svg" width="260" alt="Solicitar motorista no DRIVAH"> | <img src="https://raw.githubusercontent.com/tsmarcio/drivah-vitrine-projeto/main/imagens/05-painel-do-cliente.svg" width="260" alt="Painel do cliente do DRIVAH"> | <img src="https://raw.githubusercontent.com/tsmarcio/drivah-vitrine-projeto/main/imagens/06-painel-do-motorista.svg" width="260" alt="Painel do motorista do DRIVAH"> |
+
+| Corrida em andamento | Pagamento | Suporte |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/tsmarcio/drivah-vitrine-projeto/main/imagens/07-corrida-em-andamento.svg" width="260" alt="Corrida em andamento no DRIVAH"> | <img src="https://raw.githubusercontent.com/tsmarcio/drivah-vitrine-projeto/main/imagens/08-pagamento.svg" width="260" alt="Tela de pagamento do DRIVAH"> | <img src="https://raw.githubusercontent.com/tsmarcio/drivah-vitrine-projeto/main/imagens/09-suporte.svg" width="260" alt="Tela de suporte do DRIVAH"> |
 
 **Tela inicial.** Apresenta o conceito — o motorista que dirige o seu carro — e os caminhos de entrada para passageiro e para motorista, com acesso aos termos e à política de privacidade.
 
