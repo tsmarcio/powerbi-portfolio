@@ -9,6 +9,10 @@
 
 > Documento independente: o que o DRIVAH é, como funciona, regras do autor, construção, operação, verificações e pendências. Sem senhas, chaves, dados pessoais, código-fonte ou qualquer valor, percentual ou regra numérica comercial — esses itens ficam restritos ao repositório privado do sistema.
 
+## Seja bem-vindo(a)
+
+Se você está conhecendo o DRIVAH agora — cliente, motorista parceiro ou recrutador/empresa avaliando o trabalho do autor —, seja muito bem-vindo(a). Este documento é a base de informação do sistema feito pelo autor: o problema (bebeu, não dirija — e o carro não fica na rua), como funciona passo a passo para o passageiro e para o motorista, as nove telas, a segurança (CNH, leitura facial e LGPD), o motorista preferencial por código ou salvo, o piloto fechado, a tecnologia e a arquitetura, e o estado atual em testes/piloto, sem abrir o sistema em produção de cara. A explicação detalhada de boas-vindas também está no topo da vitrine pública do projeto, e este documento aprofunda cada tema nas seções seguintes. Interessados no piloto e recrutadores encontram os canais do autor no portfólio indicado nos links públicos.
+
 **Sumário:** 1. O que é e para quem · 2. Problema que resolve · 3. Arquitetura e tecnologias · 4. As nove telas e as funcionalidades · 5. Regras do produto · 6. Verificação do motorista e LGPD · 7. Fluxos passo a passo · 8. Integrações · 9. Uso de IA · 10. Decisões e apresentação · 11. Segurança e privacidade · 12. Como operar · 13. Resultados e provas · 14. Pendências · 15. Links públicos
 
 ---
@@ -51,10 +55,6 @@ A separação entre sistema real, repositório privado e vitrine pública é uma
 ## 4. As nove telas e as funcionalidades detalhadas
 
 O visual segue fielmente a imagem-modelo de **nove telas** enviada pelo autor, mantendo tudo o que já existia no sistema e mudando só a apresentação: **Inicial, Login, Cadastro, Solicitar Motorista, Painel do Cliente, Painel do Motorista, Corrida em Andamento, Pagamento e Suporte**.
-
-As telas atuais da apresentação pública ficam na vitrine do projeto, na pasta `imagens/` — montagem das nove telas (`00-montagem-9-telas.svg`) e uma imagem por tela (`01-tela-inicial.svg` a `09-suporte.svg`), exibidas alinhadas no README da vitrine: https://github.com/tsmarcio/drivah-vitrine-projeto/tree/main/imagens
-
-![Montagem com as 9 telas do DRIVAH](https://raw.githubusercontent.com/tsmarcio/drivah-vitrine-projeto/main/imagens/00-montagem-9-telas.svg)
 
 **Tela inicial.** Apresenta o conceito — o motorista que dirige o seu carro — e os caminhos de entrada para passageiro e para motorista, com acesso aos termos e à política de privacidade.
 
