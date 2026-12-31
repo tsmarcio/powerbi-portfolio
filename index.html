@@ -555,5 +555,76 @@ section{max-width:1360px;margin-left:auto;margin-right:auto;padding-left:20px;pa
   </div>
 </footer>
 <script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
-<script>document.querySelectorAll('.gal').forEach(g=>{let i=0;const im=[...g.querySelectorAll('img')];const go=d=>{im[i].classList.remove('on');i=(i+d+im.length)%im.length;im[i].classList.add('on')};g.querySelector('.prev').onclick=()=>go(-1);g.querySelector('.next').onclick=()=>go(1)});</script><div id="lightbox" role="dialog" aria-label="Imagem ampliada"><button aria-label="Fechar">×</button><img alt="Imagem do projeto ampliada"></div><script>const lb=document.getElementById("lightbox");document.querySelectorAll(".case-img").forEach(i=>i.onclick=()=>{lb.querySelector("img").src=i.src;lb.classList.add("on")});lb.onclick=()=>lb.classList.remove("on");</script><!-- enquadramento topo v3 --></body>
+<script>document.querySelectorAll('.gal').forEach(g=>{let i=0;const im=[...g.querySelectorAll('img')];const go=d=>{im[i].classList.remove('on');i=(i+d+im.length)%im.length;im[i].classList.add('on')};g.querySelector('.prev').onclick=()=>go(-1);g.querySelector('.next').onclick=()=>go(1)});</script><div id="lightbox" role="dialog" aria-label="Imagem ampliada"><button aria-label="Fechar">×</button><img alt="Imagem do projeto ampliada"></div><script>const lb=document.getElementById("lightbox");document.querySelectorAll(".case-img").forEach(i=>i.onclick=()=>{lb.querySelector("img").src=i.src;lb.classList.add("on")});lb.onclick=()=>lb.classList.remove("on");</script><!-- enquadramento topo v3 --><style>
+@media(max-width:1024px){
+ html,body{overflow-x:hidden!important;max-width:100%!important}
+ *,*::before,*::after{box-sizing:border-box!important}
+ img,video,iframe,table{max-width:100%!important}
+ .wrap,section,.hero,.contact{max-width:100%!important}
+ section{padding:20px 12px 2px!important}
+ h2{font-size:1.35rem!important;margin:0 0 6px!important}
+ section>.sub{font-size:.9rem!important;margin:0 0 14px!important;line-height:1.5!important}
+ .stats{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:8px!important;width:100%!important;margin-left:0!important;transform:none!important}
+ .stat{min-height:0!important;padding:8px!important;min-width:0!important}
+ .stat b{font-size:.9rem!important}.stat span{font-size:.72rem!important;line-height:1.35!important}
+ .grid,.grid3{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important;align-items:stretch!important}
+ .card{padding:10px!important;height:100%!important;min-width:0!important;overflow-wrap:break-word!important}
+ .card h3{font-size:.9rem!important;line-height:1.3!important}
+ .card p{font-size:.82rem!important;line-height:1.45!important}
+ #entrega .card{height:210px!important;overflow-y:auto!important;overflow-x:hidden!important}
+ #ia .card{height:230px!important;overflow-y:auto!important;overflow-x:hidden!important}
+ .cases-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important}
+ .cases-grid .case{padding:10px!important;min-width:0!important}
+ .cases-grid .case-img{height:100px!important}
+ .cases-grid h3{font-size:.9rem!important;overflow-wrap:break-word!important}
+ .cases-grid .case>p{font-size:.82rem!important;display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden!important}
+ .cases-grid .case.open>p{display:block!important;overflow:visible!important}
+ .project-menu{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;width:100%!important}
+ .project-menu strong{grid-column:1/-1!important}
+ .project-menu a{display:flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;min-height:48px!important;padding:8px 6px!important;font-size:.82rem!important;font-weight:800!important;line-height:1.2!important;border-radius:12px!important;min-width:0!important;white-space:normal!important;word-break:break-word!important;overflow:hidden!important}
+ .steps{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important}
+ .step{padding:10px!important;min-width:0!important}.step h3{font-size:.9rem!important}.step p{font-size:.82rem!important}
+ .job{padding:10px!important;min-width:0!important}.job h3{font-size:.92rem!important}.job p{font-size:.82rem!important}
+ .stack .card p{font-size:.82rem!important}
+ .links{display:flex!important;gap:8px!important;flex-wrap:wrap!important}
+ .links a{display:inline-flex!important;align-items:center!important;justify-content:center!important;background:#f5c542!important;color:#111!important;font-weight:800!important;text-decoration:none!important;border-radius:10px!important;min-height:40px!important;padding:7px 12px!important;font-size:.82rem!important}
+ .hero{padding:34px 0 30px!important}
+ h1{font-size:1.9rem!important}
+ .hero p{font-size:.95rem!important}
+ nav{flex-wrap:wrap!important}
+}
+@media(max-width:640px){
+ section{padding:16px 10px 2px!important}
+ h2{font-size:1.2rem!important}
+ section>.sub{font-size:.86rem!important}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .grid,.grid3{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+ .card{padding:8px!important}
+ .card h3{font-size:.82rem!important}
+ .card p{font-size:.76rem!important;line-height:1.4!important}
+ #entrega .card{height:190px!important}
+ #ia .card{height:210px!important}
+ .cases-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+ .cases-grid .case{padding:8px!important}
+ .cases-grid .case-img{height:76px!important}
+ .cases-grid h3{font-size:.82rem!important}
+ .cases-grid .kicker{font-size:.6rem!important}
+ .cases-grid .case>p{display:none!important}
+ .cases-grid .case.open>p{display:block!important;font-size:.82rem!important}
+ .cases-grid .mais-btn{padding:6px 12px!important;font-size:.8rem!important}
+ .cases-grid .doc-link{font-size:.74rem!important;display:block!important;margin:5px 0 0!important}
+ .project-menu{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+ .project-menu a{font-size:.78rem!important;min-height:46px!important;border-radius:10px!important}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+ .step{padding:8px!important}.step h3{font-size:.82rem!important}.step p{font-size:.76rem!important}
+ .job{padding:8px!important}.job h3{font-size:.85rem!important}.job p{font-size:.76rem!important}
+ .stack .card p{font-size:.76rem!important}
+ .links a{flex:1 1 45%!important;font-size:.78rem!important;min-height:38px!important;text-align:center!important}
+ .hero{padding:26px 0 22px!important}
+ h1{font-size:1.55rem!important}
+ .hero p{font-size:.9rem!important}
+ .tags span,.tag{font-size:.68rem!important;padding:3px 7px!important}
+ #entrega .tags span:nth-child(n+5){display:none!important}
+}
+</style></body>
 </html>
